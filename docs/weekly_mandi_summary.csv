@@ -1,0 +1,1278 @@
+weekly_price_id,state_name,district_name,market_name,commodity_name,price_week,market_days_reported,avg_weekly_modal_price,prev_week_modal_price,weekly_price_change_inr,weekly_pct_change,weekly_min_price,weekly_max_price
+e820d51b153847430639dc468f01e195,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-04-27,3,6900.0,,,,6000.0,10000.0
+87d3ee618576fc86c371ada9578751b1,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-05-04,4,6250.0,6900.0,-650.0,-9.42,6000.0,6500.0
+bbf7802d30baea4a95e22503f97ffdc5,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-05-18,1,6300.0,6250.0,50.0,0.8,6000.0,6600.0
+75d60619669588811bf179a986a92e4a,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-06-01,2,6375.0,6300.0,75.0,1.19,6200.0,8500.0
+c9ee0f8728f869899f4fd3bf9bf6306f,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-06-08,3,6600.0,6375.0,225.0,3.53,6200.0,7000.0
+d7a6a8dacfdb063a4c1056b620474f44,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-06-15,3,6600.0,6600.0,0.0,0.0,6200.0,7000.0
+9d301a67ae8e6014ea87602936629c78,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-06-22,3,6600.0,6600.0,0.0,0.0,6200.0,7000.0
+d2cd676e835ca9def01f63ec20fff833,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-06-29,5,6860.0,6600.0,260.0,3.94,6200.0,7400.0
+f7907208c40f9a0d513c6b29128541fd,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-07-06,6,6950.0,6860.0,90.0,1.31,6400.0,7500.0
+df1bcdeaf7597849a19b0aeb71625ace,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-07-13,5,7220.0,6950.0,270.0,3.88,6500.0,7800.0
+cf4c4d4941f9ad62b2e41122e6aa8664,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-07-20,5,7560.0,7220.0,340.0,4.71,6600.0,7800.0
+eefdc99f0edc54795fbae36a5c781160,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-07-27,5,7200.0,7560.0,-360.0,-4.76,6600.0,7800.0
+034f22f2325f57686ffa76d93e05640e,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-08-03,5,7100.0,7200.0,-100.0,-1.39,6600.0,7600.0
+169648e6afe8d108ad4c72858315d4d3,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-08-10,6,7100.0,7100.0,0.0,0.0,6600.0,7600.0
+a92ed857320c859c1343a94c835e5377,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-08-17,6,7200.0,7100.0,100.0,1.41,6500.0,8200.0
+1257498c56ab4ddde7d46e6d3de1faa3,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-08-24,5,6690.0,7200.0,-510.0,-7.08,6400.0,7200.0
+f7b492f499894df7db15aab86e007e3c,Maharashtra,Palghar,Kalyan APMC,Bengal Gram(Gram)(Whole),2026-08-31,2,6975.0,6690.0,285.0,4.26,6400.0,8200.0
+84e6cd3748fc168cfd129b0ca1b6af26,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-03-30,1,3500.0,,,,3000.0,4000.0
+7c4c30657defeb62599b03b3ebea8cfe,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-04-06,3,3750.0,3500.0,250.0,7.14,2500.0,5000.0
+2ed65056231b57365d16784ca6bfbefe,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-04-13,3,3083.33,3750.0,-666.67,-17.78,2200.0,3500.0
+609da8f7a51292c8ad6ebb16dd477bd5,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-04-20,6,2958.33,3083.33,-125.0,-4.05,1800.0,4000.0
+2910f52bd2f6a291361b165b05e75683,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-04-27,2,3000.0,2958.33,41.67,1.41,2000.0,4000.0
+a12875e174a86ea63963f63158066ac7,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-05-04,4,3037.5,3000.0,37.5,1.25,1800.0,4500.0
+c48fb6d3d6b282aa2dc6fd70e2820e43,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-05-11,3,2950.0,3037.5,-87.5,-2.88,2200.0,3500.0
+d84fbe47315e9574b5da4555527c6c3e,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-05-18,4,2750.0,2950.0,-200.0,-6.78,2500.0,3000.0
+a42cf3493e6a69a6e4798b5b69a02ca7,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-05-25,3,3500.0,2750.0,750.0,27.27,3000.0,4000.0
+81aaea30cf646dd6fc410fc9ef930b44,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-06-01,2,2350.0,3500.0,-1150.0,-32.86,1800.0,3000.0
+d21956588ec9fea1273dfe2739719268,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-06-08,2,2750.0,2350.0,400.0,17.02,2500.0,3000.0
+856aa07142cf150801281e489eb5e200,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-06-15,1,4500.0,2750.0,1750.0,63.64,4000.0,5000.0
+a055624e082b7f15fbb3beebdd71cc3d,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-06-22,3,4416.67,4500.0,-83.33,-1.85,3500.0,5000.0
+1c1200e910f1e2d552b99cfe12a6952d,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-06-29,5,3480.0,4416.67,-936.67,-21.21,2200.0,4500.0
+bcca53f7765692696047aacd56b00688,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-07-06,5,3500.0,3480.0,20.0,0.57,3000.0,4000.0
+daf2e8d441a8b5f13657a8f1d44b65c8,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-07-13,3,3466.67,3500.0,-33.33,-0.95,2800.0,4000.0
+996034defd8fdb1bc8b70b125857159b,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-07-20,5,2930.0,3466.67,-536.67,-15.48,1800.0,4500.0
+d8fcea1dc1f43769566404f25d6b47d0,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-07-27,4,2687.5,2930.0,-242.5,-8.28,1200.0,6000.0
+810693f655d3381dc509be372ce79698,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-08-03,5,2740.0,2687.5,52.5,1.95,1100.0,4000.0
+0dd242a89ce8b413962cad586130a156,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-08-10,6,3541.67,2740.0,801.67,29.26,2500.0,5000.0
+d37f7801512ae8aed9ddc2d89adb5e14,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-08-17,4,3500.0,3541.67,-41.67,-1.18,2000.0,5000.0
+4f939ef4509908c94c75e3a3b86ca453,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-08-24,4,3100.0,3500.0,-400.0,-11.43,1800.0,5000.0
+9e53316c6688686965eda976d8c3cb84,Maharashtra,Palghar,Kalyan APMC,Bitter gourd,2026-08-31,2,2625.0,3100.0,-475.0,-15.32,2000.0,3000.0
+3fbb44682638d632bd57847635e2b826,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-03-30,1,4000.0,,,,3000.0,5000.0
+1d9f11ac4baeeb89a5d1b95b64045f7d,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-04-06,3,4916.67,4000.0,916.67,22.92,4000.0,6000.0
+94ee2b9ccb668d9443e51b297e234b6a,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-04-13,4,4125.0,4916.67,-791.67,-16.1,3000.0,5500.0
+c4f0434e150404428505cce9896b994b,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-04-20,6,3800.0,4125.0,-325.0,-7.88,1800.0,5500.0
+b6b99ff97e0c0a436dc98713d9a3ce7a,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-04-27,2,3000.0,3800.0,-800.0,-21.05,2000.0,4000.0
+2ea7618bc48e4d93c5543349ff805518,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-05-04,4,3187.5,3000.0,187.5,6.25,2000.0,4000.0
+77f41f2a2bb19ebe1ad3ab7e2a60ada1,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-05-11,4,3937.5,3187.5,750.0,23.53,2500.0,4500.0
+4de8a0c9e76fe2871d420b907ebe57f1,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-05-18,5,4150.0,3937.5,212.5,5.4,3000.0,5000.0
+c9a2a4416ff47c1e1e80ca184b7f6bb8,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-05-25,3,4000.0,4150.0,-150.0,-3.61,3000.0,5000.0
+095c8a8803fe784050c8273486d0e5d9,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-06-01,2,3500.0,4000.0,-500.0,-12.5,2300.0,4200.0
+61c5b491bdc311e6ea6f8ed9394c3b02,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-06-08,2,3000.0,3500.0,-500.0,-14.29,2500.0,3500.0
+241a506f029f55c5751bb969e97af841,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-06-15,2,5000.0,3000.0,2000.0,66.67,4000.0,7000.0
+ac9ff4e04391bdaf20a04b0e2a784af4,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-06-22,3,4450.0,5000.0,-550.0,-11.0,3000.0,5500.0
+7365e76a81043a4be68763c535240979,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-06-29,5,4390.0,4450.0,-60.0,-1.35,3000.0,6000.0
+64302b8407190464d9c77e893eb73a53,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-07-06,6,4208.33,4390.0,-181.67,-4.14,3500.0,5000.0
+68321a8b81904543fec98c4d4b7344a8,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-07-13,3,3833.33,4208.33,-375.0,-8.91,3000.0,5000.0
+ef8ba6e194595483faea8f2afc7e6902,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-07-20,5,3950.0,3833.33,116.67,3.04,3000.0,6000.0
+7d4510a5015cb923148dda66dbd6fcc8,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-07-27,5,4950.0,3950.0,1000.0,25.32,4000.0,6000.0
+ba5372d0068e198e5190736acb4ff598,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-08-03,5,4950.0,4950.0,0.0,0.0,3500.0,6500.0
+9c7466867f1f4b5df49cca628fa885bb,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-08-10,6,3500.0,4950.0,-1450.0,-29.29,2500.0,6000.0
+bbfc7ba9af92e3c71d18c12cf1f21384,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-08-17,6,2866.67,3500.0,-633.33,-18.1,1800.0,4500.0
+2c80f1bb24aa02735453c55942212d61,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-08-24,5,2900.0,2866.67,33.33,1.16,1500.0,4000.0
+1a1979cf542fbcfd6b41e4d6212a798f,Maharashtra,Palghar,Kalyan APMC,Green Chilli,2026-08-31,2,2250.0,2900.0,-650.0,-22.41,1800.0,3000.0
+9012ad0db5c4342f50a8729c83e13b8e,Maharashtra,Palghar,Palghar APMC,Wheat,2026-03-30,3,3475.0,,,,3400.0,3600.0
+6f6da815a5048b8aee1ee9b64c16c860,Maharashtra,Palghar,Palghar APMC,Wheat,2026-04-06,2,3162.5,3475.0,-312.5,-8.99,3105.0,3220.0
+94b66c8f24d01749e0d3dd0165a4b22f,Maharashtra,Palghar,Palghar APMC,Wheat,2026-04-13,4,3145.0,3162.5,-17.5,-0.55,3060.0,3245.0
+9e9275ab8176b7fa3d418358849f1255,Maharashtra,Palghar,Palghar APMC,Wheat,2026-04-20,3,3158.33,3145.0,13.33,0.42,3105.0,3200.0
+5b764b043a1f42db0d7e6052bfc501f1,Maharashtra,Palghar,Palghar APMC,Wheat,2026-04-27,2,3135.0,3158.33,-23.33,-0.74,3100.0,3170.0
+c9c1e77485210ec8840205ff6f09aed0,Maharashtra,Palghar,Palghar APMC,Wheat,2026-05-04,3,3280.0,3135.0,145.0,4.63,3220.0,3320.0
+a03097d927b3cdb917494b874459c7fd,Maharashtra,Palghar,Palghar APMC,Wheat,2026-05-11,2,3172.5,3280.0,-107.5,-3.28,3045.0,3300.0
+cec74130308bfa26d61019e09699cd00,Maharashtra,Palghar,Palghar APMC,Wheat,2026-05-18,3,3178.33,3172.5,5.83,0.18,3045.0,3320.0
+c72c8cae980a519d3d85db82050f0887,Maharashtra,Palghar,Palghar APMC,Wheat,2026-05-25,3,3230.0,3178.33,51.67,1.63,3170.0,3300.0
+4f90d1cb36fd156fe0075fb2aef1cdf2,Maharashtra,Palghar,Palghar APMC,Wheat,2026-06-01,3,3323.33,3230.0,93.33,2.89,3300.0,3350.0
+525e76ce376559af8471b604cbf5e6d8,Maharashtra,Palghar,Palghar APMC,Wheat,2026-06-08,1,3400.0,3323.33,76.67,2.31,3400.0,3400.0
+415a4c19cc5ca732f98d6464908cee07,Maharashtra,Palghar,Palghar APMC,Wheat,2026-06-15,3,3280.0,3400.0,-120.0,-3.53,3220.0,3320.0
+5c16a891f679fe38954ab6d014ccafb7,Maharashtra,Palghar,Palghar APMC,Wheat,2026-06-22,3,3080.0,3280.0,-200.0,-6.1,3025.0,3170.0
+d3ff5abdff7b6f43b9c5704bac43ea24,Maharashtra,Palghar,Palghar APMC,Wheat,2026-06-29,3,3260.0,3080.0,180.0,5.84,3200.0,3320.0
+5eac8363012ee958d9896125c9eaf157,Maharashtra,Palghar,Palghar APMC,Wheat,2026-07-06,2,3310.0,3260.0,50.0,1.53,3300.0,3320.0
+576146445d2da4f8fd1c5766d7c46d35,Maharashtra,Palghar,Palghar APMC,Wheat,2026-07-13,3,3283.67,3310.0,-26.33,-0.8,3201.0,3350.0
+b21dab23ecc3089274c5aa99a193b29e,Maharashtra,Palghar,Palghar APMC,Wheat,2026-07-20,2,3260.0,3283.67,-23.67,-0.72,3220.0,3300.0
+edb96efd40d0e2fcb46206616bac44ed,Maharashtra,Palghar,Palghar APMC,Wheat,2026-07-27,2,3310.0,3260.0,50.0,1.53,3300.0,3320.0
+30ae39a6b1083dc2be8841a42b89c4dc,Maharashtra,Palghar,Palghar APMC,Wheat,2026-08-03,2,3400.0,3310.0,90.0,2.72,3400.0,3400.0
+243d1a90f37f1c3aa5c125ef9b5c2c40,Maharashtra,Palghar,Palghar APMC,Wheat,2026-08-10,2,3385.0,3400.0,-15.0,-0.44,3320.0,3450.0
+5edaae8a14150cf92d219c98e9aa3b54,Maharashtra,Palghar,Palghar APMC,Wheat,2026-08-17,2,3512.5,3385.0,127.5,3.77,3425.0,3600.0
+a5653895ab96d99446a8533d8e77147f,Maharashtra,Palghar,Palghar APMC,Wheat,2026-08-24,3,3381.67,3512.5,-130.83,-3.72,3320.0,3425.0
+ab5f3ef7b4b324b3d4b69fa6844b07dc,Maharashtra,Palghar,Palghar APMC,Wheat,2026-08-31,1,3300.0,3381.67,-81.67,-2.42,3300.0,3300.0
+968f4a6d95331909daf30689a637d032,Maharashtra,Palghar,APMC Palghar,Wheat,2026-08-03,2,3400.0,,,,3400.0,3400.0
+e885f0d55baf242b7f086d2bda780e7d,Maharashtra,Palghar,APMC Palghar,Wheat,2026-08-10,2,3385.0,3400.0,-15.0,-0.44,3320.0,3450.0
+7cd10acb6c7a5ea979b21fd8fde89130,Maharashtra,Palghar,APMC Palghar,Wheat,2026-08-17,2,3512.5,3385.0,127.5,3.77,3425.0,3600.0
+2f4fd25b75b63660e4a3350604c81112,Maharashtra,Palghar,APMC Palghar,Wheat,2026-08-24,3,3381.67,3512.5,-130.83,-3.72,3320.0,3425.0
+f59ba7d624770fe0eb5a5c98116d9a79,Maharashtra,Palghar,APMC Palghar,Wheat,2026-08-31,2,3350.0,3381.67,-31.67,-0.94,3300.0,3400.0
+b459bf0d1b6d17c81e941bbccdc9a0a3,Maharashtra,Palghar,APMC Palghar,Wheat,2026-09-07,3,3348.33,3350.0,-1.67,-0.05,3300.0,3425.0
+4c9f622787ef32493e00dd5aef0014eb,Maharashtra,Palghar,APMC Palghar,Wheat,2026-09-14,2,3375.0,3348.33,26.67,0.8,3350.0,3400.0
+0eb6fe6787384d278e4eeb3a9466f618,Maharashtra,Palghar,APMC Palghar,Wheat,2026-09-21,2,3245.0,3375.0,-130.0,-3.85,3170.0,3320.0
+1e84e06555d378bfb1841d3576da871c,Maharashtra,Palghar,APMC Palghar,Wheat,2026-09-28,2,3350.0,3245.0,105.0,3.24,3300.0,3400.0
+030d5a10a2d120851830e10eb2132699,Maharashtra,Palghar,APMC Palghar,Wheat,2026-10-05,2,3172.5,3350.0,-177.5,-5.3,3025.0,3320.0
+f587488315080097920d868fe2b85dc0,Maharashtra,Palghar,APMC Palghar,Wheat,2026-10-12,2,3360.0,3172.5,187.5,5.91,3320.0,3400.0
+6324eeda7dd16d82e1a23c36da6d2dbd,Maharashtra,Palghar,APMC Palghar,Wheat,2026-10-19,2,3460.0,3360.0,100.0,2.98,3320.0,3600.0
+631ac48236f067522873d4bfee2884a9,Maharashtra,Palghar,APMC Palghar,Wheat,2026-10-26,3,3440.0,3460.0,-20.0,-0.58,3320.0,3600.0
+6b0c7c5df7948068292ad007db0afe11,Maharashtra,Palghar,APMC Palghar,Wheat,2026-11-02,2,3450.0,3440.0,10.0,0.29,3300.0,3600.0
+ba8141fa02ecdcfd3aa1dc0eb8f5d026,Maharashtra,Palghar,APMC Palghar,Wheat,2026-11-09,2,4050.0,3450.0,600.0,17.39,3900.0,4200.0
+84fd6049ff438803b2ba0546dec9e784,Maharashtra,Palghar,APMC Palghar,Wheat,2026-11-16,3,4333.33,4050.0,283.33,7.0,4100.0,4500.0
+915643ee1e1cb8a1fcc6661639b10d2b,Maharashtra,Palghar,APMC Palghar,Wheat,2026-11-23,3,4283.33,4333.33,-50.0,-1.15,4150.0,4500.0
+9097fb62656f5679465507d608191a5e,Maharashtra,Palghar,APMC Palghar,Wheat,2026-11-30,2,4250.0,4283.33,-33.33,-0.78,4100.0,4400.0
+f2a36910ccf706549f0c62360cdc97c7,Maharashtra,Palghar,APMC Palghar,Wheat,2026-12-07,2,4000.0,4250.0,-250.0,-5.88,3800.0,4200.0
+ba11fd7a62527930146bdd930d9528b0,Maharashtra,Palghar,Kalyan APMC,Apple,2026-03-30,1,17000.0,,,,14000.0,22000.0
+2a89fff018aa8d179e54189a15f7948f,Maharashtra,Palghar,Kalyan APMC,Apple,2026-04-13,2,16500.0,17000.0,-500.0,-2.94,14000.0,18000.0
+b0e244ed57915a58828254620bf55c0a,Maharashtra,Palghar,Kalyan APMC,Apple,2026-04-20,3,17000.0,16500.0,500.0,3.03,15000.0,20000.0
+35d25e08b16dcdd929b84a5130e72dfa,Maharashtra,Palghar,Kalyan APMC,Apple,2026-04-27,1,19000.0,17000.0,2000.0,11.76,16000.0,22000.0
+713c5ca9abba7feead5b24192010421f,Maharashtra,Palghar,Kalyan APMC,Apple,2026-05-04,2,18250.0,19000.0,-750.0,-3.95,15000.0,22000.0
+3c8ad00105bc3e191f654f7b4b0d0406,Maharashtra,Palghar,Kalyan APMC,Apple,2026-05-11,3,17500.0,18250.0,-750.0,-4.11,15000.0,20000.0
+bf9bf1f99a25165eded7bfdebc9994ac,Maharashtra,Palghar,Kalyan APMC,Apple,2026-05-18,2,17500.0,17500.0,0.0,0.0,15000.0,20000.0
+9ad80e84364b212524a25056445bd24b,Maharashtra,Palghar,Kalyan APMC,Apple,2026-05-25,1,18000.0,17500.0,500.0,2.86,16000.0,20000.0
+555911a23a80c1824e8bdd7fb89ffd49,Maharashtra,Palghar,Kalyan APMC,Apple,2026-06-08,1,16000.0,18000.0,-2000.0,-11.11,12000.0,20000.0
+ec68bc68c86cd47b33a07228b416980c,Maharashtra,Palghar,Kalyan APMC,Apple,2026-06-15,1,16000.0,16000.0,0.0,0.0,11000.0,21000.0
+b2e616fb2e26cf583cec6cf873ac11ca,Maharashtra,Palghar,Kalyan APMC,Apple,2026-06-22,1,18000.0,16000.0,2000.0,12.5,12000.0,24000.0
+1fa4e60563721eb4028e79fe4319ac1f,Maharashtra,Palghar,Kalyan APMC,Apple,2026-06-29,4,17125.0,18000.0,-875.0,-4.86,12000.0,22500.0
+e2e283079c6523f99f6309529cf28f9e,Maharashtra,Palghar,Kalyan APMC,Apple,2026-07-06,4,18125.0,17125.0,1000.0,5.84,15000.0,22000.0
+511636267591156f76724259d60cd99e,Maharashtra,Palghar,Kalyan APMC,Apple,2026-07-13,2,17000.0,18125.0,-1125.0,-6.21,12000.0,22000.0
+ce4e408a24b8b071921809145fbb5136,Maharashtra,Palghar,Kalyan APMC,Apple,2026-07-20,1,22000.0,17000.0,5000.0,29.41,20000.0,24000.0
+42eb3d1aaa241dc4dbe1449343815e65,Maharashtra,Palghar,Kalyan APMC,Apple,2026-07-27,5,19800.0,22000.0,-2200.0,-10.0,14000.0,24000.0
+9487a4ccaf312616561e81cfed69a71d,Maharashtra,Palghar,Kalyan APMC,Apple,2026-08-03,4,20500.0,19800.0,700.0,3.54,14000.0,25000.0
+e5cdaef54b86ba1dc0f9a01822dcfcdb,Maharashtra,Palghar,Kalyan APMC,Apple,2026-08-10,2,19750.0,20500.0,-750.0,-3.66,15000.0,24000.0
+842e8b1f00d2f59e9813a40992f4e4ee,Maharashtra,Palghar,Kalyan APMC,Apple,2026-08-17,2,18500.0,19750.0,-1250.0,-6.33,16000.0,22000.0
+03a88a586b474a694093af2666046358,Maharashtra,Palghar,Kalyan APMC,Apple,2026-08-24,1,9500.0,18500.0,-9000.0,-48.65,9000.0,10000.0
+3372a9e2c04c2ae46ee93670e0f33cbf,Maharashtra,Palghar,Kalyan APMC,Grapes,2026-03-30,1,9000.0,,,,8000.0,10000.0
+7fb6bb0a2195012ffee7e5fa0d78a538,Maharashtra,Palghar,Kalyan APMC,Grapes,2026-04-13,2,6500.0,9000.0,-2500.0,-27.78,6000.0,7000.0
+0bc1c7a5cd3a4d9124742f087f627a8c,Maharashtra,Palghar,Kalyan APMC,Grapes,2026-04-20,3,6833.33,6500.0,333.33,5.13,6000.0,8000.0
+5971d60bc53817d304e70bfb43f7d9f8,Maharashtra,Palghar,Kalyan APMC,Grapes,2026-05-04,2,11250.0,6833.33,4416.67,64.63,10000.0,13000.0
+c782c7a31d14de9b718fefdc90e26790,Maharashtra,Palghar,Kalyan APMC,Grapes,2026-05-11,3,11000.0,11250.0,-250.0,-2.22,9000.0,13000.0
+3333ad14650b8faaf57b8c0dfba2a489,Maharashtra,Palghar,Kalyan APMC,Grapes,2026-05-18,2,11000.0,11000.0,0.0,0.0,9000.0,13000.0
+96877ccddb387185214347a4154d366f,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-03-30,1,1650.0,,,,1500.0,1800.0
+248e066959572e950c2c57dc3106d8bc,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-04-06,3,1750.0,1650.0,100.0,6.06,1500.0,2000.0
+feaf69a24f8d05e771a792343f04a02f,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-04-13,3,1416.67,1750.0,-333.33,-19.05,1000.0,2000.0
+4077f6507bb41b98b508c8f97e9c906e,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-04-20,6,1225.0,1416.67,-191.67,-13.53,1000.0,1500.0
+d41174caec52b373c3dac09d47f12396,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-04-27,2,1500.0,1225.0,275.0,22.45,1000.0,2000.0
+9ad80a3768f53a9a42787cdd0ce11eda,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-05-04,4,1362.5,1500.0,-137.5,-9.17,600.0,2000.0
+2f97d0f011f96b49836badab906f9f86,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-05-11,3,1083.33,1362.5,-279.17,-20.49,800.0,1400.0
+1600c3f305017fc066ea1bd1378bf23a,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-05-18,5,1540.0,1083.33,456.67,42.15,1000.0,2000.0
+50178cb7cc71d12cf2812ff8413a9a61,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-05-25,3,2000.0,1540.0,460.0,29.87,1500.0,2500.0
+7af5cb790417478ee123f841dab7a66b,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-06-01,2,1550.0,2000.0,-450.0,-22.5,1300.0,2000.0
+c1125bd6ca6ddd245d630172d2544777,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-06-08,2,1850.0,1550.0,300.0,19.35,1500.0,2200.0
+331aca488ab7b6299e7d8308dd051609,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-06-15,2,2500.0,1850.0,650.0,35.14,2000.0,3000.0
+07e1c11eb44aed08812db8af569c4dd5,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-06-22,3,2300.0,2500.0,-200.0,-8.0,1500.0,3000.0
+a8e7d938b2cd763a13b4f814085fd1b9,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-06-29,5,1740.0,2300.0,-560.0,-24.35,1200.0,2500.0
+e3f95f58988f956312aac79e3ba53aef,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-07-06,4,1925.0,1740.0,185.0,10.63,1500.0,2500.0
+9ebea5e24b21992622ba886f10180b55,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-07-13,3,1883.33,1925.0,-41.67,-2.16,1500.0,2500.0
+df330f7679fce9fa834a32c9d5fe4d36,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-07-20,5,1830.0,1883.33,-53.33,-2.83,1200.0,2500.0
+7f8c1b4a98551e73a4cb417bd2f0de93,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-07-27,5,2530.0,1830.0,700.0,38.25,1800.0,3500.0
+0190435a226ff333386c8c4823552d0b,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-08-03,5,2220.0,2530.0,-310.0,-12.25,1500.0,3000.0
+abe28f847015eb9514f28a3a40dd57de,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-08-10,4,1500.0,2220.0,-720.0,-32.43,700.0,2500.0
+99a60476486eb13d733a038aaa230137,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-08-17,6,1475.0,1500.0,-25.0,-1.67,700.0,2400.0
+3b90bfd828fca0f937f7926711a50877,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-08-24,4,1637.5,1475.0,162.5,11.02,700.0,2500.0
+38e301cdad94c57eb2ad23943765fae9,Maharashtra,Palghar,Kalyan APMC,Bottle gourd,2026-08-31,2,1625.0,1637.5,-12.5,-0.76,1200.0,2000.0
+c343450175912e0ab9149e672afe5ad4,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-03-30,1,2000.0,,,,1500.0,2500.0
+6a62d31bc84b0a6295b602aab7b5a10e,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-04-06,3,2333.33,2000.0,333.33,16.67,1500.0,3000.0
+61682183186386a68e41ef070dc4df6e,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-04-13,2,1500.0,2333.33,-833.33,-35.71,1000.0,2000.0
+3dc5d10fb94cc9512a2a80168eb1cd3e,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-04-20,6,3083.33,1500.0,1583.33,105.56,1500.0,4000.0
+5e4ee4404247ff87e979b21250a3c1fe,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-04-27,2,2500.0,3083.33,-583.33,-18.92,2000.0,3000.0
+092b6ed1d4a3fd2d63f25a0648cafb2f,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-05-04,4,2562.5,2500.0,62.5,2.5,2000.0,3000.0
+333338f5179d406076e25820be537720,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-05-11,3,2883.33,2562.5,320.83,12.52,1800.0,3500.0
+da61c5d0b056ba0249a18df63bfb494c,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-05-18,5,2630.0,2883.33,-253.33,-8.79,2000.0,3000.0
+09fcfafc9e2f261ab8f3ec695e0b273f,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-05-25,3,3500.0,2630.0,870.0,33.08,3000.0,4000.0
+271f0f16f43dec8b51fd20a498d15bda,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-06-01,2,3000.0,3500.0,-500.0,-14.29,2500.0,3500.0
+e00961c13a84c6e0730383d28443f82a,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-06-08,2,2300.0,3000.0,-700.0,-23.33,1800.0,2800.0
+eb0b44b5c33770f50692181a7176418e,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-06-15,1,2250.0,2300.0,-50.0,-2.17,2000.0,2500.0
+43165ec36f65fa6bd1e0e58bce24b454,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-06-22,3,3033.33,2250.0,783.33,34.81,2000.0,3500.0
+1cfb09f45dc3960b8c71c8b886559a23,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-06-29,4,3587.5,3033.33,554.17,18.27,2800.0,4000.0
+c84598bd7e8552b867c4bee312cb7beb,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-07-06,5,3450.0,3587.5,-137.5,-3.83,3000.0,4000.0
+f8771db54714af49ee5c68ab0976eeda,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-07-13,3,2966.67,3450.0,-483.33,-14.01,2500.0,4000.0
+6960e1d876e12ef2973d37e37f3b44e1,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-07-20,5,2700.0,2966.67,-266.67,-8.99,2000.0,3500.0
+fd69717f03c7fda5b43dbc1d4d534f06,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-07-27,2,3000.0,2700.0,300.0,11.11,2000.0,4000.0
+e7712727d65a647891b3f05e7893ea00,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-08-03,4,3187.5,3000.0,187.5,6.25,1800.0,4000.0
+05860a036e5874031b7dab3cc36207d2,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-08-10,6,2616.67,3187.5,-570.83,-17.91,1500.0,4000.0
+710df87e92c8b0246e14f308a338faae,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-08-17,5,2600.0,2616.67,-16.67,-0.64,1000.0,4000.0
+9c8925b55a3dd012be31cd2b42193789,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-08-24,4,2612.5,2600.0,12.5,0.48,1200.0,4000.0
+7715697ddddaa824fc6eed845aefc0c3,Maharashtra,Palghar,Kalyan APMC,Brinjal,2026-08-31,2,1975.0,2612.5,-637.5,-24.4,1600.0,2500.0
+f7647adf745ccc2640985dd523ed36be,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-03-30,1,10500.0,,,,5000.0,16000.0
+c012fcf84da7e6d97d26cc33763e0ac5,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-04-06,3,10500.0,10500.0,0.0,0.0,5000.0,16000.0
+9116149a486fcb9cce20ca4d8eebee5c,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-04-13,4,9325.0,10500.0,-1175.0,-11.19,5000.0,19000.0
+fea52903b8f61102b8ae2d94e32bfe0c,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-04-20,6,8050.0,9325.0,-1275.0,-13.67,6000.0,10000.0
+489199f862e6a32ee83817bb5f047923,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-04-27,2,8000.0,8050.0,-50.0,-0.62,4000.0,12000.0
+d48dd070c53f26f69e636e377aff4e2c,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-05-04,4,7875.0,8000.0,-125.0,-1.56,4000.0,12000.0
+a80a8c7cbdb35a39641f90848a8f28a3,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-05-11,4,8125.0,7875.0,250.0,3.17,4000.0,12000.0
+dcc5250536874209c1f9ccd73c46cbb8,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-05-18,4,12000.0,8125.0,3875.0,47.69,4000.0,18000.0
+98b5f44f10b90cff662f28f557a5893a,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-05-25,3,15500.0,12000.0,3500.0,29.17,13000.0,19000.0
+00ee8885679c74636105c609bb41210f,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-06-01,2,16750.0,15500.0,1250.0,8.06,14000.0,19000.0
+b00630dfb0a39600b811bdd2db40db50,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-06-08,2,12000.0,16750.0,-4750.0,-28.36,8000.0,16000.0
+3a500d91f55ab2eb2adbb589a896f2c7,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-06-15,2,10500.0,12000.0,-1500.0,-12.5,7000.0,14000.0
+9601a009b8a54e155a947a8a7c183bf2,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-06-22,3,10833.33,10500.0,333.33,3.17,7000.0,15000.0
+27138d69337129ff3fae6178187fb461,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-06-29,5,15474.0,10833.33,4640.67,42.84,7500.0,22000.0
+c8032d776d7242896ea773942d470b3f,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-07-06,6,18333.33,15474.0,2859.33,18.48,16000.0,23000.0
+37b0748cf15a98c60dc461ce412456fe,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-07-13,4,17000.0,18333.33,-1333.33,-7.27,10000.0,22000.0
+f65f43be88d83c7e268729db42b5b138,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-07-20,4,17625.0,17000.0,625.0,3.68,15000.0,20000.0
+cad0b01716683eb3d1db2f24dbdc3cb5,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-07-27,5,17000.0,17625.0,-625.0,-3.55,12000.0,20000.0
+fd41baaaedb9a900d90cfa25ed4fdf3a,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-08-03,5,14250.0,17000.0,-2750.0,-16.18,7000.0,20000.0
+0cda57bf0414dee1bb6200c4cbb951a3,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-08-10,6,14500.0,14250.0,250.0,1.75,7000.0,22000.0
+bce8c06c094a0fbb44a84cc3f01a5d75,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-08-17,6,15083.33,14500.0,583.33,4.02,1000.0,22000.0
+00729394ae4991cc88f4868f91587649,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-08-24,5,18200.0,15083.33,3116.67,20.66,10000.0,25000.0
+03271c6d173eec38eb7abbfc80c592b5,Maharashtra,Palghar,Kalyan APMC,Garlic,2026-08-31,2,18000.0,18200.0,-200.0,-1.1,10000.0,25000.0
+cfa674c489a0205a8917ec7516fbc6ad,Maharashtra,Palghar,Kalyan APMC,Guava,2026-04-13,1,3500.0,,,,3000.0,4000.0
+0afacf8cd7d14bf73a3a43ebbd1ce771,Maharashtra,Palghar,Kalyan APMC,Guava,2026-04-20,1,3500.0,3500.0,0.0,0.0,3000.0,4000.0
+aa5ea3a6b38e839d0738a191e8e1f46b,Maharashtra,Palghar,Kalyan APMC,Guava,2026-05-25,1,5000.0,3500.0,1500.0,42.86,4000.0,6000.0
+00a1c29be6f1cdc58a1e4aef6841e12e,Maharashtra,Palghar,Kalyan APMC,Guava,2026-06-22,1,4000.0,5000.0,-1000.0,-20.0,3500.0,4500.0
+1ae95d0b21860b1c24fba28a2aabb9d5,Maharashtra,Palghar,Kalyan APMC,Guava,2026-06-29,3,3666.67,4000.0,-333.33,-8.33,3000.0,5000.0
+ca5608f02d8dbce1217873660c0dded4,Maharashtra,Palghar,Kalyan APMC,Guava,2026-07-06,2,3500.0,3666.67,-166.67,-4.55,3000.0,6000.0
+18cd15182fe5a182a240477d7235ae0f,Maharashtra,Palghar,Kalyan APMC,Guava,2026-07-13,2,3500.0,3500.0,0.0,0.0,3000.0,4000.0
+487ee70ff39d30aba8065ac4c9b0113a,Maharashtra,Palghar,Kalyan APMC,Guava,2026-07-27,1,5500.0,3500.0,2000.0,57.14,5000.0,6000.0
+9b7987f359188d55d4998376b87b4757,Maharashtra,Palghar,Kalyan APMC,Guava,2026-08-03,1,6000.0,5500.0,500.0,9.09,5000.0,7000.0
+73a95b51dd15f2899a4a6126eeff1173,Maharashtra,Palghar,Kalyan APMC,Guava,2026-08-10,1,8000.0,6000.0,2000.0,33.33,7000.0,9000.0
+e29a59c6ba71a68491e902b418c5fd8d,Maharashtra,Palghar,Kalyan APMC,Guava,2026-08-17,2,6000.0,8000.0,-2000.0,-25.0,5000.0,7000.0
+a9e29cb1df9640d41e2fd390d78f870d,Maharashtra,Palghar,Kalyan APMC,Guava,2026-08-24,1,3500.0,6000.0,-2500.0,-41.67,2000.0,5000.0
+842be2bf9f5e7fdfbe9d50a45ae10e95,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-03-30,1,4000.0,,,,3500.0,4500.0
+829d163395534a2f98f7ed5f9d16e23d,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-04-06,3,4000.0,4000.0,0.0,0.0,3500.0,4500.0
+9755a981124099884030ee2cae5d4242,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-04-13,4,3937.5,4000.0,-62.5,-1.56,3500.0,4500.0
+3d4ba01e02e72b2d86377bfb062ea92a,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-04-20,6,4000.0,3937.5,62.5,1.59,3500.0,4500.0
+792da02cb6ea62ffa938979ae1ebbdc4,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-04-27,3,4000.0,4000.0,0.0,0.0,3500.0,4500.0
+37a55c8da21e4886bcc02daf16c7ec0d,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-05-04,4,4000.0,4000.0,0.0,0.0,3500.0,4500.0
+03f5cf1a2f27f5a285ec532b0e1b77fe,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-05-11,4,4000.0,4000.0,0.0,0.0,3800.0,4200.0
+d060dc1c36913ce548b8aee10d46503f,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-05-18,5,4000.0,4000.0,0.0,0.0,3500.0,4500.0
+ce95028de0d616c557d7be310d93760c,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-05-25,3,3933.33,4000.0,-66.67,-1.67,3500.0,4500.0
+2a93b5deb656238ac64bca88b10e1a2f,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-06-01,2,4000.0,3933.33,66.67,1.7,3500.0,4500.0
+cd1cbae70cb4114e80ddba6fdde1f88e,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-06-08,2,4000.0,4000.0,0.0,0.0,3500.0,4500.0
+1a3521c4e4b654517bca1b85e19dc663,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-06-15,3,4000.0,4000.0,0.0,0.0,3500.0,4500.0
+67adf1fb3b6ec2b47e026eb740ee506f,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-06-22,3,4000.0,4000.0,0.0,0.0,3500.0,4500.0
+695d6c8dab436c274b313de42a5b4ec1,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-06-29,5,4000.0,4000.0,0.0,0.0,3500.0,4500.0
+ec57d7a45d05ad4408c867e91108f683,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-07-06,6,4166.67,4000.0,166.67,4.17,3500.0,5000.0
+41e187246d8c475206d95eb096101478,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-07-13,5,4000.0,4166.67,-166.67,-4.0,3500.0,4500.0
+6500b71834786e97afc663cc2459a9fc,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-07-20,5,4000.0,4000.0,0.0,0.0,3500.0,4500.0
+73df2382bd26f20a0a82c8df530d145b,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-07-27,5,4000.0,4000.0,0.0,0.0,3500.0,4500.0
+5eda6b63571298e59b744d9e1d8de5b7,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-08-03,5,4000.0,4000.0,0.0,0.0,3500.0,4500.0
+0cb65538c5eaf596acf52373823204a2,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-08-10,6,4000.0,4000.0,0.0,0.0,3500.0,4500.0
+813aaecfb7b0ff03ca2fef9f6f4f7738,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-08-17,4,5062.5,4000.0,1062.5,26.56,3500.0,6400.0
+41324ebb5a756d28c14ab40684ea4725,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-08-24,5,7820.0,5062.5,2757.5,54.47,5800.0,9000.0
+d57eae3ab91803623e03bd5849eee466,Maharashtra,Palghar,Kalyan APMC,Gur(Jaggery),2026-08-31,1,8250.0,7820.0,430.0,5.5,7500.0,9000.0
+04609e790ebf1c6cea7230da09686fd0,Maharashtra,Palghar,Kalyan APMC,Mango,2026-04-27,1,17000.0,,,,15000.0,18000.0
+a85e025583f56afe731d98bec23fab7b,Maharashtra,Palghar,Kalyan APMC,Mango,2026-05-04,2,18250.0,17000.0,1250.0,7.35,15000.0,20000.0
+a00886379d411c79c937fccc1f316def,Maharashtra,Palghar,Kalyan APMC,Mango,2026-05-11,4,14562.5,18250.0,-3687.5,-20.21,2500.0,22000.0
+4a1050b385aa863cf5c98e9706199e64,Maharashtra,Palghar,Kalyan APMC,Mango,2026-05-18,4,8950.0,14562.5,-5612.5,-38.54,2800.0,17000.0
+fecf2a3f364c442bb62184f264e6b8db,Maharashtra,Palghar,Kalyan APMC,Mango,2026-05-25,2,7350.0,8950.0,-1600.0,-17.88,2500.0,14000.0
+38e0b63c8cf338b39c5ec574ccdd970a,Maharashtra,Palghar,Kalyan APMC,Mango,2026-06-08,1,2500.0,7350.0,-4850.0,-65.99,2000.0,3000.0
+35bbb976cb081e7d2b7f90f7003a38be,Maharashtra,Palghar,Kalyan APMC,Mango,2026-06-15,1,3500.0,2500.0,1000.0,40.0,3000.0,4000.0
+786df9b351defcf2b5fe156d7e42dcaf,Maharashtra,Palghar,Kalyan APMC,Mango,2026-06-22,1,3250.0,3500.0,-250.0,-7.14,2500.0,4000.0
+291b656785d8abc1b905b1a83ec54462,Maharashtra,Palghar,Kalyan APMC,Mango,2026-06-29,4,3500.0,3250.0,250.0,7.69,3000.0,9000.0
+1d766253a5e09ad753b7995efdd902b6,Maharashtra,Palghar,Kalyan APMC,Mango,2026-07-06,4,3625.0,3500.0,125.0,3.57,2500.0,4000.0
+04d6e3b37cf1038b71ba7fae7f878faf,Maharashtra,Palghar,Kalyan APMC,Mango,2026-07-13,2,3500.0,3625.0,-125.0,-3.45,3000.0,4000.0
+28f8e6b9607dcf62b889fe0385164096,Maharashtra,Palghar,Kalyan APMC,Mango,2026-07-20,1,3000.0,3500.0,-500.0,-14.29,2000.0,4000.0
+3642b75551fa37a2c6d341cbc5a2757f,Maharashtra,Palghar,Kalyan APMC,Mango,2026-07-27,4,2175.0,3000.0,-825.0,-27.5,1800.0,2500.0
+c2312e5c00bb4a5fc7959012e8e05825,Maharashtra,Palghar,Kalyan APMC,Mango,2026-08-03,4,2450.0,2175.0,275.0,12.64,1800.0,4000.0
+5611bd81c723d52601f462ac5bd606ae,Maharashtra,Palghar,Kalyan APMC,Mango,2026-08-10,2,3750.0,2450.0,1300.0,53.06,2000.0,5000.0
+9890dbc849384362a3963aafef49f035,Maharashtra,Palghar,Kalyan APMC,Mango,2026-08-17,1,5000.0,3750.0,1250.0,33.33,4000.0,6000.0
+81c7c63effd062d039626e5a7c85d7ff,Maharashtra,Palghar,Kalyan APMC,Onion,2026-03-30,1,1200.0,,,,1000.0,1400.0
+eba3d240fa7768488e4ec884703c6fd5,Maharashtra,Palghar,Kalyan APMC,Onion,2026-04-06,6,1050.0,1200.0,-150.0,-12.5,800.0,1400.0
+898ce7f0de97ef006e45c0e1c9d40afe,Maharashtra,Palghar,Kalyan APMC,Onion,2026-04-13,6,1133.33,1050.0,83.33,7.94,800.0,1500.0
+6b2025e051c719719da47b07fa66e504,Maharashtra,Palghar,Kalyan APMC,Onion,2026-04-20,7,1107.14,1133.33,-26.19,-2.31,700.0,1500.0
+cd717a66d35e1296ee89f8b41be34798,Maharashtra,Palghar,Kalyan APMC,Onion,2026-04-27,6,875.0,1107.14,-232.14,-20.97,500.0,1200.0
+8b8bb30675876585c1460547c5839b68,Maharashtra,Palghar,Kalyan APMC,Onion,2026-05-04,8,912.5,875.0,37.5,4.29,500.0,1300.0
+07050f456f93ac183b54e2ca476cf2da,Maharashtra,Palghar,Kalyan APMC,Onion,2026-05-11,8,1093.75,912.5,181.25,19.86,700.0,1300.0
+e6a5ae9ac1155865498691d7b5d152c8,Maharashtra,Palghar,Kalyan APMC,Onion,2026-05-18,6,1258.33,1093.75,164.58,15.05,900.0,1600.0
+eab47b665806e1cd00cd0da7574c45c0,Maharashtra,Palghar,Kalyan APMC,Onion,2026-05-25,3,1483.33,1258.33,225.0,17.88,1300.0,1600.0
+e52f4f93a4b8588484ca4c914b8ce021,Maharashtra,Palghar,Kalyan APMC,Onion,2026-06-01,2,1650.0,1483.33,166.67,11.24,1300.0,2000.0
+e604ea17ba5f1bf37302ac8339a421d0,Maharashtra,Palghar,Kalyan APMC,Onion,2026-06-08,4,1650.0,1650.0,0.0,0.0,1000.0,2000.0
+dfa2088caf592ebf08ad54f74ac2bd7c,Maharashtra,Palghar,Kalyan APMC,Onion,2026-06-15,4,1700.0,1650.0,50.0,3.03,800.0,2200.0
+24cf364377c957a9a76bfa3c924a7fd8,Maharashtra,Palghar,Kalyan APMC,Onion,2026-06-22,6,1950.33,1700.0,250.33,14.73,1400.0,2300.0
+66ee6d7180483ecd5ddbe8028afc0cc3,Maharashtra,Palghar,Kalyan APMC,Onion,2026-06-29,8,2075.0,1950.33,124.67,6.39,1500.0,2500.0
+c915504f97dbb0ab2e840b9ad16d877d,Maharashtra,Palghar,Kalyan APMC,Onion,2026-07-06,6,2125.0,2075.0,50.0,2.41,1600.0,3000.0
+391dd59dbb3966295ac5af37109e277d,Maharashtra,Palghar,Kalyan APMC,Onion,2026-07-13,4,2450.0,2125.0,325.0,15.29,1800.0,3000.0
+2f00ea61d651587d16bcf0dc0a363058,Maharashtra,Palghar,Kalyan APMC,Onion,2026-07-20,6,2133.33,2450.0,-316.67,-12.93,800.0,2700.0
+b86bd4f0e6b1d3c73946f2c7b57f814a,Maharashtra,Palghar,Kalyan APMC,Onion,2026-07-27,9,1994.44,2133.33,-138.89,-6.51,1200.0,3000.0
+595a115d46ae0d1c74870af31f7325e6,Maharashtra,Palghar,Kalyan APMC,Onion,2026-08-03,7,2121.43,1994.44,126.99,6.37,1500.0,2600.0
+b6a8109948678ac6d553c41f89bf98a5,Maharashtra,Palghar,Kalyan APMC,Onion,2026-08-10,11,2181.82,2121.43,60.39,2.85,1800.0,3000.0
+471a78cde9ccddf97291e68d1c20a921,Maharashtra,Palghar,Kalyan APMC,Onion,2026-08-17,12,2562.5,2181.82,380.68,17.45,1800.0,3200.0
+ad88480d97c4288a389bf4377a19bd26,Maharashtra,Palghar,Kalyan APMC,Onion,2026-08-24,7,3228.57,2562.5,666.07,25.99,2200.0,4200.0
+4cf732a21d57272c10626ce3c4c90c4e,Maharashtra,Palghar,Kalyan APMC,Onion,2026-08-31,2,4000.0,3228.57,771.43,23.89,3500.0,4300.0
+202c33b0cd5ed5f21d2eb098a8bef8c3,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-03-30,1,16000.0,,,,14000.0,18000.0
+224033c87558aded821b82659492a3fd,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-04-06,3,15166.67,16000.0,-833.33,-5.21,14000.0,18000.0
+3088ac612ea38b1eb271af46366559e3,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-04-13,4,14125.0,15166.67,-1041.67,-6.87,12000.0,15000.0
+76c3e34a4289fd6fdb85440fae2efacb,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-04-20,6,14500.0,14125.0,375.0,2.65,14000.0,15000.0
+99ce5b2a61283a3e38b62f0485079031,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-04-27,3,15000.0,14500.0,500.0,3.45,14000.0,16000.0
+422b6b06a99853f2bbce738ce5976377,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-05-04,4,15000.0,15000.0,0.0,0.0,14000.0,16000.0
+2cf3ffcfb4d51196d3532d6a98168f59,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-05-11,4,14250.0,15000.0,-750.0,-5.0,12000.0,16000.0
+c627da7c55a4dee667ec8b2347ae0f36,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-05-18,5,14100.0,14250.0,-150.0,-1.05,12000.0,16000.0
+23342930c9bbdebbea47827f9ad75d4d,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-05-25,3,14500.0,14100.0,400.0,2.84,13000.0,18500.0
+bc17e49b6b3fb76f39db8acec923a688,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-06-01,2,16750.0,14500.0,2250.0,15.52,14500.0,18500.0
+91254b78184e7362e4da62c97a41429a,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-06-08,2,15375.0,16750.0,-1375.0,-8.21,12000.0,18500.0
+c916251b97d4a32cacb467da1a41c206,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-06-15,3,13000.0,15375.0,-2375.0,-15.45,12000.0,14000.0
+2c253efc217fe4c0d551266bfbbf82c0,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-06-22,3,13000.0,13000.0,0.0,0.0,12000.0,14000.0
+54bfcfde321cca5813a76340dc977e42,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-06-29,1,13000.0,13000.0,0.0,0.0,12000.0,14000.0
+cc3e89817a75aa503c84258c020028e9,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-07-13,3,13000.0,13000.0,0.0,0.0,12000.0,14000.0
+86cc2cf993745c5dabea8603affdcd86,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-07-20,5,13000.0,13000.0,0.0,0.0,12000.0,14000.0
+abf42d4bf56ac1683b68c126915c3f13,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-07-27,5,14000.0,13000.0,1000.0,7.69,12000.0,16000.0
+b6009b58ee2bd8b2b58095fbea74e25e,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-08-03,5,14000.0,14000.0,0.0,0.0,12000.0,16000.0
+8aa841ab9554df32ea65c521c8a58d7c,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-08-10,5,14000.0,14000.0,0.0,0.0,12000.0,16000.0
+6c9a8317ddac4018470295f95b6072d2,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-08-17,4,14250.0,14000.0,250.0,1.79,12000.0,17000.0
+0bf3a3b7f9a10034c0eb2976954e66ee,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-08-24,5,15760.0,14250.0,1510.0,10.6,13200.0,16400.0
+914177b227cb5ac98ec38a953770016f,Maharashtra,Palghar,Kalyan APMC,"Sesamum(Sesame,Gingelly,Til)",2026-08-31,1,16200.0,15760.0,440.0,2.79,16000.0,16400.0
+dcfa03f3d231f2fb9d38968870e97a90,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-03-30,1,100000.0,,,,85000.0,104000.0
+9e4a32e30ec6c724598ffdd84f05b3d6,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-04-06,3,86666.67,100000.0,-13333.33,-13.33,75000.0,104000.0
+cfab560c789414d7764352512d4dfd8a,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-04-13,4,95000.0,86666.67,8333.33,9.62,75000.0,104000.0
+b1f24bc31930a5510b7b308f902a599b,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-04-20,6,96666.67,95000.0,1666.67,1.75,75000.0,104000.0
+c97f66913fba02ebc328f053adb06ac1,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-04-27,2,100000.0,96666.67,3333.33,3.45,85000.0,104000.0
+5885f5c184b5678a0644a6812208433c,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-05-04,4,100000.0,100000.0,0.0,0.0,85000.0,104000.0
+7617c9cfc98482be4254394e6ef55379,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-05-11,4,90000.0,100000.0,-10000.0,-10.0,75000.0,104000.0
+76da4672e74adad8afc60b9466dd56d9,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-05-18,5,100000.0,90000.0,10000.0,11.11,85000.0,104000.0
+4ee21fa1891127d87db88b7542534344,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-05-25,3,100000.0,100000.0,0.0,0.0,85000.0,104000.0
+d316b747580698ac9288e0e76a9017a1,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-06-01,2,100000.0,100000.0,0.0,0.0,85000.0,104000.0
+418e7090b4b40d230e932a6b77a98dc2,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-06-08,2,100000.0,100000.0,0.0,0.0,85000.0,104000.0
+3b3e829b5498a1c9969fcb79b8bd80c8,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-06-15,2,100000.0,100000.0,0.0,0.0,85000.0,104000.0
+34544167edbba299319e2d0195713b38,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-06-22,3,93333.33,100000.0,-6666.67,-6.67,75000.0,104000.0
+fed6d6d16a03f5c359747db6c57894c9,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-06-29,5,96000.0,93333.33,2666.67,2.86,75000.0,104000.0
+77fee64ad6256d093fc5bc9b404b3463,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-07-06,6,100000.0,96000.0,4000.0,4.17,85000.0,104000.0
+877a7e7a1b974a69599282d3e2f00a27,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-07-13,4,95000.0,100000.0,-5000.0,-5.0,75000.0,104000.0
+2406e6fc71c22c80e1b6da021ad25638,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-07-20,5,100000.0,95000.0,5000.0,5.26,85000.0,104000.0
+76d01ac8c688ef6cce673c2be9045af0,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-07-27,5,100000.0,100000.0,0.0,0.0,85000.0,104000.0
+48256860e37a52658d76a04c85684a82,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-08-03,5,100000.0,100000.0,0.0,0.0,85000.0,104000.0
+152c4c0287c38343987bd6ac25acbeef,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-08-10,6,100000.0,100000.0,0.0,0.0,85000.0,104000.0
+c98bac8cc48904c134eac60ee6375459,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-08-17,6,100000.0,100000.0,0.0,0.0,85000.0,104000.0
+4cd15bcb8713bd75c3e8ab5f7ca08bf6,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-08-24,5,100000.0,100000.0,0.0,0.0,85000.0,108000.0
+1748dd2c9d47cf5289431848d7a0ecb2,Maharashtra,Palghar,Kalyan APMC,She Buffalo,2026-08-31,2,100000.0,100000.0,0.0,0.0,85000.0,104000.0
+a1dffa552efae266f98e06b4be206579,Maharashtra,Palghar,Kalyan APMC,Spinach,2026-04-20,1,9.0,,,,7.0,10.0
+db3ac87a3bd0d3a74e3f76e3e810bf8f,Maharashtra,Palghar,Shahapur APMC,Cucumbar(Kheera),2026-03-30,1,2300.0,,,,2000.0,2500.0
+ecab9824ce5455c52c0847c148fc3e6d,Maharashtra,Palghar,Shahapur APMC,Cucumbar(Kheera),2026-04-06,5,2240.0,2300.0,-60.0,-2.61,1800.0,2500.0
+e80db41ca244346d6753104c1aba4540,Maharashtra,Palghar,Shahapur APMC,Cucumbar(Kheera),2026-04-13,3,2100.0,2240.0,-140.0,-6.25,1800.0,2500.0
+eeda8bcf64f56c3a2461e6c16e5b9440,Maharashtra,Palghar,Shahapur APMC,Cucumbar(Kheera),2026-06-08,1,3300.0,2100.0,1200.0,57.14,3000.0,3500.0
+c7bb337052647f5a5e3c92a0c670e99b,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-03-30,1,4500.0,,,,4000.0,5000.0
+303790282ead65a00858920b674e97d3,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-04-06,3,3833.33,4500.0,-666.67,-14.81,3000.0,5000.0
+38f36dcf428d29e6f5f4c39c9c4bf301,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-04-13,2,2375.0,3833.33,-1458.33,-38.04,2000.0,3000.0
+296d348f10ea55b68a23c5a74b2b7d6c,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-04-20,6,2308.33,2375.0,-66.67,-2.81,1000.0,3000.0
+30b5fb13e44f8f5fbe7f9de58eecef04,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-04-27,1,2500.0,2308.33,191.67,8.3,2000.0,3000.0
+75643df5767f97a4b6db587541e8a9b7,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-05-04,4,2837.5,2500.0,337.5,13.5,2000.0,4000.0
+d54b7628b78cade85ca45f3073961ac2,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-05-11,3,1916.67,2837.5,-920.83,-32.45,1500.0,3000.0
+c3b61a91aec63ccc4e7bd5e256623d42,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-05-18,5,2550.0,1916.67,633.33,33.04,2000.0,3000.0
+879c07b4b8c6b219d9838caeb3dfa5d1,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-05-25,3,2833.33,2550.0,283.33,11.11,2000.0,4000.0
+bbfb131009ea62949862b9b7687a4749,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-06-01,2,2700.0,2833.33,-133.33,-4.71,2500.0,3000.0
+e3b0dd956b8c318a2200157dc53f1cb2,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-06-08,2,2500.0,2700.0,-200.0,-7.41,2000.0,3000.0
+dd74bc0e88763ae95c9824cb56e365ec,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-06-15,2,3750.0,2500.0,1250.0,50.0,3000.0,4500.0
+f39e81410614d0a5acc9478bd3db6c97,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-06-22,3,3618.67,3750.0,-131.33,-3.5,3000.0,4000.0
+39942052880e5d1168fa9d71239cb7e8,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-06-29,5,3430.0,3618.67,-188.67,-5.21,2800.0,4000.0
+458515a47f035a72ce90bbcb743aa7f4,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-07-06,6,3666.67,3430.0,236.67,6.9,3000.0,4200.0
+57fc8a4f947895aeedb29f34623a5bf2,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-07-13,3,4833.33,3666.67,1166.66,31.82,3000.0,6000.0
+90e36d610dab1ebd227b9e94a1031c86,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-07-20,5,3470.0,4833.33,-1363.33,-28.21,2800.0,4500.0
+37d1d04df176aa442c1e582595bc36c5,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-07-27,5,2380.0,3470.0,-1090.0,-31.41,1800.0,3000.0
+6cd7457fc551febb05c2c0ae82584d54,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-08-03,5,2500.0,2380.0,120.0,5.04,1500.0,4000.0
+6c8acd160917adf9f098a620842fa500,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-08-10,6,2958.33,2500.0,458.33,18.33,2000.0,4000.0
+7daa94786485f59c8d8e887beaed5c60,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-08-17,6,2625.0,2958.33,-333.33,-11.27,1000.0,4000.0
+6ffccefcc1b2ec84ee63380f9f45f3f3,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-08-24,4,2437.5,2625.0,-187.5,-7.14,1200.0,4000.0
+a23840485649585ab5100ad0890d680a,Maharashtra,Palghar,Kalyan APMC,Bhindi(Ladies Finger),2026-08-31,2,1750.0,2437.5,-687.5,-28.21,1500.0,2000.0
+e5b0e5e073aaad0f5ac9c9ae009c17ce,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-03-30,1,10500.0,,,,10300.0,10800.0
+53da288c0a5a87008727d573845ec0af,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-04-06,3,11000.0,10500.0,500.0,4.76,10300.0,13000.0
+13ff903a9a2c2dce5daa009a662e8d94,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-04-13,4,11825.0,11000.0,825.0,7.5,10000.0,15000.0
+3ef3a59d6990c1601003b1ba3a17566c,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-04-20,6,12500.0,11825.0,675.0,5.71,10000.0,15000.0
+22bdafd488c405958d0b13f314b73927,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-04-27,3,11833.33,12500.0,-666.67,-5.33,10000.0,15000.0
+dedff285caff077732dc28b591698788,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-05-04,4,10500.0,11833.33,-1333.33,-11.27,10000.0,11000.0
+455cea2ec5be437d349239db3d63c858,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-05-11,4,11000.0,10500.0,500.0,4.76,10000.0,12000.0
+3205b7317847ae1a9e5e2bd57156cb23,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-05-18,5,11000.0,11000.0,0.0,0.0,10000.0,12000.0
+01eb9809256208a471512028555ced7d,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-05-25,3,9133.33,11000.0,-1866.67,-16.97,8200.0,10800.0
+ec882d5ad5436343f4db33485dbcb152,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-06-01,2,10500.0,9133.33,1366.67,14.96,10000.0,11000.0
+ec0ea0dd53380bb42fbaa31dd0de909e,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-06-08,2,10850.0,10500.0,350.0,3.33,10000.0,12000.0
+ac9d12097997e79020c7e1a59bd7d55f,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-06-15,3,11250.0,10850.0,400.0,3.69,10500.0,12000.0
+79c0cec38147254692f5de123851204f,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-06-22,3,11250.0,11250.0,0.0,0.0,10500.0,12000.0
+f78168acd174f257f241b48bae74db1d,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-06-29,5,10800.0,11250.0,-450.0,-4.0,10500.0,12000.0
+6407f1d66db684baa0003707fe058b83,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-07-06,6,11241.67,10800.0,441.67,4.09,10500.0,12000.0
+82a7c64368872091e19230cc2526cf56,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-07-13,5,12100.0,11241.67,858.33,7.64,11000.0,13000.0
+c043950fa5ae56a08bb3ba751ecc7bc9,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-07-20,5,12500.0,12100.0,400.0,3.31,12000.0,13000.0
+c18bd674b3cb20bc8389dc30c4852a8d,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-07-27,5,12100.0,12500.0,-400.0,-3.2,11500.0,13000.0
+89d206800b790d546577e57de0df43e4,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-08-03,5,12000.0,12100.0,-100.0,-0.83,11500.0,12500.0
+02d6d68d7a6f73a2acfadfb4895fd39a,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-08-10,6,11583.33,12000.0,-416.67,-3.47,9000.0,12500.0
+3374f3b1de66ad37ef69aff23e66e0ce,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-08-17,6,12500.0,11583.33,916.67,7.91,10800.0,14400.0
+7484558c3a19f6210470af711bdfbb94,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-08-24,5,9760.0,12500.0,-2740.0,-21.92,9200.0,11200.0
+cf0f7e5f11b0fdbfa7f171427f4c9fa2,Maharashtra,Palghar,Kalyan APMC,Black Gram(Urd Beans)(Whole),2026-08-31,2,11725.0,9760.0,1965.0,20.13,9200.0,14400.0
+50c1b63966a3f6caf427f70376030e63,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-03-30,1,5500.0,,,,5000.0,6000.0
+e222f0287835018234584ee2c4f19a06,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-04-06,3,5083.33,5500.0,-416.67,-7.58,4000.0,6000.0
+deefcef8bfc7ad5af2c98b11b0e4b636,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-04-13,3,4666.67,5083.33,-416.66,-8.2,3000.0,6000.0
+e7bb8118a84476de33289cd1065a8bbb,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-04-20,4,4500.0,4666.67,-166.67,-3.57,4000.0,5000.0
+42159853ba8d01dcd2fb35aa8ee9e1a8,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-04-27,2,3000.0,4500.0,-1500.0,-33.33,2500.0,3500.0
+a6abdeeeb4543aeab514ac9a94c40b60,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-05-04,3,2833.33,3000.0,-166.67,-5.56,1800.0,4000.0
+a430696b0f4eda232c6663d9ed73142b,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-05-11,1,2500.0,2833.33,-333.33,-11.76,2000.0,3000.0
+8f6a37cf739792a0ba57ebc1744fcbb9,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-05-18,2,5250.0,2500.0,2750.0,110.0,4000.0,6000.0
+0ff8e70b58340617cfbdf21394ccf4e7,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-05-25,3,4166.67,5250.0,-1083.33,-20.63,3000.0,5000.0
+76babc2e1d698f6c92731f9d9c01b6c9,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-06-01,2,4000.0,4166.67,-166.67,-4.0,3500.0,4500.0
+744dff4549b151e96be1d2a4c964a35e,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-06-08,2,3500.0,4000.0,-500.0,-12.5,3000.0,4000.0
+91ac396efa6f554c453c8f04a018ba23,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-06-15,1,4000.0,3500.0,500.0,14.29,3000.0,5000.0
+0c13fffa81e05e9ee5145b8c4a256cac,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-06-22,3,3016.67,4000.0,-983.33,-24.58,2500.0,3500.0
+77423057cb4b1893e5d2effad3d3f753,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-06-29,5,4180.0,3016.67,1163.33,38.56,2500.0,6000.0
+fabeeef19431e220883eebbd5ad4cead,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-07-06,5,4100.0,4180.0,-80.0,-1.91,3000.0,5000.0
+0464cfb0ba4b4bfa0f624952a6c9d3fe,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-07-13,3,5166.67,4100.0,1066.67,26.02,4000.0,6000.0
+aaa713b73e74a60a5a12894b3f7701bd,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-07-20,5,5390.0,5166.67,223.33,4.32,4500.0,6000.0
+f4e64f4b30e89f6f05599eeef61df477,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-07-27,5,4740.0,5390.0,-650.0,-12.06,3500.0,6000.0
+aa2cd41c58ff1502742ba31f2b38616a,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-08-03,5,3450.0,4740.0,-1290.0,-27.22,2500.0,5000.0
+18558f34e5042a6066de793c82e752ac,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-08-10,6,3633.33,3450.0,183.33,5.31,3000.0,4500.0
+84cc7d6c1ddf584320d1cb47729fed9c,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-08-17,4,3625.0,3633.33,-8.33,-0.23,3000.0,4000.0
+a5f7df8b9f15b95947cf083a532049ce,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-08-24,4,3625.0,3625.0,0.0,0.0,3000.0,4500.0
+1881fe0f74b5cd67699e7fe38139445c,Maharashtra,Palghar,Kalyan APMC,Elephant Yam(Suran)/Amorphophallus,2026-08-31,2,3625.0,3625.0,0.0,0.0,3000.0,5000.0
+843ac984f0d3800c670e40b685d4da7f,Maharashtra,Palghar,Kalyan APMC,Papaya,2026-04-13,1,3000.0,,,,2000.0,4000.0
+f1e6e0ee530a82e1fe10e66e7e5578b9,Maharashtra,Palghar,Kalyan APMC,Papaya,2026-05-18,1,3000.0,3000.0,0.0,0.0,2000.0,4000.0
+8f4d9067ab27db7640816a79145ffc67,Maharashtra,Palghar,Kalyan APMC,Papaya,2026-05-25,1,2500.0,3000.0,-500.0,-16.67,2000.0,3000.0
+e0fdc4e77005396deafddbd90c603c1e,Maharashtra,Palghar,Kalyan APMC,Papaya,2026-06-08,1,1600.0,2500.0,-900.0,-36.0,1200.0,2000.0
+c358ac6eea262075c6498726b71b1170,Maharashtra,Palghar,Kalyan APMC,Papaya,2026-06-22,1,2250.0,1600.0,650.0,40.63,2000.0,2500.0
+a028514853546ccadd4d389482981335,Maharashtra,Palghar,Kalyan APMC,Papaya,2026-06-29,4,1937.5,2250.0,-312.5,-13.89,1500.0,2500.0
+94ee124fcdaa07bbebd7fd0d5e903374,Maharashtra,Palghar,Kalyan APMC,Papaya,2026-07-06,2,1775.0,1937.5,-162.5,-8.39,1500.0,2000.0
+ac25efd2aab35e864ef2d8380702550b,Maharashtra,Palghar,Kalyan APMC,Papaya,2026-07-13,2,1750.0,1775.0,-25.0,-1.41,1500.0,2000.0
+4fdd31cb6f6b92b6d8d7793945ddfb74,Maharashtra,Palghar,Kalyan APMC,Papaya,2026-07-20,1,1600.0,1750.0,-150.0,-8.57,1200.0,2000.0
+1ec0346df772f14fade6f26a4c5c81cb,Maharashtra,Palghar,Kalyan APMC,Papaya,2026-07-27,4,2287.5,1600.0,687.5,42.97,1000.0,4000.0
+8cf8a8ab7db988526afbcefb3d71c617,Maharashtra,Palghar,Kalyan APMC,Papaya,2026-08-03,4,2625.0,2287.5,337.5,14.75,1000.0,4000.0
+de9dac937e691755f45a00bf5aff9adb,Maharashtra,Palghar,Kalyan APMC,Papaya,2026-08-10,1,3000.0,2625.0,375.0,14.29,2000.0,4000.0
+c7083c6aecabc80fe2a8cfcff0ee8179,Maharashtra,Palghar,Kalyan APMC,Papaya,2026-08-17,2,3200.0,3000.0,200.0,6.67,2800.0,3500.0
+969579f8cf286c4c6aed2a0c90d7f5d1,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-04-06,1,450.0,,,,400.0,500.0
+68b7da56f264ec1e50fb3204bee818a5,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-04-13,1,1750.0,450.0,1300.0,288.89,1500.0,2000.0
+75e703ea52eeaf18fd71459362f0f08b,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-04-20,1,2200.0,1750.0,450.0,25.71,2000.0,2500.0
+85c5655bab03c4adb6b83c4e604b6f51,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-05-11,2,2375.0,2200.0,175.0,7.95,1800.0,2700.0
+f44ef5232e11f1c580037a97fd9c6f08,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-05-18,4,2812.5,2375.0,437.5,18.42,2000.0,3500.0
+1dc9ec70e8bda15fb9441fe12ab1243e,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-05-25,2,1500.0,2812.5,-1312.5,-46.67,1000.0,2000.0
+202056cc614f279b7c2b8b25321c6d04,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-06-22,2,3175.0,1500.0,1675.0,111.67,2500.0,4000.0
+b19630781996b6b2e96215120feba709,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-06-29,3,1500.0,3175.0,-1675.0,-52.76,800.0,2500.0
+5371eaffb10ce9c2ca15ed4a2c8efa63,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-07-06,3,1100.0,1500.0,-400.0,-26.67,1000.0,1200.0
+d44cfd475a2f4776a06285764db5102a,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-07-13,1,900.0,1100.0,-200.0,-18.18,800.0,1000.0
+7773ec1d2b00c551ca254a99d7934cbe,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-07-20,5,655.0,900.0,-245.0,-27.22,450.0,900.0
+9d4500980f247a396b37b331688ac40a,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-07-27,5,700.0,655.0,45.0,6.87,600.0,800.0
+cb0e3c1b8e1b92475302231760077108,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-08-03,5,575.0,700.0,-125.0,-17.86,350.0,800.0
+e3d6b5e02ebc9123f2cb85e4a9b71974,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-08-10,6,533.33,575.0,-41.67,-7.25,400.0,600.0
+1a3bf4b5495ec4a3ddd5377eb229b0e8,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-08-17,6,566.67,533.33,33.34,6.25,400.0,700.0
+041f9de758b0541e01509b3c867c1ae9,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-08-24,3,683.33,566.67,116.66,20.59,300.0,1200.0
+39a1b9bf805c51a85b5a94d5dff2ba07,Maharashtra,Palghar,Kalyan APMC,Tomato,2026-08-31,1,550.0,683.33,-133.33,-19.51,500.0,600.0
+daf33d9fa31995410b6d77338d6c39cb,Maharashtra,Palghar,Palghar APMC,Rice,2026-03-30,4,4867.5,,,,4575.0,5245.0
+15b1d6aa2d5304ed89428422b8f68046,Maharashtra,Palghar,Palghar APMC,Rice,2026-04-06,6,5257.67,4867.5,390.17,8.02,4950.0,5500.0
+8dcf2818ad19d6cf0bd4903595707888,Maharashtra,Palghar,Palghar APMC,Rice,2026-04-13,7,4906.57,5257.67,-351.1,-6.68,4400.0,5501.0
+1b1ab813709a2c5d74821a3d121b09ed,Maharashtra,Palghar,Palghar APMC,Rice,2026-04-20,6,4066.67,4906.57,-839.9,-17.12,3850.0,4250.0
+e3fdeb7ace2dc9e3d9b8d22de50ec194,Maharashtra,Palghar,Palghar APMC,Rice,2026-04-27,7,4496.43,4066.67,429.76,10.57,4125.0,4950.0
+82b686bde93229bae05ba426337e76a7,Maharashtra,Palghar,Palghar APMC,Rice,2026-05-04,6,4683.83,4496.43,187.4,4.17,4400.0,4851.0
+66d96b2c70b996d9c2c4a51e0e7b2eaa,Maharashtra,Palghar,Palghar APMC,Rice,2026-05-11,7,4432.86,4683.83,-250.97,-5.36,4125.0,4600.0
+766fcae095d609cca7d1b67d8491c802,Maharashtra,Palghar,Palghar APMC,Rice,2026-05-18,6,4405.0,4432.86,-27.86,-0.63,4275.0,4550.0
+dcd0c4bc4d568762eeb545e497ad2963,Maharashtra,Palghar,Palghar APMC,Rice,2026-05-25,7,4729.0,4405.0,324.0,7.36,4575.0,4901.0
+5e8b3c96d74534f6d77000fd003a6b74,Maharashtra,Palghar,Palghar APMC,Rice,2026-06-01,7,4709.57,4729.0,-19.43,-0.41,4540.0,4901.0
+388aba94cf33cc715b3bfb2303639cb0,Maharashtra,Palghar,Palghar APMC,Rice,2026-06-08,7,4369.29,4709.57,-340.28,-7.23,4035.0,4600.0
+3094b227eb587b5ab43fece5e25b82ad,Maharashtra,Palghar,Palghar APMC,Rice,2026-06-15,7,4627.43,4369.29,258.14,5.91,4540.0,4851.0
+6a14ea53e15bdac65796e0a084027e9d,Maharashtra,Palghar,Palghar APMC,Rice,2026-06-22,5,4464.0,4627.43,-163.43,-3.53,4295.0,4650.0
+89a73054cb2f71b22cd0e666c2ccc5df,Maharashtra,Palghar,Palghar APMC,Rice,2026-06-29,7,4485.29,4464.0,21.29,0.48,4305.0,4601.0
+eccc4fc1ced478e47195be641a2c6bab,Maharashtra,Palghar,Palghar APMC,Rice,2026-07-06,6,4441.67,4485.29,-43.62,-0.97,4275.0,4600.0
+7847fe7f0518115168f08bc920202961,Maharashtra,Palghar,Palghar APMC,Rice,2026-07-13,7,4969.57,4441.67,527.9,11.89,4605.0,5275.0
+2063aca5fb0dbe9c8402d339a436ace8,Maharashtra,Palghar,Palghar APMC,Rice,2026-07-20,6,5354.33,4969.57,384.76,7.74,5001.0,5650.0
+fe694ffda9a12146cc4c5ca723b2e964,Maharashtra,Palghar,Palghar APMC,Rice,2026-07-27,7,5178.86,5354.33,-175.47,-3.28,4700.0,5501.0
+63ceedc0b9447e88a35bf60efe87c108,Maharashtra,Palghar,Palghar APMC,Rice,2026-08-03,7,5143.71,5178.86,-35.15,-0.68,4700.0,5345.0
+93d8204eee572b05f4fdb8fd2ac1bfea,Maharashtra,Palghar,Palghar APMC,Rice,2026-08-10,6,4904.67,5143.71,-239.04,-4.65,4700.0,5275.0
+20bd99d07caf6841ccc34dbe980d7a67,Maharashtra,Palghar,Palghar APMC,Rice,2026-08-17,6,4641.67,4904.67,-263.0,-5.36,4400.0,4850.0
+0e36b5bc50ee188fc31f248db2e29e90,Maharashtra,Palghar,Palghar APMC,Rice,2026-08-24,7,4846.71,4641.67,205.04,4.42,4400.0,5501.0
+7d3c5beae1ea8f67578d35323f5d9b14,Maharashtra,Palghar,Palghar APMC,Rice,2026-08-31,3,4758.67,4846.71,-88.04,-1.82,4500.0,4975.0
+29fb9ff7226d49fe7c4c4ed893527557,Maharashtra,Palghar,Shahapur APMC,Bitter gourd,2026-03-30,1,2500.0,,,,2000.0,3000.0
+09d69f9b1137e8dd5fccc9e5581a6980,Maharashtra,Palghar,Shahapur APMC,Bitter gourd,2026-04-06,5,2500.0,2500.0,0.0,0.0,2000.0,3000.0
+fa0aac9e18078324bf5e6791132bab72,Maharashtra,Palghar,Shahapur APMC,Bitter gourd,2026-04-13,3,2500.0,2500.0,0.0,0.0,2000.0,3000.0
+60353f15177000cdb612a512cd683efd,Maharashtra,Palghar,Shahapur APMC,Bitter gourd,2026-05-04,1,2800.0,2500.0,300.0,12.0,2500.0,3000.0
+64ed161d9f4fc5201853ac56a5727e9c,Maharashtra,Palghar,APMC  VASAI,Rice,2026-07-27,1,3425.0,,,,2860.0,3960.0
+cf5e4d0b005d3c45862aaa2e71ddad27,Maharashtra,Palghar,APMC  VASAI,Rice,2026-08-03,4,3855.0,3425.0,430.0,12.55,2795.0,4960.0
+73f44e70862363523b336caea1c1f449,Maharashtra,Palghar,APMC  VASAI,Rice,2026-08-10,5,3933.0,3855.0,78.0,2.02,2980.0,4850.0
+70e305b38f8899945bd2fc89ea200e87,Maharashtra,Palghar,APMC  VASAI,Rice,2026-08-17,5,3960.0,3933.0,27.0,0.69,2980.0,5350.0
+4a139aa2cd5ea39005b3fe3fc382c623,Maharashtra,Palghar,APMC  VASAI,Rice,2026-08-24,6,4011.67,3960.0,51.67,1.3,2980.0,4970.0
+4189e235434388c50ad1e75321be2128,Maharashtra,Palghar,APMC  VASAI,Rice,2026-08-31,5,4107.0,4011.67,95.33,2.38,2980.0,5350.0
+74e3742fa2526c9e8433fdba9aed63eb,Maharashtra,Palghar,APMC  VASAI,Rice,2026-09-07,5,4156.0,4107.0,49.0,1.19,2795.0,4970.0
+3c613e5a4759da61f9357fcea89ef6e6,Maharashtra,Palghar,APMC  VASAI,Rice,2026-09-14,5,4122.0,4156.0,-34.0,-0.82,2560.0,5280.0
+e554853c109ac36ecd2400e60b1cb9ec,Maharashtra,Palghar,APMC  VASAI,Rice,2026-09-21,5,3862.0,4122.0,-260.0,-6.31,2560.0,4850.0
+89e97d1b6dfad92fad1f55783d99af84,Maharashtra,Palghar,APMC  VASAI,Rice,2026-09-28,5,3521.0,3862.0,-341.0,-8.83,2655.0,4850.0
+55f2b87af50628d17aaaa06956eb37ce,Maharashtra,Palghar,APMC  VASAI,Rice,2026-10-05,5,4238.0,3521.0,717.0,20.36,2980.0,4850.0
+bd7875bb0c772d0e1efbd5b69c13d050,Maharashtra,Palghar,APMC  VASAI,Rice,2026-10-12,6,3859.17,4238.0,-378.83,-8.94,2560.0,4850.0
+4619f3eed771d1d9ea740e2aee63f5da,Maharashtra,Palghar,APMC  VASAI,Rice,2026-10-19,4,3967.5,3859.17,108.33,2.81,2655.0,4760.0
+ec04f6aea9caf756e5d9d5dfccc58487,Maharashtra,Palghar,APMC  VASAI,Rice,2026-10-26,5,3574.0,3967.5,-393.5,-9.92,2560.0,4920.0
+c828e210d84ed7a3a5ace90764b60550,Maharashtra,Palghar,APMC  VASAI,Rice,2026-11-02,5,3860.0,3574.0,286.0,8.0,2560.0,5280.0
+6ae39f8347880a4fb80797a730b9c381,Maharashtra,Palghar,APMC  VASAI,Rice,2026-11-09,4,3992.5,3860.0,132.5,3.43,2560.0,4850.0
+9f143bd419fa845e7596f6c0af077b65,Maharashtra,Palghar,APMC  VASAI,Rice,2026-11-16,6,3956.67,3992.5,-35.83,-0.9,2560.0,4850.0
+6314a3bb7e6fbf212b8fd44e4996c3a1,Maharashtra,Palghar,APMC  VASAI,Rice,2026-11-23,6,3846.67,3956.67,-110.0,-2.78,2560.0,4850.0
+1cb9ff62cb0c672ef0c1b2a317dde9d5,Maharashtra,Palghar,APMC  VASAI,Rice,2026-11-30,6,3645.83,3846.67,-200.84,-5.22,2790.0,4960.0
+fb73c6d3855132f680fb423124f895f6,Maharashtra,Palghar,APMC  VASAI,Rice,2026-12-07,3,3566.67,3645.83,-79.16,-2.17,2790.0,4850.0
+69829c82ae3b323f3d273275042139c5,Maharashtra,Palghar,APMC VASAI,Rice,2026-06-29,3,3613.33,,,,2795.0,4850.0
+7122e7f01fbe43b276afd752864547ca,Maharashtra,Palghar,APMC VASAI,Rice,2026-07-06,2,4020.0,3613.33,406.67,11.25,3250.0,4920.0
+da1f05e0a41ba991c78a4b7aa9e000f1,Maharashtra,Palghar,APMC VASAI,Rice,2026-07-13,6,3719.17,4020.0,-300.83,-7.48,2795.0,5350.0
+84fcf4673154f1a7fb9e032cc7a2ac6b,Maharashtra,Palghar,APMC VASAI,Rice,2026-07-20,4,4007.5,3719.17,288.33,7.75,3150.0,4960.0
+0c6a0474f4f6e3c3e9a9f59286b7729b,Maharashtra,Palghar,APMC VASAI,Rice,2026-07-27,5,3955.0,4007.5,-52.5,-1.31,2860.0,4960.0
+1287c440a0aa6b2c11539fc686401cdb,Maharashtra,Palghar,APMC VASAI,Rice,2026-08-03,4,3855.0,3955.0,-100.0,-2.53,2795.0,4960.0
+51aac7250bd2959e1405c432503fd54f,Maharashtra,Palghar,APMC VASAI,Rice,2026-08-10,5,3933.0,3855.0,78.0,2.02,2980.0,4850.0
+fe8c61746d7f87cb20345702f437dc8b,Maharashtra,Palghar,APMC VASAI,Rice,2026-08-17,5,3960.0,3933.0,27.0,0.69,2980.0,5350.0
+06607934e7af00243e1380eb2101871e,Maharashtra,Palghar,APMC VASAI,Rice,2026-08-24,6,4011.67,3960.0,51.67,1.3,2980.0,4970.0
+b51ed9e47fcd54eb13ed3c60282781af,Maharashtra,Palghar,APMC VASAI,Rice,2026-08-31,3,4286.67,4011.67,275.0,6.86,3250.0,5350.0
+02128a760f98b434833ce775c9519313,Maharashtra,Palghar,Kalyan APMC,Lime,2026-03-30,1,7500.0,,,,7000.0,8000.0
+2b37312cdbc1851604033e862857ab42,Maharashtra,Palghar,Kalyan APMC,Lime,2026-04-06,2,6625.0,7500.0,-875.0,-11.67,5000.0,8000.0
+b5bc8099e5848b36de09a9cb1f740bf1,Maharashtra,Palghar,Kalyan APMC,Lime,2026-04-13,3,9333.33,6625.0,2708.33,40.88,5500.0,12000.0
+a9bb0c7f7cc6ebcbb0fdb989cb0b8d83,Maharashtra,Palghar,Kalyan APMC,Lime,2026-04-20,4,10125.0,9333.33,791.67,8.48,6000.0,12000.0
+d6b7efa57cd7eb20e23f53a82ae6fe1c,Maharashtra,Palghar,Kalyan APMC,Lime,2026-04-27,2,10000.0,10125.0,-125.0,-1.23,8000.0,12000.0
+5ea631492ba9d5bc09a7ca9537ba644c,Maharashtra,Palghar,Kalyan APMC,Lime,2026-05-04,3,10000.0,10000.0,0.0,0.0,7500.0,12500.0
+ee6034de17a0fc1c7e57eca3ffc74c8e,Maharashtra,Palghar,Kalyan APMC,Lime,2026-05-11,3,8333.33,10000.0,-1666.67,-16.67,7000.0,12000.0
+474aab82d93625c2c87733a281e75407,Maharashtra,Palghar,Kalyan APMC,Lime,2026-05-18,3,7833.33,8333.33,-500.0,-6.0,6000.0,10000.0
+aaa0df30907b3dfb50e71e5c0cfce2ff,Maharashtra,Palghar,Kalyan APMC,Lime,2026-05-25,3,5250.0,7833.33,-2583.33,-32.98,4000.0,6000.0
+711a091e4de266e8cb993c658e83f47f,Maharashtra,Palghar,Kalyan APMC,Lime,2026-06-01,2,6000.0,5250.0,750.0,14.29,5000.0,7000.0
+51ddc0eefd0713c1f903bbb3ce83052e,Maharashtra,Palghar,Kalyan APMC,Lime,2026-06-08,2,7000.0,6000.0,1000.0,16.67,6000.0,8000.0
+70c3704fda51169f69223581a92b8611,Maharashtra,Palghar,Kalyan APMC,Lime,2026-06-15,1,6000.0,7000.0,-1000.0,-14.29,5000.0,7000.0
+1c8374c651742ba1f886e5de1be6ac59,Maharashtra,Palghar,Kalyan APMC,Lime,2026-06-22,2,5000.0,6000.0,-1000.0,-16.67,4000.0,6500.0
+6bbc219244a7c7ff1cb2ec3cae5d5339,Maharashtra,Palghar,Kalyan APMC,Lime,2026-06-29,4,5250.0,5000.0,250.0,5.0,4000.0,6000.0
+b7dc0449577e6efea5952c933afb2b35,Maharashtra,Palghar,Kalyan APMC,Lime,2026-07-06,5,5400.0,5250.0,150.0,2.86,4000.0,6000.0
+9b1451d55470f6310ca8a34fb3ec1f8d,Maharashtra,Palghar,Kalyan APMC,Lime,2026-07-13,2,4800.0,5400.0,-600.0,-11.11,4500.0,5000.0
+14dbba1963141482d4cf7d2f3e7ef009,Maharashtra,Palghar,Kalyan APMC,Lime,2026-07-20,5,4900.0,4800.0,100.0,2.08,4000.0,6000.0
+cf6f977d98fe085c23bd6d029c541f15,Maharashtra,Palghar,Kalyan APMC,Lime,2026-07-27,5,4400.0,4900.0,-500.0,-10.2,3000.0,6000.0
+0999600828791e354e324683520a9a90,Maharashtra,Palghar,Kalyan APMC,Lime,2026-08-03,4,4625.0,4400.0,225.0,5.11,3000.0,7000.0
+fef87439ee12d0debb6f8e5bceed39fa,Maharashtra,Palghar,Kalyan APMC,Lime,2026-08-10,5,3650.0,4625.0,-975.0,-21.08,2000.0,6000.0
+1dafbb4bccd8256be4e73d2bd6b306d8,Maharashtra,Palghar,Kalyan APMC,Lime,2026-08-17,4,3437.5,3650.0,-212.5,-5.82,2000.0,5000.0
+812e5ea52b5249e6664918df51aa0b02,Maharashtra,Palghar,Kalyan APMC,Lime,2026-08-24,1,4500.0,3437.5,1062.5,30.91,4000.0,5000.0
+3b9db7b436c6c611c47df80fffbf3cc6,Maharashtra,Palghar,Kalyan APMC,Lime,2026-08-31,1,5000.0,4500.0,500.0,11.11,4000.0,6000.0
+e60dbf7e8237cdd6a3dbe08c2f605f48,Maharashtra,Palghar,Shahapur APMC,Ridgeguard(Tori),2026-03-30,1,2800.0,,,,2500.0,3000.0
+624917d96f3fdfc4d4ac7fdd09c02054,Maharashtra,Palghar,Shahapur APMC,Ridgeguard(Tori),2026-04-06,5,3300.0,2800.0,500.0,17.86,2500.0,4000.0
+e7aed2aaad00e77337b0164e2773e1dc,Maharashtra,Palghar,Shahapur APMC,Ridgeguard(Tori),2026-04-13,3,2866.67,3300.0,-433.33,-13.13,2300.0,3500.0
+3b77186b76eb36ae9b6d80b767e3a2bc,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-04-06,2,3500.0,,,,3000.0,4000.0
+a59c2d4f332a4abf769dad779a01e1b6,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-04-13,3,2100.0,3500.0,-1400.0,-40.0,1100.0,2500.0
+a980d0f4823da917da8b0febefd911f3,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-04-20,4,1625.0,2100.0,-475.0,-22.62,1000.0,2500.0
+e6d9efaff570bc51ac4572c30b03be99,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-04-27,2,2000.0,1625.0,375.0,23.08,1500.0,2500.0
+e91c0c729a3e3eb991727f457c1cfb35,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-05-04,2,2800.0,2000.0,800.0,40.0,1500.0,4000.0
+736323e108d4d4579c4f8e5a24e88b07,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-05-11,3,1633.33,2800.0,-1166.67,-41.67,1200.0,2500.0
+7675e73b4a16e8677af53af37ff25091,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-05-18,4,1762.5,1633.33,129.17,7.91,1400.0,2500.0
+562d8129541cfba9de8b87c3493308a3,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-05-25,3,1750.0,1762.5,-12.5,-0.71,1500.0,2000.0
+1c0d727e769138f4bb04c746f5543d4f,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-06-01,2,1625.0,1750.0,-125.0,-7.14,1300.0,2000.0
+11d5e935b8136bb69bdd2c3303ef0dc1,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-06-08,2,1500.0,1625.0,-125.0,-7.69,1000.0,2000.0
+0aafeb1045f39da1453f34101c243a0c,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-06-15,1,2350.0,1500.0,850.0,56.67,1500.0,3200.0
+a0fb359b1eef737bbbc6c63a7bf96f87,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-06-22,3,2400.0,2350.0,50.0,2.13,1800.0,3000.0
+bad063322495b36d417e10fab9620663,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-06-29,5,2240.0,2400.0,-160.0,-6.67,1800.0,2500.0
+370fbed6e8305808dbfa9a0cd58c495d,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-07-06,5,2540.0,2240.0,300.0,13.39,2000.0,3000.0
+3b87521a4259896e887f61aba8cb4851,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-07-13,3,2533.33,2540.0,-6.67,-0.26,2000.0,3000.0
+dbc35a24522c4f093577bac346760ec7,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-07-20,5,2840.0,2533.33,306.67,12.11,2200.0,3500.0
+728c6bd95bff955a3eadb9e279a7e888,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-07-27,5,2580.0,2840.0,-260.0,-9.15,1800.0,3500.0
+55339c5525ffcbd7ebd2b66522a06b26,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-08-03,5,2930.0,2580.0,350.0,13.57,1800.0,4000.0
+5608a1877d0b4bd1bcc367cbdf22c5b0,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-08-10,6,2208.33,2930.0,-721.67,-24.63,1500.0,4000.0
+540745fcdfdf311ee2a4fd000d2ef0ff,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-08-17,4,1900.0,2208.33,-308.33,-13.96,1500.0,2500.0
+f31f1689cd2fd252f190c7faa9f73016,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-08-24,4,2750.0,1900.0,850.0,44.74,2000.0,4000.0
+984348fa829290979fbe36a8e2f1fe68,Maharashtra,Palghar,Kalyan APMC,Carrot,2026-08-31,2,2200.0,2750.0,-550.0,-20.0,1800.0,2500.0
+e59a1ff6316130e6479daff63829f57d,Maharashtra,Palghar,Kalyan APMC,Potato,2026-03-30,1,1150.0,,,,1000.0,1300.0
+c01808bcf711c077c2a985ff6005407e,Maharashtra,Palghar,Kalyan APMC,Potato,2026-04-06,3,1066.67,1150.0,-83.33,-7.25,800.0,1300.0
+73eccabd5ccc9d52b09d8acede76a275,Maharashtra,Palghar,Kalyan APMC,Potato,2026-04-13,4,1100.0,1066.67,33.33,3.12,800.0,1500.0
+d8618d59957958e21e5ae5f6cf7fb983,Maharashtra,Palghar,Kalyan APMC,Potato,2026-04-20,6,1250.0,1100.0,150.0,13.64,900.0,1500.0
+3b633667bc9c0f4349f81be0238b8a80,Maharashtra,Palghar,Kalyan APMC,Potato,2026-04-27,3,916.67,1250.0,-333.33,-26.67,600.0,1400.0
+445957ce51489dcd2c53bd89209676d4,Maharashtra,Palghar,Kalyan APMC,Potato,2026-05-04,4,712.5,916.67,-204.17,-22.27,500.0,900.0
+4f537ea1b88aedcd4c0c80cafdb3abf1,Maharashtra,Palghar,Kalyan APMC,Potato,2026-05-11,4,1100.0,712.5,387.5,54.39,800.0,1200.0
+092dd3ea3f400a25eb7f18fe5b4820fc,Maharashtra,Palghar,Kalyan APMC,Potato,2026-05-18,5,1100.0,1100.0,0.0,0.0,800.0,1400.0
+8ac7deb97648673aa21e957482ffa880,Maharashtra,Palghar,Kalyan APMC,Potato,2026-05-25,3,1250.0,1100.0,150.0,13.64,1200.0,1300.0
+14ad853e007f8b1fbe4123382b2656dd,Maharashtra,Palghar,Kalyan APMC,Potato,2026-06-01,2,1175.0,1250.0,-75.0,-6.0,1000.0,1300.0
+fe30823c7e76dffa6c9856f83dcd81d9,Maharashtra,Palghar,Kalyan APMC,Potato,2026-06-08,2,1150.0,1175.0,-25.0,-2.13,800.0,1500.0
+988137a487c07c59234209538c0fc8e1,Maharashtra,Palghar,Kalyan APMC,Potato,2026-06-15,2,1100.0,1150.0,-50.0,-4.35,900.0,1200.0
+ed3052fa9a1274b9c1c0559f5ee2f96e,Maharashtra,Palghar,Kalyan APMC,Potato,2026-06-22,3,1316.67,1100.0,216.67,19.7,1000.0,2000.0
+1e9e85cdfffc83b2c4b12e34deb7117b,Maharashtra,Palghar,Kalyan APMC,Potato,2026-06-29,5,1340.0,1316.67,23.33,1.77,1100.0,2000.0
+5ef6593482da4b51d998bd3a87db3a24,Maharashtra,Palghar,Kalyan APMC,Potato,2026-07-06,6,1383.33,1340.0,43.33,3.23,1200.0,1800.0
+cf4ddf933e87c7aee7a60f4c56799a08,Maharashtra,Palghar,Kalyan APMC,Potato,2026-07-13,4,1250.0,1383.33,-133.33,-9.64,1100.0,1400.0
+2986d365f1d87bc2b7d96b298428a8a4,Maharashtra,Palghar,Kalyan APMC,Potato,2026-07-20,5,1170.0,1250.0,-80.0,-6.4,1000.0,1300.0
+06429db7f7ae55626e5330df8c624de1,Maharashtra,Palghar,Kalyan APMC,Potato,2026-07-27,5,1160.0,1170.0,-10.0,-0.85,800.0,1500.0
+7ddc9b6f2ff48488cf197aa31e028814,Maharashtra,Palghar,Kalyan APMC,Potato,2026-08-03,5,1000.0,1160.0,-160.0,-13.79,500.0,1400.0
+f1f16f4a2125892dfd413fd83dcf1e12,Maharashtra,Palghar,Kalyan APMC,Potato,2026-08-10,6,866.67,1000.0,-133.33,-13.33,700.0,1300.0
+310118fc667459172c3f4305414c7ef6,Maharashtra,Palghar,Kalyan APMC,Potato,2026-08-17,6,900.0,866.67,33.33,3.85,700.0,8001.0
+787bd26250f10611e09af401316540c7,Maharashtra,Palghar,Kalyan APMC,Potato,2026-08-24,2,925.0,900.0,25.0,2.78,700.0,1200.0
+3e40c1d25565c3cb7fe98c21b76db141,Maharashtra,Palghar,Kalyan APMC,Potato,2026-08-31,2,1100.0,925.0,175.0,18.92,1000.0,1200.0
+f3753125680ec6c62c60489fe10a8b95,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-03-30,1,3000.0,,,,2800.0,3200.0
+d4c10eb368047bfacdd4027d5f56e3e5,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-04-06,3,3000.0,3000.0,0.0,0.0,2800.0,3200.0
+791acd8e9119c7320ddcff937f2f28fb,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-04-13,3,3216.67,3000.0,216.67,7.22,3000.0,3500.0
+1e5824cd51dd143d920625359ef28155,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-04-20,6,3200.0,3216.67,-16.67,-0.52,3000.0,3400.0
+6de1d2ba3994553b3457bc7906b9f519,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-04-27,3,3216.67,3200.0,16.67,0.52,3000.0,3400.0
+1eb2367fa27c2ff18c5745e9d9bb1054,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-05-04,4,3242.5,3216.67,25.83,0.8,3040.0,3400.0
+b25a4a22b8b840c970ad80bea0044869,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-05-11,5,3200.0,3242.5,-42.5,-1.31,2800.0,3600.0
+3c95a100ac46dc2d3317227ba6372449,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-05-18,5,3180.0,3200.0,-20.0,-0.63,2800.0,3600.0
+7a4462e0fd745609a346c0c4da08c204,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-05-25,3,3783.33,3180.0,603.33,18.97,2800.0,4400.0
+483419a320c299983a7bc692e1f8d3b6,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-06-01,2,3275.0,3783.33,-508.33,-13.44,2800.0,3600.0
+3164137cd2cc596b75ec9b0d003a5818,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-06-08,3,3483.33,3275.0,208.33,6.36,2800.0,4500.0
+b7e80e764c8c42145a850c2d8fba17f7,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-06-15,3,3050.0,3483.33,-433.33,-12.44,2800.0,3300.0
+e2e1c329dd7c3cf09213f330e6a0bb75,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-06-22,3,3050.0,3050.0,0.0,0.0,2800.0,3300.0
+585b9edbab9400f5f89972d8157f2f06,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-06-29,5,3210.0,3050.0,160.0,5.25,2800.0,3500.0
+d2ee78632c3b6db1e521667c9c691aa4,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-07-06,6,3266.67,3210.0,56.67,1.77,3000.0,3500.0
+7dc355629a451edb4eee262903109339,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-07-13,5,3190.0,3266.67,-76.67,-2.35,2800.0,3500.0
+d430eb12c8e5de88cbb078375c04391c,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-07-20,5,3280.0,3190.0,90.0,2.82,2800.0,4000.0
+20838bfcd02e992073ec23e1362717fe,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-07-27,6,3266.67,3280.0,-13.33,-0.41,2800.0,3600.0
+12899887f03a2ff5cae9d006ca9db956,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-08-03,5,3300.0,3266.67,33.33,1.02,3000.0,3600.0
+124fa88fdf3f0faa6e17c560002a9eb3,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-08-10,6,3300.0,3300.0,0.0,0.0,3000.0,3600.0
+28f0b6deb2385598135af0919130a010,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-08-17,5,3300.0,3300.0,0.0,0.0,3000.0,3600.0
+d496c75cbb028fb957f722df54506d65,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-08-24,5,3380.0,3300.0,80.0,2.42,3200.0,3600.0
+cfd43e222bff37576b263034f79a5f57,Maharashtra,Palghar,Kalyan APMC,Wheat,2026-08-31,2,3350.0,3380.0,-30.0,-0.89,3200.0,3600.0
+bcfb9c840696e4986d57777782b51177,Maharashtra,Palghar,Ulhasnagar APMC,Bajra(Pearl Millet/Cumbu),2026-04-06,1,2900.0,,,,2800.0,3000.0
+276c58ddc41f64ad7443bac72b06d782,Maharashtra,Palghar,Ulhasnagar APMC,Bajra(Pearl Millet/Cumbu),2026-05-25,1,3000.0,2900.0,100.0,3.45,2800.0,3200.0
+af6e5593c6f3e9210fc0825940c391ae,Maharashtra,Palghar,Ulhasnagar APMC,Bajra(Pearl Millet/Cumbu),2026-06-29,1,3000.0,3000.0,0.0,0.0,2800.0,3200.0
+474dab9e9216c037a27d7a3a07075628,Maharashtra,Palghar,Ulhasnagar APMC,Bajra(Pearl Millet/Cumbu),2026-08-24,1,3000.0,3000.0,0.0,0.0,2800.0,3200.0
+703b14eb6ee45433e16193a7f5e8385a,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-03-30,1,1450.0,,,,1000.0,1800.0
+7abcde95ae3119fec638c4226dbffe5b,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-04-06,3,1750.0,1450.0,300.0,20.69,1000.0,2500.0
+eb1d3168eb577d02ad1cbc613b9ddb29,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-04-13,2,1250.0,1750.0,-500.0,-28.57,800.0,2000.0
+5301f9555ed546942c3224fd3a3effe3,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-04-20,6,1258.33,1250.0,8.33,0.67,1000.0,1600.0
+a1527e374eb71f6e74aca7cc248f3943,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-04-27,2,1450.0,1258.33,191.67,15.23,1000.0,2000.0
+7d088c9ac295b4c351ece68e8cf2a710,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-05-04,4,1337.5,1450.0,-112.5,-7.76,1000.0,15000.0
+bf04985f31ac1ee34cf00b974e4548c7,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-05-11,2,1150.0,1337.5,-187.5,-14.02,1000.0,1500.0
+aa5e40025c7b16e9f444985007eb8c06,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-05-18,4,1200.0,1150.0,50.0,4.35,1000.0,1600.0
+49d157bd485252de1b957f0c2600db8f,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-05-25,2,1050.0,1200.0,-150.0,-12.5,900.0,1200.0
+20efbc2bb821d176fb1a833b79038464,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-06-01,2,1500.0,1050.0,450.0,42.86,1000.0,2000.0
+fe2235be6022893c5a068e2d1c38baa6,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-06-08,2,1500.0,1500.0,0.0,0.0,1000.0,2000.0
+038286dbbec66fb74ecb21a4b53345df,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-06-15,2,1625.0,1500.0,125.0,8.33,1100.0,2000.0
+2cdcbfe539d59a7cab0492e4421e6396,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-06-22,1,3600.0,1625.0,1975.0,121.54,3200.0,4000.0
+e8f0fa119330bba7037dc66c7df30744,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-06-29,5,3420.0,3600.0,-180.0,-5.0,2500.0,4000.0
+1988c6257a8ff00ffe3cc5024a0f6ba1,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-07-06,5,3290.0,3420.0,-130.0,-3.8,2000.0,4000.0
+9cea24c0f1ca142cfabf08ca82c9ef89,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-07-13,3,2783.33,3290.0,-506.67,-15.4,1500.0,4000.0
+cea9c3de7931c7504b68642b249706ae,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-07-20,5,2580.0,2783.33,-203.33,-7.31,1600.0,3500.0
+2dfd948980b1be4adba2a42809b04325,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-07-27,5,2270.0,2580.0,-310.0,-12.02,1300.0,3500.0
+19e7658a887af10db631b10ca77a227c,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-08-03,5,2230.0,2270.0,-40.0,-1.76,1200.0,3500.0
+f8ccdbbdef6aeeebdbef08e4bb8d573c,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-08-10,6,2083.33,2230.0,-146.67,-6.58,1500.0,3000.0
+a9cb67ad7495767fc21ebe450f95f822,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-08-17,6,2108.33,2083.33,25.0,1.2,900.0,3500.0
+5be1ce72cf5acce0fecf0d0f81ea2a7a,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-08-24,4,2387.5,2108.33,279.17,13.24,900.0,3200.0
+db46a3ac43d7cb9b558d13a6aa4abd54,Maharashtra,Palghar,Kalyan APMC,Cauliflower,2026-08-31,2,2275.0,2387.5,-112.5,-4.71,1600.0,3000.0
+42cc56294497787e0b50c3b4ea732bd0,Maharashtra,Palghar,Kalyan APMC,Chikoos(Sapota),2026-03-30,1,5500.0,,,,5000.0,6000.0
+22f749bdf3b7b0a3cb9126574e0a621d,Maharashtra,Palghar,Kalyan APMC,Chikoos(Sapota),2026-04-13,2,4000.0,5500.0,-1500.0,-27.27,2500.0,5500.0
+b9016f81fdf34a377c7e4fd2d8a65b97,Maharashtra,Palghar,Kalyan APMC,Chikoos(Sapota),2026-04-20,3,3666.67,4000.0,-333.33,-8.33,2000.0,6000.0
+ab790e6318c801d5ec665b4a285a05dc,Maharashtra,Palghar,Kalyan APMC,Chikoos(Sapota),2026-04-27,1,5000.0,3666.67,1333.33,36.36,4000.0,6000.0
+d2c470ec8b9306e70464cf5bd5dd7f1c,Maharashtra,Palghar,Kalyan APMC,Chikoos(Sapota),2026-05-04,2,5250.0,5000.0,250.0,5.0,4000.0,7000.0
+e08df7f19ac1316f54a7d7155c80a50e,Maharashtra,Palghar,Kalyan APMC,Chikoos(Sapota),2026-05-11,2,4875.0,5250.0,-375.0,-7.14,4000.0,6000.0
+b457dc1db8eedb5216cf7160a285e6cc,Maharashtra,Palghar,Kalyan APMC,Chikoos(Sapota),2026-05-18,2,4625.0,4875.0,-250.0,-5.13,4000.0,5500.0
+40841b549712db22d9db9c7b829557a3,Maharashtra,Palghar,Kalyan APMC,Chikoos(Sapota),2026-05-25,1,4500.0,4625.0,-125.0,-2.7,4000.0,5000.0
+8227a6e85f81fdfa398bea1f567dcab3,Maharashtra,Palghar,Kalyan APMC,Chikoos(Sapota),2026-06-08,1,5000.0,4500.0,500.0,11.11,4000.0,6000.0
+276d87ee5b68b6e9214065807536dacd,Maharashtra,Palghar,Kalyan APMC,Chikoos(Sapota),2026-06-15,1,4750.0,5000.0,-250.0,-5.0,4500.0,5000.0
+40a15a6badc2717c0685c2ac6332aa4a,Maharashtra,Palghar,Kalyan APMC,Chikoos(Sapota),2026-06-22,1,4500.0,4750.0,-250.0,-5.26,4000.0,5000.0
+02c3a51142b4ab5b941302fed4c7098f,Maharashtra,Palghar,Kalyan APMC,Chikoos(Sapota),2026-06-29,1,4500.0,4500.0,0.0,0.0,4000.0,5000.0
+2aaae1ea549a18015467f154311c79bf,Maharashtra,Palghar,Murbad APMC,Bitter gourd,2026-03-30,1,2500.0,,,,2000.0,3000.0
+7e500b60225586bf6300a59d96a957bf,Maharashtra,Palghar,Murbad APMC,Bitter gourd,2026-04-06,1,3500.0,2500.0,1000.0,40.0,3000.0,4000.0
+c841493ee5dde156eefef43cf9235fd4,Maharashtra,Palghar,Murbad APMC,Bitter gourd,2026-04-20,1,3500.0,3500.0,0.0,0.0,3000.0,4000.0
+fa4e4650a69a6e6379abdd6f9ba9b025,Maharashtra,Palghar,Murbad APMC,Bitter gourd,2026-05-04,1,2000.0,3500.0,-1500.0,-42.86,1500.0,2500.0
+afbf10728bc0f619036fc88b35505a4b,Maharashtra,Palghar,Murbad APMC,Bitter gourd,2026-05-18,1,2500.0,2000.0,500.0,25.0,2000.0,3000.0
+3a28cb43b8a5b0fc5a0cc325b56beb14,Maharashtra,Palghar,Murbad APMC,Bitter gourd,2026-06-08,1,5000.0,2500.0,2500.0,100.0,4500.0,5500.0
+9b6f1fe78fb180e75a2c88d6d741a64c,Maharashtra,Palghar,Murbad APMC,Bitter gourd,2026-06-15,1,4500.0,5000.0,-500.0,-10.0,4000.0,5000.0
+082ee20618816a0738de3160bb7beaf6,Maharashtra,Palghar,Murbad APMC,Bitter gourd,2026-06-29,1,4000.0,4500.0,-500.0,-11.11,3500.0,4500.0
+c37435ab1ffcd946696c98b43daa3e56,Maharashtra,Palghar,Murbad APMC,Bitter gourd,2026-07-06,1,4500.0,4000.0,500.0,12.5,4000.0,5000.0
+be53f1b94c88c4067dfddef64e608fed,Maharashtra,Palghar,Murbad APMC,Bitter gourd,2026-07-13,1,3500.0,4500.0,-1000.0,-22.22,3000.0,4000.0
+762c3f3a8c0abb8712a59262587b344d,Maharashtra,Palghar,Murbad APMC,Bitter gourd,2026-08-03,1,3500.0,3500.0,0.0,0.0,3000.0,4000.0
+7e15e7f09daafafb497751bd93f47481,Maharashtra,Palghar,Murbad APMC,Bitter gourd,2026-08-10,1,5500.0,3500.0,2000.0,57.14,5000.0,6000.0
+6f39f61357270a06188039a94f687743,Maharashtra,Palghar,Kalyan APMC,Beans,2026-03-30,1,5000.0,,,,4000.0,6000.0
+44621d7df14649f12dcd7415f2dfbace,Maharashtra,Palghar,Kalyan APMC,Beans,2026-04-06,3,5166.67,5000.0,166.67,3.33,4000.0,6000.0
+cba7242941f2a2bf7525ed200b8bc482,Maharashtra,Palghar,Kalyan APMC,Beans,2026-04-13,2,4150.0,5166.67,-1016.67,-19.68,3000.0,6000.0
+db4f248a800eb630c77be7c7cadb638e,Maharashtra,Palghar,Kalyan APMC,Beans,2026-04-20,6,3416.67,4150.0,-733.33,-17.67,2500.0,5000.0
+e4e53cb42b450a825b361cbc72545dd8,Maharashtra,Palghar,Kalyan APMC,Beans,2026-04-27,2,3750.0,3416.67,333.33,9.76,3000.0,4500.0
+a6278a188932f9558c334a207fdda075,Maharashtra,Palghar,Kalyan APMC,Beans,2026-05-04,4,3562.5,3750.0,-187.5,-5.0,2500.0,4500.0
+879a72f25ecad6c72e538c82cedae3f4,Maharashtra,Palghar,Kalyan APMC,Beans,2026-05-11,3,3583.33,3562.5,20.83,0.58,2000.0,4500.0
+13102bab264206da02be03e9e39c76c6,Maharashtra,Palghar,Kalyan APMC,Beans,2026-05-18,5,4630.0,3583.33,1046.67,29.21,3000.0,6000.0
+d435d6b7ede2956e49337155284ea518,Maharashtra,Palghar,Kalyan APMC,Beans,2026-05-25,3,3416.67,4630.0,-1213.33,-26.21,2500.0,4000.0
+20e9e0ea839816fad72acfb2da4e00fe,Maharashtra,Palghar,Kalyan APMC,Beans,2026-06-01,2,2750.0,3416.67,-666.67,-19.51,2000.0,4000.0
+804502521b4e0b89d69e83f3ae7ff3a3,Maharashtra,Palghar,Kalyan APMC,Beans,2026-06-08,2,3000.0,2750.0,250.0,9.09,2500.0,3500.0
+6264907fb1ba9b0d2adff50e342c3538,Maharashtra,Palghar,Kalyan APMC,Beans,2026-06-22,3,6666.67,3000.0,3666.67,122.22,5500.0,8000.0
+677c77a001314fd09889e6cd4589f62a,Maharashtra,Palghar,Kalyan APMC,Beans,2026-06-29,5,4800.0,6666.67,-1866.67,-28.0,3000.0,6500.0
+5c3317b9307054364aa3d1113031376d,Maharashtra,Palghar,Kalyan APMC,Beans,2026-07-06,5,3580.0,4800.0,-1220.0,-25.42,3000.0,5000.0
+dfdd1748538cbdbbdf610d6aeb235ccb,Maharashtra,Palghar,Kalyan APMC,Beans,2026-07-13,3,4900.0,3580.0,1320.0,36.87,3000.0,6000.0
+2e1af73efb0a82893414d086ed30a35a,Maharashtra,Palghar,Kalyan APMC,Beans,2026-07-20,5,4800.0,4900.0,-100.0,-2.04,4000.0,6000.0
+a9165bf1172db0d13a6114e393662b2e,Maharashtra,Palghar,Kalyan APMC,Beans,2026-07-27,5,4450.0,4800.0,-350.0,-7.29,3500.0,6000.0
+469206a68dfb1820ad60e9e5a957ff9c,Maharashtra,Palghar,Kalyan APMC,Beans,2026-08-03,5,6250.0,4450.0,1800.0,40.45,4000.0,8000.0
+014d1e1756af88703b5aa001abd3e648,Maharashtra,Palghar,Kalyan APMC,Beans,2026-08-10,6,4375.0,6250.0,-1875.0,-30.0,2500.0,8000.0
+027a954e9a9782d861702ff2aee7f738,Maharashtra,Palghar,Kalyan APMC,Beans,2026-08-17,6,3541.67,4375.0,-833.33,-19.05,1500.0,5000.0
+97d9b5d9a1c8d9829db81622d6140831,Maharashtra,Palghar,Kalyan APMC,Beans,2026-08-24,4,3437.5,3541.67,-104.17,-2.94,2000.0,5000.0
+29eefb66d5340b6782aa3359f714045e,Maharashtra,Palghar,Kalyan APMC,Beans,2026-08-31,2,4500.0,3437.5,1062.5,30.91,3000.0,6000.0
+e47bc478ec36ed380a3f6c02e3bbfcfc,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-03-30,1,3500.0,,,,3000.0,4000.0
+285ceb7ebc9bbd66e2ae4acd5a1d1f63,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-04-06,3,3250.0,3500.0,-250.0,-7.14,2500.0,4000.0
+71de5c08f0162b90e8bee44a9956760c,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-04-13,3,2700.0,3250.0,-550.0,-16.92,2000.0,3200.0
+2a16ec2446853ebc475cbea9c98a7b98,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-04-20,6,2283.33,2700.0,-416.67,-15.43,1000.0,3000.0
+e7c7a7a10924cee8c394f9585b6d3b3d,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-04-27,2,2500.0,2283.33,216.67,9.49,2000.0,3000.0
+127745dcfd39c87000ad9d68575fc3fa,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-05-04,4,2525.0,2500.0,25.0,1.0,2000.0,3000.0
+4c00364f2c8159ef68d9f953094fd6a3,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-05-11,3,3500.0,2525.0,975.0,38.61,1800.0,4500.0
+c4dac1abb9dabc1613cfd46206f941da,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-05-18,5,4400.0,3500.0,900.0,25.71,4000.0,5000.0
+f1f44e9f24c8a27bb617f571b994c7ee,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-05-25,3,3416.67,4400.0,-983.33,-22.35,3000.0,4000.0
+3d549a3ee21ff9a200c675aca214c387,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-06-01,2,2350.0,3416.67,-1066.67,-31.22,1800.0,3000.0
+3db51b8dfddd25024752d275cd4c43b8,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-06-08,2,2150.0,2350.0,-200.0,-8.51,1800.0,2500.0
+502116a4eef893c0f3db7ee5dfe319d8,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-06-15,1,2750.0,2150.0,600.0,27.91,2000.0,3500.0
+631647871ff4261c565810153f37ffc8,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-06-22,3,5250.0,2750.0,2500.0,90.91,4000.0,6000.0
+4cee79944792cbf1b288a853186915be,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-06-29,5,3880.0,5250.0,-1370.0,-26.1,2500.0,6000.0
+b84507e14f093d0a3281d9d974848232,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-07-06,5,2920.0,3880.0,-960.0,-24.74,2500.0,4000.0
+aa7f6fc12d27634a43b09856d24c010d,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-07-13,3,3433.33,2920.0,513.33,17.58,2500.0,4500.0
+83969cd49c81a8e432937c15398297b7,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-07-20,5,3550.0,3433.33,116.67,3.4,2800.0,4200.0
+20c6fa0342c97e1778063121478fe3fd,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-07-27,5,4100.0,3550.0,550.0,15.49,3000.0,6000.0
+7c1f5a5d8064a1ff1211391ad7f9d6f9,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-08-03,4,4037.5,4100.0,-62.5,-1.52,2800.0,6000.0
+4d8e194ff82305a9d0c80a5a85c9ba61,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-08-10,6,3958.33,4037.5,-79.17,-1.96,3000.0,6000.0
+1abace0584e31132dac7e5628b232c73,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-08-17,5,3600.0,3958.33,-358.33,-9.05,2000.0,5000.0
+5ae0b536d5c73402a0223cadb0c4e7b1,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-08-24,4,3000.0,3600.0,-600.0,-16.67,1500.0,4000.0
+a4134775bea95974cfcdb2378a2e267e,Maharashtra,Palghar,Kalyan APMC,Ridgeguard(Tori),2026-08-31,2,2550.0,3000.0,-450.0,-15.0,1500.0,3500.0
+6cbda1c8d18949dfcb6dff68c777e79c,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-03-30,1,1900.0,,,,1800.0,2000.0
+0604650f65ff943b525970119bbffc69,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-04-06,3,1816.67,1900.0,-83.33,-4.39,1500.0,2000.0
+3d6ee52e3863abf9b53ce14ecd8ca0a4,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-04-13,3,1583.33,1816.67,-233.34,-12.84,1000.0,2200.0
+c62ced3bdb48397e9a8f45136e5cf5ca,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-04-20,6,1116.67,1583.33,-466.66,-29.47,800.0,1500.0
+214788851290d3b75c3eddc0c6f46434,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-04-27,2,1375.0,1116.67,258.33,23.13,1000.0,2000.0
+4134603abac595f6fe614dacbdc81af1,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-05-04,4,1325.0,1375.0,-50.0,-3.64,1000.0,1800.0
+9325f9d098fe3ea0c1bc3e9cddf5abee,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-05-11,3,1283.33,1325.0,-41.67,-3.14,900.0,1600.0
+5d1880593e99ae64aba6c004ec0c72ad,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-05-18,4,1150.0,1283.33,-133.33,-10.39,900.0,1400.0
+9a524afc9afa144e47f27092063dbc75,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-05-25,3,1200.0,1150.0,50.0,4.35,1000.0,1500.0
+9b4bfaf463dc42adb9ab12adb0596144,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-06-01,2,950.0,1200.0,-250.0,-20.83,900.0,1050.0
+5cb76b0b9a09d0665c4b98d320baa403,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-06-08,2,1450.0,950.0,500.0,52.63,900.0,2000.0
+be59a1f8df4c6075562bb11de6a454ae,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-06-15,2,1800.0,1450.0,350.0,24.14,1500.0,2500.0
+782020015ef0dedff3d81b201490fecb,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-06-22,3,2300.0,1800.0,500.0,27.78,1800.0,3000.0
+45fe2a16beae82ccb7fcb4680a1c5b32,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-06-29,4,1687.5,2300.0,-612.5,-26.63,1000.0,3000.0
+47d5c26f488cde97c5ee32cf68856a70,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-07-06,5,1080.0,1687.5,-607.5,-36.0,800.0,1200.0
+8fc6cb3c2f7f206e8f0494a2df2d6298,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-07-13,2,1350.0,1080.0,270.0,25.0,800.0,2000.0
+8ab71a54a035882bb424d9435553ffbc,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-07-20,5,1440.0,1350.0,90.0,6.67,1000.0,2500.0
+f47586b7d95381c1ef0f3d55bcc568de,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-07-27,5,1790.0,1440.0,350.0,24.31,1000.0,2500.0
+115b2979ad4a8f248d5ee3bbc73483ed,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-08-03,5,1950.0,1790.0,160.0,8.94,1000.0,2600.0
+188475319b344a2a160fe33878698a3b,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-08-10,4,1712.5,1950.0,-237.5,-12.18,800.0,3000.0
+085f9b6a31871e8b208d6472744c1aa7,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-08-17,2,1400.0,1712.5,-312.5,-18.25,1000.0,1800.0
+17d24b09ee54e0165bc60c551eea5b69,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-08-24,2,1000.0,1400.0,-400.0,-28.57,800.0,1200.0
+c5fa80db67238ad5fe620861da266e36,Maharashtra,Palghar,Kalyan APMC,Sweet Pumpkin,2026-08-31,2,825.0,1000.0,-175.0,-17.5,700.0,1000.0
+5a01c3e4ef6d041fb74d7bfcd5bf3dbf,Maharashtra,Palghar,Murbad APMC,Chilly Capsicum,2026-04-06,1,2500.0,,,,2000.0,3000.0
+13ef08030f34026bf28863b195aeab0e,Maharashtra,Palghar,Murbad APMC,Chilly Capsicum,2026-04-20,1,3500.0,2500.0,1000.0,40.0,3000.0,4000.0
+af18e9b3b2b7d07e350c39faad45761d,Maharashtra,Palghar,Murbad APMC,Chilly Capsicum,2026-05-04,1,2000.0,3500.0,-1500.0,-42.86,1500.0,2500.0
+948daa14dc360c73dc628a3c3c1f4348,Maharashtra,Palghar,Murbad APMC,Chilly Capsicum,2026-05-18,1,2500.0,2000.0,500.0,25.0,2000.0,3000.0
+8e89c5699c7318824f13bcdd310e973b,Maharashtra,Palghar,Murbad APMC,Chilly Capsicum,2026-06-01,1,6000.0,2500.0,3500.0,140.0,5500.0,6500.0
+bbbce72099f6c0f5ae96188941296898,Maharashtra,Palghar,Murbad APMC,Chilly Capsicum,2026-06-08,1,5000.0,6000.0,-1000.0,-16.67,4500.0,5500.0
+5b5e2e9b04c1286c9eabe78babb9f5b3,Maharashtra,Palghar,Murbad APMC,Chilly Capsicum,2026-06-15,1,5000.0,5000.0,0.0,0.0,4500.0,5500.0
+0736066ea6b0467689b6e39cf4208d94,Maharashtra,Palghar,Murbad APMC,Chilly Capsicum,2026-06-29,1,5000.0,5000.0,0.0,0.0,4500.0,5500.0
+5de9f02c966a42695ba00b251b6fcbab,Maharashtra,Palghar,Murbad APMC,Chilly Capsicum,2026-07-06,1,4500.0,5000.0,-500.0,-10.0,4000.0,5000.0
+e7b922876ce216024dad33006a485eb8,Maharashtra,Palghar,Murbad APMC,Chilly Capsicum,2026-08-03,1,6500.0,4500.0,2000.0,44.44,6000.0,7000.0
+f120fbc4850e1d82483887a32ea5df1f,Maharashtra,Palghar,Murbad APMC,Chilly Capsicum,2026-08-10,1,4500.0,6500.0,-2000.0,-30.77,4000.0,5000.0
+d4c47ecc5fa055d9f61c6f90d5dfbb5a,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-04-06,2,2500.0,,,,2000.0,3000.0
+cdfb28577848bcb404644668e4dc183e,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-04-13,3,1200.0,2500.0,-1300.0,-52.0,900.0,1800.0
+993f83010cf57c2868d79e2cbce9eb89,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-04-20,4,1350.0,1200.0,150.0,12.5,800.0,2000.0
+4da09e6929b391bb49eee8b5bc35435d,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-05-04,3,2900.0,1350.0,1550.0,114.81,1500.0,4000.0
+2bb3ed118f5e1001ca92849ab8a733ec,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-05-11,3,2750.0,2900.0,-150.0,-5.17,2000.0,4000.0
+8454cc6238cbd3244a5605eff8c0433c,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-05-18,4,2712.5,2750.0,-37.5,-1.36,2000.0,3500.0
+1e35b66e85c6ee813adc1b2672b3f747,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-05-25,3,2833.33,2712.5,120.83,4.45,2000.0,3500.0
+a5445ac76786aa4354e366ee9f8acec8,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-06-01,2,2500.0,2833.33,-333.33,-11.76,2000.0,3000.0
+5deb9d73a3974bc5f0cffede3f27ce02,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-06-08,2,2750.0,2500.0,250.0,10.0,2000.0,4000.0
+7c193cc71373caef95bced36c5beb669,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-06-15,1,3500.0,2750.0,750.0,27.27,3000.0,4000.0
+5f3b576ea072e280f306f45e7167e5c1,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-06-22,3,2966.67,3500.0,-533.33,-15.24,2000.0,4000.0
+8daef88156e3ae89d471c2ac5734ac97,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-06-29,4,2812.5,2966.67,-154.17,-5.2,2000.0,4000.0
+5e176404219cc0117b1d7a3ee3dcbd88,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-07-06,5,2600.0,2812.5,-212.5,-7.56,2000.0,3500.0
+b1209e73afe67f9828b067d6f689d2ec,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-07-13,2,2000.0,2600.0,-600.0,-23.08,1800.0,2200.0
+5aa1f417ae21a0d9da0e145a82fbd5a3,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-07-20,5,1630.0,2000.0,-370.0,-18.5,1200.0,2000.0
+98818e6977545a5355ebbac651bf83a0,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-07-27,5,1580.0,1630.0,-50.0,-3.07,1000.0,2200.0
+445bbe0fad58e7469bc83c4966a3268f,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-08-03,5,2410.0,1580.0,830.0,52.53,1000.0,4000.0
+71802630436e693a6adc5314e65fdcef,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-08-10,5,2000.0,2410.0,-410.0,-17.01,1000.0,3500.0
+d8446587be83efe5c312b5bead8fa112,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-08-17,4,1875.0,2000.0,-125.0,-6.25,1000.0,3000.0
+d807dfe58e102d0b6e84d5e50a5faa8d,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-08-24,4,2212.5,1875.0,337.5,18.0,1500.0,3000.0
+09eccf7645b69d1f85686499179722b9,Maharashtra,Palghar,Kalyan APMC,Cucumbar(Kheera),2026-08-31,1,2300.0,2212.5,87.5,3.95,1800.0,2800.0
+66ba27e1fc2e1ceebce44b624613abf1,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-03-30,3,3166.67,,,,2000.0,4000.0
+a5c9b533a50d825268a160eb5356d62d,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-04-06,4,3500.0,3166.67,333.33,10.53,2000.0,4500.0
+cebee0f594b5bd69f51053dd607c1e39,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-04-13,6,3166.67,3500.0,-333.33,-9.52,2500.0,4000.0
+05b8ecbb0f2f22d1ee6f7974352118ae,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-04-20,4,2750.0,3166.67,-416.67,-13.16,1500.0,4000.0
+157254de56accd56e391ac814b142b10,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-05-04,1,2500.0,2750.0,-250.0,-9.09,2000.0,3000.0
+2fff16bfd8aa1956332d8144eaa986e7,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-05-11,6,1666.67,2500.0,-833.33,-33.33,1000.0,2500.0
+d58ae065076828201d457c22784d600c,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-05-18,5,2100.0,1666.67,433.33,26.0,1000.0,3000.0
+20598bccc98240814e40dc64b3cb77aa,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-05-25,4,2500.0,2100.0,400.0,19.05,2000.0,3000.0
+10c4f526bd7d1865c4b2eb91a3c05add,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-06-01,5,2700.0,2500.0,200.0,8.0,2000.0,3500.0
+a1b0a68671ab0bf8873c84fc2ac39822,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-06-08,4,2875.0,2700.0,175.0,6.48,2000.0,3500.0
+d868b709f899e9332b7e2e8b3c87c515,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-06-15,5,3400.0,2875.0,525.0,18.26,2500.0,4000.0
+7b7d0e626032a1cf614283692b0690b0,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-06-22,5,3500.0,3400.0,100.0,2.94,2500.0,4500.0
+7526c53f8c66b3473a8745c27d9cf848,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-06-29,6,3283.33,3500.0,-216.67,-6.19,2000.0,4000.0
+b5ee2de93492924fef36a137845bc880,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-07-06,5,3800.0,3283.33,516.67,15.74,3000.0,5000.0
+fd2fbe7216b4ba53c5ae8ebc7188c507,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-07-13,5,3700.0,3800.0,-100.0,-2.63,3000.0,4500.0
+dced4ce730ea535f01b15c6a6a806eeb,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-07-20,5,3000.0,3700.0,-700.0,-18.92,1500.0,4000.0
+6b767c492aa85e8282beb48ed4784b3e,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-07-27,6,3666.67,3000.0,666.67,22.22,3000.0,4500.0
+417c5a3f262c618a260994178047e1f3,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-08-03,5,3700.0,3666.67,33.33,0.91,3000.0,5000.0
+5f3101333b75f493fb5706d1908e429f,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-08-10,5,3700.0,3700.0,0.0,0.0,3000.0,5000.0
+0c4f4b7707bc8b7b48adb52f82808e3e,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-08-17,6,3833.33,3700.0,133.33,3.6,3000.0,5000.0
+e83c15d4a3de40b2d71341d9405933f0,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-08-24,3,3666.67,3833.33,-166.66,-4.35,3000.0,4500.0
+49237dcc0a3f179f88ec93be69c6a336,Maharashtra,Palghar,Murbad APMC,Bhindi(Ladies Finger),2026-08-31,3,3500.0,3666.67,-166.67,-4.55,2500.0,4500.0
+8fe9dbb711f9215dd15370416ce5e077,Maharashtra,Palghar,Shahapur APMC,Brinjal,2026-05-18,1,1900.0,,,,1800.0,2000.0
+9eb15930fbc210d85bd59bc6257cb12f,Maharashtra,Palghar,Shahapur APMC,Brinjal,2026-06-08,2,2800.0,1900.0,900.0,47.37,2500.0,3000.0
+70443f795953a9e058e07402035f4cb1,Maharashtra,Palghar,Shahapur APMC,Brinjal,2026-06-15,2,2550.0,2800.0,-250.0,-8.93,2000.0,3000.0
+31027e8b5cec3ad7e0d5d2eb75d0f850,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-03-30,1,950.0,,,,800.0,1100.0
+c518fd45b2741fb0f21c26f87347fb44,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-04-06,2,1125.0,950.0,175.0,18.42,900.0,1700.0
+36f467b7c1d97fb5e88e35b1470ea761,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-04-13,2,900.0,1125.0,-225.0,-20.0,400.0,1500.0
+65253fd9477bb28d8d2511024cf43ebf,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-04-20,6,1091.67,900.0,191.67,21.3,800.0,1500.0
+66d63ccc4e1199882481949d9416edfd,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-04-27,2,1250.0,1091.67,158.33,14.5,1000.0,1500.0
+55e56c3586c0424d24d76da1905442aa,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-05-04,4,1300.0,1250.0,50.0,4.0,1000.0,1800.0
+19dbcb77c2c92b0a8f17e68b2c28fe0e,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-05-11,3,950.0,1300.0,-350.0,-26.92,600.0,1500.0
+be5f01e68f5d8dea3a6b701c3863b0e2,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-05-18,5,970.0,950.0,20.0,2.11,800.0,1200.0
+b56d500e18a74cc64285115f6b445f06,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-05-25,3,883.33,970.0,-86.67,-8.94,700.0,1000.0
+8018cea08e8ad1432d10137928fcfaef,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-06-01,2,825.0,883.33,-58.33,-6.6,700.0,1000.0
+ac25117958cad810c15429726a081064,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-06-08,2,750.0,825.0,-75.0,-9.09,700.0,800.0
+87e5f08fab1603f624df7fb714afcb22,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-06-15,1,1500.0,750.0,750.0,100.0,1200.0,1800.0
+1903c55c7db600f6d67166460c7b7755,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-06-22,3,2133.33,1500.0,633.33,42.22,1800.0,3000.0
+d5760a851d9c0e1b3b6e95d08c042374,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-06-29,5,1850.0,2133.33,-283.33,-13.28,1500.0,2200.0
+84a4c3925aaea0c8f40c06e3377e6aef,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-07-06,5,2810.0,1850.0,960.0,51.89,2000.0,3500.0
+6bec11ed031399112ac132307d93c58b,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-07-13,1,3500.0,2810.0,690.0,24.56,3000.0,4000.0
+e77fd1fa5d00762f6a4702508a2b02fe,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-07-20,5,1820.0,3500.0,-1680.0,-48.0,1200.0,2500.0
+67cce80f29219016db60513fe4692967,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-07-27,5,2290.0,1820.0,470.0,25.82,1600.0,3000.0
+6a29225630078fddc22ff8d76569db21,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-08-03,5,2280.0,2290.0,-10.0,-0.44,1500.0,3000.0
+28a545cab9436fcfd5b8920517978115,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-08-10,6,1725.0,2280.0,-555.0,-24.34,1000.0,3000.0
+e4592219b8924e58f7a7ccb946f0a57c,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-08-17,6,1366.67,1725.0,-358.33,-20.77,1000.0,2000.0
+0d28ab7a9602b32d72912c6bbd0af686,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-08-24,4,1512.5,1366.67,145.83,10.67,1000.0,2000.0
+eedc70de8e172ed7c68c6bcc5cd37e76,Maharashtra,Palghar,Kalyan APMC,Cabbage,2026-08-31,2,1500.0,1512.5,-12.5,-0.83,1200.0,1800.0
+c0e4de56fd92bb12f647382fde8270ba,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-03-30,1,4500.0,,,,4000.0,5000.0
+4c52d58bad68611b6c9a6c5d6c5f22c2,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-04-06,3,4416.67,4500.0,-83.33,-1.85,4000.0,5000.0
+0b9e563ff82056897c69a614cc59517f,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-04-13,3,3333.33,4416.67,-1083.34,-24.53,3000.0,4000.0
+0c8fbc73645bf6229a5518046da47957,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-04-20,4,3625.0,3333.33,291.67,8.75,3000.0,5000.0
+996f6a3a06a11d151a31bd5bb21bc494,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-04-27,2,3750.0,3625.0,125.0,3.45,3000.0,5000.0
+d299ecae6b39e889af5ebc516e9fc3c3,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-05-04,3,3750.0,3750.0,0.0,0.0,2500.0,5000.0
+76d98905e937a6264db1f84b17fa1c70,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-05-11,1,3500.0,3750.0,-250.0,-6.67,2500.0,4500.0
+77b762adc3475251649665ac1c2bb5ef,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-05-18,1,6500.0,3500.0,3000.0,85.71,6000.0,7000.0
+a9458ff540fdd6a56ef1df3e442ff5b0,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-05-25,3,7666.67,6500.0,1166.67,17.95,7000.0,9000.0
+89ab03187cac9a3e5ca130feea578e2a,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-06-01,2,4375.0,7666.67,-3291.67,-42.93,3500.0,5000.0
+a0b5f088d5a61e74c4f926d8c6d6c3e7,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-06-15,1,6500.0,4375.0,2125.0,48.57,6000.0,7000.0
+cb9fa2bf4bc58c0f64f4a6b6c0593ef9,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-06-22,3,9166.67,6500.0,2666.67,41.03,6000.0,12000.0
+e5be6907f92beafcf5cc83b08c27b3ee,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-06-29,5,7200.0,9166.67,-1966.67,-21.45,4000.0,13000.0
+aee29727ef49576283c6c45f0dea9670,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-07-06,5,5800.0,7200.0,-1400.0,-19.44,4000.0,7000.0
+2b04abaca469f23f2dec17ab546a07bb,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-07-13,2,5800.0,5800.0,0.0,0.0,5500.0,6000.0
+22ced317cfbe79dea0911761a8594c28,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-07-20,5,6500.0,5800.0,700.0,12.07,5000.0,8500.0
+87792fcafc137d25e937602e06a4f9e6,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-07-27,5,5950.0,6500.0,-550.0,-8.46,5000.0,8000.0
+9ef73d75c89da62c36c2090ca10fc7a1,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-08-03,5,5700.0,5950.0,-250.0,-4.2,4500.0,7000.0
+2b5411ebe4ea6fab913adeea7cea6dc6,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-08-10,5,5800.0,5700.0,100.0,1.75,4000.0,9000.0
+73b12afb357654f3c116db3b7e2188f5,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-08-17,4,5000.0,5800.0,-800.0,-13.79,3000.0,8000.0
+306915ed71afb6cac25bfda9142ae1df,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-08-24,4,5000.0,5000.0,0.0,0.0,3000.0,7000.0
+9c00d3f67fd64f27aef939955d28939f,Maharashtra,Palghar,Kalyan APMC,French Beans(Frasbean),2026-08-31,1,3400.0,5000.0,-1600.0,-32.0,2800.0,4000.0
+9378d896a40854aa003c57fc03d3dd5a,Maharashtra,Palghar,Kalyan APMC,Onion Green,2026-05-25,1,2250.0,,,,2000.0,3500.0
+c4127f490f323ae3e25a964da75bdfb3,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-03-30,1,5500.0,,,,5000.0,6000.0
+382a68c91ba0f94c033b8cacf4e67f92,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-04-06,3,5333.33,5500.0,-166.67,-3.03,4000.0,6000.0
+171fd5bbad02757d54aba727313cedd7,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-04-13,3,5666.67,5333.33,333.34,6.25,3000.0,9500.0
+abd4ab124b468485690fe03fbb7ee4f6,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-04-20,6,7875.0,5666.67,2208.33,38.97,5500.0,10000.0
+5482adebcbdd7b32ebd82e442ec6bd7b,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-04-27,2,7000.0,7875.0,-875.0,-11.11,6000.0,8000.0
+6e891a74648c9d33d5e73b600998e058,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-05-04,4,7062.5,7000.0,62.5,0.89,6000.0,9000.0
+a9bd9d607b2b58ae38d72d2bf20eb3b0,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-05-11,2,6625.0,7062.5,-437.5,-6.19,5500.0,9000.0
+153b899f540194e1cd38e3fc778a535b,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-05-18,5,6300.0,6625.0,-325.0,-4.91,5000.0,8000.0
+7ba6eec7de53ed279fef54679c5d7c70,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-05-25,3,7666.67,6300.0,1366.67,21.69,6000.0,9000.0
+70af98263fe5c044ac2967e2cd676e2b,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-06-01,2,7000.0,7666.67,-666.67,-8.7,6000.0,8000.0
+0cb6ae7c21864479145ff766950630f7,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-06-08,2,7000.0,7000.0,0.0,0.0,6000.0,8000.0
+2d83c905db5252680e6fad2f6b933d8b,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-06-15,1,7750.0,7000.0,750.0,10.71,7500.0,8000.0
+7664a1252c8376018f463f8f520b00bd,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-06-22,3,11150.0,7750.0,3400.0,43.87,9500.0,13000.0
+ce8e8da7cf08ac6f07f60bf25d650471,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-06-29,5,10700.0,11150.0,-450.0,-4.04,8000.0,13000.0
+ce6e8c0ff35d460dbea0db41f394365f,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-07-06,5,14900.0,10700.0,4200.0,39.25,10000.0,18000.0
+69545b2321e0658c5f83fe3ef82331b1,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-07-13,3,14333.33,14900.0,-566.67,-3.8,12000.0,18000.0
+4cd53eac77708d8164e0598f3f500bcb,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-07-20,5,13500.0,14333.33,-833.33,-5.81,10000.0,18000.0
+ec13afd761b7537e84b4ec4adb84c704,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-07-27,5,12900.0,13500.0,-600.0,-4.44,8000.0,18000.0
+6e98247e09b6e5a1a6545261a0f08e16,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-08-03,4,12375.0,12900.0,-525.0,-4.07,9000.0,18000.0
+89d58e66f01b39d05bb7bda8d025eeda,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-08-10,6,9250.0,12375.0,-3125.0,-25.25,6000.0,18000.0
+c4dbeb12a29be33da72a3eac95c601ea,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-08-17,6,8333.33,9250.0,-916.67,-9.91,6000.0,12000.0
+9e3676a014fd4a6b72ed1b33dd60ad73,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-08-24,4,7250.0,8333.33,-1083.33,-13.0,6000.0,10000.0
+380c879b953ed544967c248b0c4eb4e3,Maharashtra,Palghar,Kalyan APMC,Peas Wet,2026-08-31,2,7000.0,7250.0,-250.0,-3.45,6000.0,8000.0
+f82fbf83973e40f6fc545ce524386788,Maharashtra,Palghar,Kalyan APMC,Rice,2026-03-30,1,6000.0,,,,4000.0,8000.0
+9b633eff1c907b9b65e81f835c2c544c,Maharashtra,Palghar,Kalyan APMC,Rice,2026-04-06,3,4000.0,6000.0,-2000.0,-33.33,2800.0,8000.0
+0ac4bc26497ce9e62f582461769af4d7,Maharashtra,Palghar,Kalyan APMC,Rice,2026-04-13,4,4687.5,4000.0,687.5,17.19,2800.0,8800.0
+c67b802a3a7a938fdae34be63a0905ec,Maharashtra,Palghar,Kalyan APMC,Rice,2026-04-20,6,4000.0,4687.5,-687.5,-14.67,3500.0,4500.0
+65aba8dfeb2555e1999d11a2293008c0,Maharashtra,Palghar,Kalyan APMC,Rice,2026-04-27,3,6000.0,4000.0,2000.0,50.0,3500.0,8500.0
+6a51bdc6fd63131727aa95d7ae585e55,Maharashtra,Palghar,Kalyan APMC,Rice,2026-05-04,4,4500.0,6000.0,-1500.0,-25.0,2800.0,8500.0
+3c95723c816fc1500a9f29a5b99293bc,Maharashtra,Palghar,Kalyan APMC,Rice,2026-05-11,5,6000.0,4500.0,1500.0,33.33,3500.0,8500.0
+5dcbd048c5f8b3282da4e852596a7559,Maharashtra,Palghar,Kalyan APMC,Rice,2026-05-18,5,5980.0,6000.0,-20.0,-0.33,3400.0,8500.0
+01e4f6795a31b883c4aa284c8589848c,Maharashtra,Palghar,Kalyan APMC,Rice,2026-05-25,3,7500.0,5980.0,1520.0,25.42,4500.0,9000.0
+b673da3217c950971a3eb99034853277,Maharashtra,Palghar,Kalyan APMC,Rice,2026-06-01,2,4850.0,7500.0,-2650.0,-35.33,3000.0,8500.0
+3fe2d5f0193c25e719a6ead8dadf4c09,Maharashtra,Palghar,Kalyan APMC,Rice,2026-06-08,3,6166.67,4850.0,1316.67,27.15,3500.0,8500.0
+11c34038284942352d78cfc192669683,Maharashtra,Palghar,Kalyan APMC,Rice,2026-06-15,3,6000.0,6166.67,-166.67,-2.7,3500.0,8500.0
+11ba24588e93c7b2684aca3ebfe6e39c,Maharashtra,Palghar,Kalyan APMC,Rice,2026-06-22,3,5000.0,6000.0,-1000.0,-16.67,2800.0,8500.0
+6c9aea145a57206e6c952271313cf2b1,Maharashtra,Palghar,Kalyan APMC,Rice,2026-06-29,5,4740.0,5000.0,-260.0,-5.2,2400.0,8500.0
+026bac4e708dafeef214fb9ffed42aa1,Maharashtra,Palghar,Kalyan APMC,Rice,2026-07-06,6,6000.0,4740.0,1260.0,26.58,3000.0,9000.0
+ae7325c87d77143eff63941f3034f65e,Maharashtra,Palghar,Kalyan APMC,Rice,2026-07-13,4,6000.0,6000.0,0.0,0.0,3000.0,9000.0
+41b8870b908bea334be88d6597e487d7,Maharashtra,Palghar,Kalyan APMC,Rice,2026-07-20,5,5420.0,6000.0,-580.0,-9.67,2800.0,8500.0
+ac41949407e858a63f0c3ba2ebc2f6f5,Maharashtra,Palghar,Kalyan APMC,Rice,2026-07-27,6,5150.0,5420.0,-270.0,-4.98,3300.0,8500.0
+51fb593532d83ef78cea31156eb104d7,Maharashtra,Palghar,Kalyan APMC,Rice,2026-08-03,6,6000.0,5150.0,850.0,16.5,3400.0,8500.0
+7d81e124f088482ef34936f359c76e5a,Maharashtra,Palghar,Kalyan APMC,Rice,2026-08-10,6,6000.0,6000.0,0.0,0.0,3500.0,8500.0
+186f9877f7ffa27127c25643f0e0b25e,Maharashtra,Palghar,Kalyan APMC,Rice,2026-08-17,5,7970.0,6000.0,1970.0,32.83,3500.0,10200.0
+fc2076bdc26c1e84cef28f985e32d0e1,Maharashtra,Palghar,Kalyan APMC,Rice,2026-08-24,5,7920.0,7970.0,-50.0,-0.63,6800.0,10200.0
+483d636075e706a7e933921467606f16,Maharashtra,Palghar,Kalyan APMC,Rice,2026-08-31,2,8400.0,7920.0,480.0,6.06,6800.0,10200.0
+358729a663b2555303dfebd4c54597ad,Maharashtra,Palghar,Ulhasnagar APMC,Jowar(Sorghum),2026-04-06,2,3950.0,,,,3800.0,4200.0
+5e1a4fa48ed2e7a5ca073925e3d60126,Maharashtra,Palghar,Ulhasnagar APMC,Jowar(Sorghum),2026-04-27,1,4000.0,3950.0,50.0,1.27,3800.0,4200.0
+c8eddbf39f2f707b5e7737e9ef6aab41,Maharashtra,Palghar,Ulhasnagar APMC,Jowar(Sorghum),2026-05-11,1,3900.0,4000.0,-100.0,-2.5,3800.0,4000.0
+bc01b01ff6f644ecb653e2b4a2223df5,Maharashtra,Palghar,Ulhasnagar APMC,Jowar(Sorghum),2026-05-18,1,4000.0,3900.0,100.0,2.56,3800.0,4200.0
+3c1e6c849283e1dc52e06e6e6f583100,Maharashtra,Palghar,Ulhasnagar APMC,Jowar(Sorghum),2026-05-25,1,3900.0,4000.0,-100.0,-2.5,3800.0,4000.0
+ace735f4b8538762a55dac682c6cb89f,Maharashtra,Palghar,Ulhasnagar APMC,Jowar(Sorghum),2026-06-01,3,3533.33,3900.0,-366.67,-9.4,3000.0,4000.0
+e083502f2b9fa19f4c377dae276f7cef,Maharashtra,Palghar,Ulhasnagar APMC,Jowar(Sorghum),2026-06-08,1,4000.0,3533.33,466.67,13.21,3800.0,4200.0
+66b4395bfd176b643b76007b78fa6aae,Maharashtra,Palghar,Ulhasnagar APMC,Jowar(Sorghum),2026-06-15,1,3750.0,4000.0,-250.0,-6.25,3500.0,4000.0
+0d63ab4538a920d26f89c0bbd28a4002,Maharashtra,Palghar,Ulhasnagar APMC,Jowar(Sorghum),2026-06-29,1,4000.0,3750.0,250.0,6.67,3800.0,4200.0
+7e3265b5030bdf5fd0e823833a9919ba,Maharashtra,Palghar,Ulhasnagar APMC,Jowar(Sorghum),2026-07-27,2,4000.0,4000.0,0.0,0.0,3800.0,4200.0
+68f9e4de2e697c9c579ba90924a15ee5,Maharashtra,Palghar,Ulhasnagar APMC,Jowar(Sorghum),2026-08-03,1,4000.0,4000.0,0.0,0.0,3800.0,4200.0
+3c3b777e720496daa5ebb86603a60df3,Maharashtra,Palghar,Ulhasnagar APMC,Jowar(Sorghum),2026-08-10,1,3900.0,4000.0,-100.0,-2.5,3800.0,4000.0
+11a00b0b271567904864a2ba200b7b72,Maharashtra,Palghar,Ulhasnagar APMC,Jowar(Sorghum),2026-08-17,3,4166.67,3900.0,266.67,6.84,3800.0,4500.0
+061478a84b2fee711311d1e4df0943ab,Maharashtra,Palghar,Ulhasnagar APMC,Jowar(Sorghum),2026-08-24,1,4000.0,4166.67,-166.67,-4.0,3800.0,4200.0
+3f629f934dc64fcd77a0b0fd99e39218,Maharashtra,Palghar,Ulhasnagar APMC,Jowar(Sorghum),2026-08-31,1,4200.0,4000.0,200.0,5.0,4000.0,4400.0
+81899366289325037f3732e7213f86f9,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-03-30,1,10000.0,,,,8000.0,12000.0
+72d7db18ff67d87a485fa327df00f3b3,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-04-06,3,10833.33,10000.0,833.33,8.33,8000.0,14000.0
+65efeb2b9cc471fd460f3f3879da86c6,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-04-13,4,12250.0,10833.33,1416.67,13.08,10000.0,15000.0
+1a0c7e2cc79b0eb71e69f24205495027,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-04-20,6,12500.0,12250.0,250.0,2.04,10000.0,15000.0
+bff7c53c3a675151930967d1873e53de,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-04-27,3,11000.0,12500.0,-1500.0,-12.0,10000.0,12000.0
+1945607e4929cc242e99384e6f3c8791,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-05-04,3,11000.0,11000.0,0.0,0.0,10000.0,12000.0
+bd5245ac1b63086fe8f1b23416bece85,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-05-11,4,10000.0,11000.0,-1000.0,-9.09,8000.0,12000.0
+8c29cf1c90ee014a2aea9b58a1c78a52,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-05-18,4,10000.0,10000.0,0.0,0.0,8000.0,12000.0
+c957369dc2e69c496a6c5734d6331cdb,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-05-25,3,10000.0,10000.0,0.0,0.0,8000.0,12000.0
+8c79986e22de51fc0fbb66a32606f46c,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-06-01,2,10000.0,10000.0,0.0,0.0,8000.0,12000.0
+0cb19482e845d03b1785bf625b928612,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-06-08,2,10000.0,10000.0,0.0,0.0,8000.0,12000.0
+9919c4115ca68fd34b5fca69825a6a55,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-06-15,3,9500.0,10000.0,-500.0,-5.0,9000.0,11000.0
+de02c31da027362fe222e2bf75aa320d,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-06-22,3,10000.0,9500.0,500.0,5.26,9000.0,11000.0
+758121d2bc17b01e7afe6f168d3b4700,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-06-29,5,10000.0,10000.0,0.0,0.0,8000.0,12000.0
+345d982818478d029f779c4e26915e33,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-07-06,6,9833.33,10000.0,-166.67,-1.67,8000.0,12000.0
+6918107663ac844fb40935c1288d0a64,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-07-13,4,10000.0,9833.33,166.67,1.69,8000.0,12000.0
+c507d9577824f2b291a042ae1e990b3b,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-07-20,5,10000.0,10000.0,0.0,0.0,8000.0,12000.0
+3fc5f2a83aa56332e03ba08016cc15a8,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-07-27,5,11600.0,10000.0,1600.0,16.0,1000.0,14000.0
+67a1357f31df3c907067d7cc17de5f90,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-08-03,5,12000.0,11600.0,400.0,3.45,10000.0,14000.0
+5eb53cd4c6aae7c2fa702d89915cb5fd,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-08-10,6,12000.0,12000.0,0.0,0.0,10000.0,14000.0
+4f24bf19e52a19d53cc34ab72dd7dd59,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-08-17,4,14675.0,12000.0,2675.0,22.29,10000.0,18200.0
+aecd3b657b13a30927430e1eb382666e,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-08-24,5,20740.0,14675.0,6065.0,41.33,10800.0,26000.0
+8d1a317ac14d09e8a3bee36498a93b11,Maharashtra,Palghar,Kalyan APMC,Corriander seed,2026-08-31,2,17250.0,20740.0,-3490.0,-16.83,10000.0,26000.0
+19f6ed5e00524f4efb6fc9f3d05e09b6,Maharashtra,Palghar,Kalyan APMC,Green Gram(Moong)(Whole),2026-03-30,1,9000.0,,,,8800.0,9200.0
+6efef1ca1437cfcae44a2c2a92c36a3f,Maharashtra,Palghar,Kalyan APMC,Green Gram(Moong)(Whole),2026-04-06,3,9166.67,9000.0,166.67,1.85,8800.0,10000.0
+e3a653dc9a7f2d2d95f1a1f01f130e4c,Maharashtra,Palghar,Kalyan APMC,Green Gram(Moong)(Whole),2026-04-13,4,9500.0,9166.67,333.33,3.64,9000.0,10000.0
+20237ab1fc6e3330b3d214f74f26a219,Maharashtra,Palghar,Kalyan APMC,Green Gram(Moong)(Whole),2026-04-20,5,9500.0,9500.0,0.0,0.0,9000.0,10000.0
+a9d1fceff095ac4f6a4a8b1e9ff71144,Maharashtra,Palghar,Kalyan APMC,Green Gram(Moong)(Whole),2026-04-27,3,9500.0,9500.0,0.0,0.0,9000.0,10000.0
+8b0a4c879d6c0ad7f499c6408f168942,Maharashtra,Palghar,Kalyan APMC,Green Gram(Moong)(Whole),2026-05-04,4,9500.0,9500.0,0.0,0.0,9000.0,10000.0
+4ae8569b5399dd64e277792c747b2901,Maharashtra,Palghar,Kalyan APMC,Green Gram(Moong)(Whole),2026-05-11,4,10500.0,9500.0,1000.0,10.53,9000.0,12000.0
+e0742c5c5e987f01dbca141c3c966e21,Maharashtra,Palghar,Kalyan APMC,Green Gram(Moong)(Whole),2026-05-18,5,10280.0,10500.0,-220.0,-2.1,9000.0,12000.0
+57f64968bb037fb0f9bdf1d8f56ca486,Maharashtra,Palghar,Kalyan APMC,Green Gram(Moong)(Whole),2026-05-25,3,9300.0,10280.0,-980.0,-9.53,9000.0,9800.0
+7c3ba7a0ee6839f0e5a3d699595e76cc,Maharashtra,Palghar,Kalyan APMC,Green Gram(Moong)(Whole),2026-06-01,1,9500.0,9300.0,200.0,2.15,9000.0,10000.0
+a6d45bc2e69c4259ee70f0b278d95343,Maharashtra,Palghar,Kalyan APMC,Green Gram(Moong)(Whole),2026-06-08,1,9400.0,9500.0,-100.0,-1.05,9000.0,9800.0
+71b71eaae2c0d636d307dd964337c94f,Maharashtra,Palghar,Kalyan APMC,Green Gram(Moong)(Whole),2026-08-10,1,12000.0,9400.0,2600.0,27.66,11500.0,12500.0
+566ef910716843446d50ca646df796fe,Maharashtra,Palghar,Kalyan APMC,Green Gram(Moong)(Whole),2026-08-17,4,10200.0,12000.0,-1800.0,-15.0,9200.0,11200.0
+98f133c99da19ef934f15e4f5fca948b,Maharashtra,Palghar,Kalyan APMC,Green Gram(Moong)(Whole),2026-08-24,5,9080.0,10200.0,-1120.0,-10.98,8800.0,9600.0
+d40ac0a1418c3db6d0ae9a5702609197,Maharashtra,Palghar,Kalyan APMC,Green Gram(Moong)(Whole),2026-08-31,2,10000.0,9080.0,920.0,10.13,8800.0,11200.0
+4df140f62d4f2a06dc1ec94effaba760,Maharashtra,Palghar,Kalyan APMC,Orange,2026-03-30,1,6000.0,,,,5000.0,7000.0
+3a4b69455694d207432825e6fa6eb377,Maharashtra,Palghar,Kalyan APMC,Orange,2026-04-13,2,3800.0,6000.0,-2200.0,-36.67,2500.0,5000.0
+413ac2819ccfbaf38efb307432577ad6,Maharashtra,Palghar,Kalyan APMC,Orange,2026-04-20,2,5250.0,3800.0,1450.0,38.16,2500.0,8000.0
+80808dcb2f191db13dcceeed49912151,Maharashtra,Palghar,Kalyan APMC,Orange,2026-04-27,1,5500.0,5250.0,250.0,4.76,5000.0,6000.0
+d530496bd2f98ebec182445ce24c035e,Maharashtra,Palghar,Kalyan APMC,Orange,2026-05-04,2,7500.0,5500.0,2000.0,36.36,7000.0,8000.0
+886c9589a35dd1e214670964d6eb3ad5,Maharashtra,Palghar,Kalyan APMC,Orange,2026-05-11,2,7000.0,7500.0,-500.0,-6.67,6000.0,8000.0
+a6592d992397f1c05ef68b66dc2b51ba,Maharashtra,Palghar,Kalyan APMC,Orange,2026-05-18,2,7000.0,7000.0,0.0,0.0,6000.0,8000.0
+701cbc3cc2b9dd1652de68f9b3669ede,Maharashtra,Palghar,Kalyan APMC,Orange,2026-05-25,1,7500.0,7000.0,500.0,7.14,6000.0,9000.0
+d00fb99ce67699c9dc7f235a591615ac,Maharashtra,Palghar,Kalyan APMC,Orange,2026-06-08,1,6000.0,7500.0,-1500.0,-20.0,5000.0,7000.0
+71cdf104f7818a103c2d50df27934159,Maharashtra,Palghar,Kalyan APMC,Orange,2026-06-22,1,5000.0,6000.0,-1000.0,-16.67,4500.0,5500.0
+6f9b0b868dd07bd52a076aa9ab888d44,Maharashtra,Palghar,Kalyan APMC,Orange,2026-06-29,4,4575.0,5000.0,-425.0,-8.5,3000.0,6000.0
+f21d776cbef9cc41d191d60d1f1db172,Maharashtra,Palghar,Kalyan APMC,Orange,2026-07-06,2,4850.0,4575.0,275.0,6.01,3500.0,6000.0
+5bcb786d255d0e12fe93226e4f64ebf2,Maharashtra,Palghar,Kalyan APMC,Orange,2026-07-13,2,4000.0,4850.0,-850.0,-17.53,3000.0,5000.0
+507849e6fd316e36a3755ecaef7abe0f,Maharashtra,Palghar,Kalyan APMC,Orange,2026-07-20,1,8000.0,4000.0,4000.0,100.0,7000.0,9000.0
+f08ef58b22a61ab3db4218f4a751d7ea,Maharashtra,Palghar,Kalyan APMC,Orange,2026-07-27,4,6875.0,8000.0,-1125.0,-14.06,4000.0,9000.0
+d2f91df973dae57da4bb080acbf7b8d6,Maharashtra,Palghar,Kalyan APMC,Orange,2026-08-03,4,6125.0,6875.0,-750.0,-10.91,4000.0,8000.0
+ca757931e073bd7a2c434a87b9492905,Maharashtra,Palghar,Kalyan APMC,Orange,2026-08-10,1,5500.0,6125.0,-625.0,-10.2,4000.0,7000.0
+e99da8a707cf36a089cc23285dc699fd,Maharashtra,Palghar,Kalyan APMC,Orange,2026-08-24,1,3750.0,5500.0,-1750.0,-31.82,3500.0,4000.0
+b9669b06d57a7656f398b282c051971e,Maharashtra,Palghar,Murbad APMC,Brinjal,2026-03-30,1,3500.0,,,,3000.0,4000.0
+9a5e07f0ce489896719ed71ccf84f188,Maharashtra,Palghar,Murbad APMC,Brinjal,2026-04-20,1,2500.0,3500.0,-1000.0,-28.57,2000.0,3000.0
+d4a8ab93eea15d4b34bd840feab3b84d,Maharashtra,Palghar,Murbad APMC,Brinjal,2026-05-04,1,2500.0,2500.0,0.0,0.0,2000.0,3000.0
+bd8a8d489ff83a00a66a1af6bc090527,Maharashtra,Palghar,Murbad APMC,Brinjal,2026-05-18,1,2500.0,2500.0,0.0,0.0,2000.0,3000.0
+977b428be374b4e8dddc705924c1c23b,Maharashtra,Palghar,Murbad APMC,Brinjal,2026-06-01,2,2750.0,2500.0,250.0,10.0,2000.0,3500.0
+d50b15aebb18893d4575beccde42745f,Maharashtra,Palghar,Murbad APMC,Brinjal,2026-06-08,2,3250.0,2750.0,500.0,18.18,2500.0,4000.0
+ae13c4df0831b8d75294ef6927cf7341,Maharashtra,Palghar,Murbad APMC,Brinjal,2026-06-15,1,2000.0,3250.0,-1250.0,-38.46,1500.0,2500.0
+c616875ca30aca48e21382313fc91f6f,Maharashtra,Palghar,Murbad APMC,Brinjal,2026-06-29,1,2000.0,2000.0,0.0,0.0,1500.0,2500.0
+cdc16e7db0ad0e33e6e215d68cd49e7a,Maharashtra,Palghar,Murbad APMC,Brinjal,2026-07-06,2,3750.0,2000.0,1750.0,87.5,3000.0,4500.0
+13c0f2f07bc7f56ce1d6f37efb19d890,Maharashtra,Palghar,Murbad APMC,Brinjal,2026-07-13,1,2000.0,3750.0,-1750.0,-46.67,1500.0,2500.0
+80aa21cb3b659de575599701b1c24786,Maharashtra,Palghar,Murbad APMC,Brinjal,2026-08-03,1,4000.0,2000.0,2000.0,100.0,3500.0,4500.0
+a7806362f93a1c7a2758032542f7c58b,Maharashtra,Palghar,Murbad APMC,Brinjal,2026-08-10,1,4500.0,4000.0,500.0,12.5,4000.0,5000.0
+886b54d57fa53d59c0d147c0d8abf7bb,Maharashtra,Palghar,Shahapur APMC,Bhindi(Ladies Finger),2026-03-30,1,2300.0,,,,2000.0,2500.0
+ffff72701bda7df50b93518cf22be5d2,Maharashtra,Palghar,Shahapur APMC,Bhindi(Ladies Finger),2026-04-06,5,2380.0,2300.0,80.0,3.48,2000.0,2800.0
+d19fe2da9afb5f235441d7b2edc4dc38,Maharashtra,Palghar,Shahapur APMC,Bhindi(Ladies Finger),2026-04-13,3,2200.0,2380.0,-180.0,-7.56,1800.0,2500.0
+42ac8ab414c4ac8739a67ba2e58256e4,Maharashtra,Palghar,Shahapur APMC,Bhindi(Ladies Finger),2026-05-04,1,1800.0,2200.0,-400.0,-18.18,1500.0,2000.0
+5ee86296098a1a3a798d9595644e7403,Maharashtra,Palghar,Shahapur APMC,Bhindi(Ladies Finger),2026-05-11,5,2180.0,1800.0,380.0,21.11,1500.0,2500.0
+aff16d89aceecc2e518d058adedec32f,Maharashtra,Palghar,Shahapur APMC,Bhindi(Ladies Finger),2026-05-18,1,2300.0,2180.0,120.0,5.5,2000.0,2500.0
+2237881daab8fbe7b5a07336d5899f40,Maharashtra,Palghar,Shahapur APMC,Bhindi(Ladies Finger),2026-06-08,2,3400.0,2300.0,1100.0,47.83,3000.0,4000.0
+510310ca33dde28052d8d6f9162cd39b,Maharashtra,Palghar,Shahapur APMC,Bhindi(Ladies Finger),2026-06-15,4,3275.0,3400.0,-125.0,-3.68,2800.0,4000.0
+db57c500d5087a569680a16f0765083b,Maharashtra,Palghar,Shahapur APMC,Bhindi(Ladies Finger),2026-06-22,4,2425.0,3275.0,-850.0,-25.95,2000.0,3000.0
+94434a43ec6f7a13396e65d67c251f73,Maharashtra,Palghar,Shahapur APMC,Bhindi(Ladies Finger),2026-06-29,4,2300.0,2425.0,-125.0,-5.15,2000.0,2500.0
+c7b7f20a61cd2d4da7dbb52d99651304,Maharashtra,Palghar,Vasai APMC,Rice,2026-03-30,3,4386.67,,,,3250.0,4960.0
+53ecd6e1a402d031880de5dff67d6ea5,Maharashtra,Palghar,Vasai APMC,Rice,2026-04-06,6,4113.33,4386.67,-273.34,-6.23,3150.0,4960.0
+8a4486009cd803f08c3e4e83dcf2561c,Maharashtra,Palghar,Vasai APMC,Rice,2026-04-13,5,4194.0,4113.33,80.67,1.96,2980.0,5350.0
+2a0ddfc81e7e74a3ef547744bac7cce7,Maharashtra,Palghar,Vasai APMC,Rice,2026-04-20,5,3791.0,4194.0,-403.0,-9.61,2795.0,4960.0
+372de7b34f24d079815d09e9a0965ae2,Maharashtra,Palghar,Vasai APMC,Rice,2026-04-27,5,4038.0,3791.0,247.0,6.52,2860.0,4850.0
+33f975b68ad0127fda0cb15be3b517be,Maharashtra,Palghar,Vasai APMC,Rice,2026-05-04,5,3862.0,4038.0,-176.0,-4.36,2980.0,4920.0
+ccfa603ab69cc82e4367d435cebcff39,Maharashtra,Palghar,Vasai APMC,Rice,2026-05-11,5,3626.0,3862.0,-236.0,-6.11,2795.0,4920.0
+2ad2f81071649bd0df6d7e70cd4b8dbe,Maharashtra,Palghar,Vasai APMC,Rice,2026-05-18,5,3663.0,3626.0,37.0,1.02,2980.0,4960.0
+040df899461cabbed43526fd374c348f,Maharashtra,Palghar,Vasai APMC,Rice,2026-05-25,5,3819.0,3663.0,156.0,4.26,2860.0,5280.0
+e178fb27ee2a15c6b1b73e1785ed444d,Maharashtra,Palghar,Vasai APMC,Rice,2026-06-01,6,3886.67,3819.0,67.67,1.77,3150.0,5350.0
+7343a6e31a9ccbfe56eb17edd6bfe397,Maharashtra,Palghar,Vasai APMC,Rice,2026-06-08,5,3968.0,3886.67,81.33,2.09,2980.0,4960.0
+96f6619791ee6924b55e362b8af6f324,Maharashtra,Palghar,Vasai APMC,Rice,2026-06-15,6,3781.67,3968.0,-186.33,-4.7,2795.0,4960.0
+eedb5dcc29172ced904e37b6e3a70145,Maharashtra,Palghar,Vasai APMC,Rice,2026-06-22,4,4052.5,3781.67,270.83,7.16,2980.0,4960.0
+522bdeda429cf4c6a94e2707a4e84417,Maharashtra,Palghar,Vasai APMC,Rice,2026-06-29,5,3716.0,4052.5,-336.5,-8.3,2795.0,4850.0
+6218bb050eb50129b55c2a08f86b8c1b,Maharashtra,Palghar,Vasai APMC,Rice,2026-07-06,2,4020.0,3716.0,304.0,8.18,3250.0,4920.0
+a0bbd636f86e50c85332830b1bf1592a,Maharashtra,Palghar,Vasai APMC,Rice,2026-07-13,6,3719.17,4020.0,-300.83,-7.48,2795.0,5350.0
+2143ab2699e89534085c3d9456b6aaa9,Maharashtra,Palghar,Vasai APMC,Rice,2026-07-20,4,4007.5,3719.17,288.33,7.75,3150.0,4960.0
+4d990d92e3ef6584c7011d740b5791ba,Maharashtra,Palghar,Vasai APMC,Rice,2026-07-27,5,3955.0,4007.5,-52.5,-1.31,2860.0,4960.0
+763178f66f583e7b2cc39119ec6821ec,Maharashtra,Palghar,Vasai APMC,Rice,2026-08-03,1,3350.0,3955.0,-605.0,-15.3,2795.0,3890.0
+03c20b257e051c3b51e62e721db95c15,Maharashtra,Palghar,APMC Palghar,Rice,2026-07-27,2,5455.5,,,,5410.0,5501.0
+6ce77be87e949999bec4cb879b9fd548,Maharashtra,Palghar,APMC Palghar,Rice,2026-08-03,7,5143.71,5455.5,-311.79,-5.72,4700.0,5345.0
+25c8717149508d210abcb2728cedaf8a,Maharashtra,Palghar,APMC Palghar,Rice,2026-08-10,6,4904.67,5143.71,-239.04,-4.65,4700.0,5275.0
+f8faff6b1ea3c53e2c003b5d678c801b,Maharashtra,Palghar,APMC Palghar,Rice,2026-08-17,6,4641.67,4904.67,-263.0,-5.36,4400.0,4850.0
+26676f6f3a2c47abfa3c7e61312e3a4b,Maharashtra,Palghar,APMC Palghar,Rice,2026-08-24,7,4846.71,4641.67,205.04,4.42,4400.0,5501.0
+90328bd575c4ae79f3ff3d994bd02e10,Maharashtra,Palghar,APMC Palghar,Rice,2026-08-31,7,4761.0,4846.71,-85.71,-1.77,4500.0,5151.0
+03fea9289fc22fa0b8a8f0e2ae7df46c,Maharashtra,Palghar,APMC Palghar,Rice,2026-09-07,6,4950.33,4761.0,189.33,3.98,4601.0,5275.0
+e4a2e5d386af659b6c4a365af77fe80b,Maharashtra,Palghar,APMC Palghar,Rice,2026-09-14,7,5218.29,4950.33,267.96,5.41,4851.0,5501.0
+b7354121476a3b16f27685a7ef64431e,Maharashtra,Palghar,APMC Palghar,Rice,2026-09-21,7,4686.86,5218.29,-531.43,-10.18,4575.0,4901.0
+7399d1c6ff9f73e2cb27cd791ee80b09,Maharashtra,Palghar,APMC Palghar,Rice,2026-09-28,7,4648.43,4686.86,-38.43,-0.82,4400.0,4900.0
+2909b49cf3bb7a16832ab4f51612599b,Maharashtra,Palghar,APMC Palghar,Rice,2026-10-05,6,4696.0,4648.43,47.57,1.02,4400.0,4950.0
+2e3102496c58a238cdf77946c1a8ce5e,Maharashtra,Palghar,APMC Palghar,Rice,2026-10-12,7,5135.0,4696.0,439.0,9.35,4600.0,5410.0
+b9f6c25f891e0632dec082792275100d,Maharashtra,Palghar,APMC Palghar,Rice,2026-10-19,6,4949.33,5135.0,-185.67,-3.62,4600.0,5345.0
+996441bec0211539478e23e591a767ca,Maharashtra,Palghar,APMC Palghar,Rice,2026-10-26,7,5018.14,4949.33,68.81,1.39,4701.0,5345.0
+6d469f98244cdcf18871146a1016b3ce,Maharashtra,Palghar,APMC Palghar,Rice,2026-11-02,6,5663.5,5018.14,645.36,12.86,5170.0,6201.0
+354310a785e5096a9912d97152e80f46,Maharashtra,Palghar,APMC Palghar,Rice,2026-11-09,4,6477.5,5663.5,814.0,14.37,6010.0,6900.0
+5c024ea086ea2e2da259d9574a31c046,Maharashtra,Palghar,APMC Palghar,Rice,2026-11-16,7,7600.0,6477.5,1122.5,17.33,6900.0,8400.0
+b7f85fc906e0efca0e112a09c593e3ab,Maharashtra,Palghar,APMC Palghar,Rice,2026-11-23,6,8500.0,7600.0,900.0,11.84,8100.0,8900.0
+3f4e1d034fe232019d733f9286a0a491,Maharashtra,Palghar,APMC Palghar,Rice,2026-11-30,6,8616.67,8500.0,116.67,1.37,7800.0,9200.0
+75bbe058564ffb71c90c4ac0f75db71a,Maharashtra,Palghar,APMC Palghar,Rice,2026-12-07,4,8525.0,8616.67,-91.67,-1.06,8100.0,8900.0
+f80a487f654017cd8a610b0f2d381cc4,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-03-30,1,4000.0,,,,3000.0,5000.0
+cf6e266ba6824bf42c9c5f5e70251b04,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-04-06,3,3833.33,4000.0,-166.67,-4.17,3000.0,5000.0
+8c07c0cba03c7e0220f6cc44df9f0434,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-04-13,3,3333.33,3833.33,-500.0,-13.04,2500.0,5000.0
+41f5198018281b7906f511ac1f7a7d19,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-04-20,5,3300.0,3333.33,-33.33,-1.0,2000.0,4000.0
+4f3be8141048eb861b564fbbee7eb525,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-04-27,2,3500.0,3300.0,200.0,6.06,3000.0,4000.0
+b1700ea2b669865169280091caeed71e,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-05-04,4,3537.5,3500.0,37.5,1.07,3000.0,4000.0
+e83903ece98ba53bd4a9a194f80d7d3f,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-05-11,4,3025.0,3537.5,-512.5,-14.49,2500.0,4000.0
+d9e824c05ffe4a1094fa92bfcc9d7a3e,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-05-18,5,3040.0,3025.0,15.0,0.5,2300.0,4000.0
+f24434e55900677b8c17a47fc715d81a,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-05-25,3,4000.0,3040.0,960.0,31.58,3500.0,45000.0
+1d41bb21715d224ddce60db01b342202,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-06-01,2,2500.0,4000.0,-1500.0,-37.5,2000.0,3000.0
+70de74a04e71b3209b96ec048d7eab37,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-06-08,2,2300.0,2500.0,-200.0,-8.0,1800.0,2800.0
+88a404438344dc39d5a1f1a158d7c1db,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-06-15,1,2750.0,2300.0,450.0,19.57,2000.0,3500.0
+89602c76fdf90ed374052ec5ff925fb2,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-06-22,3,4750.0,2750.0,2000.0,72.73,3500.0,6000.0
+ac62eadfa9d14f80aaec2ea2055dc685,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-06-29,5,4190.0,4750.0,-560.0,-11.79,3000.0,5000.0
+88e4f2455bb3e42c9939f8b909e49a46,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-07-06,6,3666.67,4190.0,-523.33,-12.49,3000.0,5000.0
+51210c92e9447c461c2aaf1cf8025460,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-07-13,3,5166.67,3666.67,1500.0,40.91,3000.0,6500.0
+c5e8dae20836be847957a13f8866b6da,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-07-20,5,4000.0,5166.67,-1166.67,-22.58,3000.0,6000.0
+e9f55430e56f2779eeb0437b52082a4d,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-07-27,5,4080.0,4000.0,80.0,2.0,2800.0,5000.0
+e329d284691f5c114d390eb9524abf58,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-08-03,5,4000.0,4080.0,-80.0,-1.96,2500.0,5000.0
+4415d1353f53f3f256125cf1f53da522,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-08-10,1,5250.0,4000.0,1250.0,31.25,4500.0,6000.0
+5ea6d85fc147fd5d7813801a919daff1,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-08-17,1,5000.0,5250.0,-250.0,-4.76,4000.0,6000.0
+5d3c48d1dd278f80b797a01faeec2ed3,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-08-24,3,2366.67,5000.0,-2633.33,-52.67,1200.0,3500.0
+4012aebbc76608186e25d0ee19dd19a5,Maharashtra,Palghar,Kalyan APMC,Chilly Capsicum,2026-08-31,2,2125.0,2366.67,-241.67,-10.21,1000.0,3000.0
+12731a6263f411633e6670357c22f171,Maharashtra,Palghar,Kalyan APMC,Cow,2026-03-30,1,50000.0,,,,45000.0,55000.0
+8b5720e41ece1b7bd15c2f235c37d85a,Maharashtra,Palghar,Kalyan APMC,Cow,2026-04-06,3,60000.0,50000.0,10000.0,20.0,50000.0,70000.0
+ac98ecae3c43c0f9aef903e69d368fce,Maharashtra,Palghar,Kalyan APMC,Cow,2026-04-13,4,57500.0,60000.0,-2500.0,-4.17,45000.0,700000.0
+0ddd09b669485a46ffc47140e9fb32e1,Maharashtra,Palghar,Kalyan APMC,Cow,2026-04-20,6,60000.0,57500.0,2500.0,4.35,50000.0,700000.0
+94e8255353a7e075d64d7e85f0c34b87,Maharashtra,Palghar,Kalyan APMC,Cow,2026-04-27,2,60000.0,60000.0,0.0,0.0,50000.0,70000.0
+891aa6e35cb330ee41afdcadf702ea53,Maharashtra,Palghar,Kalyan APMC,Cow,2026-05-04,4,60000.0,60000.0,0.0,0.0,50000.0,70000.0
+2470ae6b0bc26c23fda9953571e61b2a,Maharashtra,Palghar,Kalyan APMC,Cow,2026-05-11,4,55000.0,60000.0,-5000.0,-8.33,45000.0,70000.0
+50b20568b732d162f5a1676b67fd3047,Maharashtra,Palghar,Kalyan APMC,Cow,2026-05-18,5,56000.0,55000.0,1000.0,1.82,45000.0,70000.0
+c7edf1c8229f0a67cf36e62d714a71a4,Maharashtra,Palghar,Kalyan APMC,Cow,2026-05-25,3,56666.67,56000.0,666.67,1.19,45000.0,70000.0
+451b2ec69c8479f605b5f594a387b0d5,Maharashtra,Palghar,Kalyan APMC,Cow,2026-06-01,2,60000.0,56666.67,3333.33,5.88,50000.0,70000.0
+56875790dc8bc7bf41026c0c8471777b,Maharashtra,Palghar,Kalyan APMC,Cow,2026-06-08,2,60000.0,60000.0,0.0,0.0,50000.0,70000.0
+2917941fc9d3503f9033441009e16736,Maharashtra,Palghar,Kalyan APMC,Cow,2026-06-15,2,50000.0,60000.0,-10000.0,-16.67,45000.0,55000.0
+285f435d0213477d65217f86602bfb26,Maharashtra,Palghar,Kalyan APMC,Cow,2026-06-22,3,60000.0,50000.0,10000.0,20.0,50000.0,70000.0
+2a6380b81e475b7657b3b525f18baa31,Maharashtra,Palghar,Kalyan APMC,Cow,2026-06-29,5,58000.0,60000.0,-2000.0,-3.33,45000.0,70000.0
+5e46f01c20c28b87ae00fc546cc6b4e8,Maharashtra,Palghar,Kalyan APMC,Cow,2026-07-06,6,60000.0,58000.0,2000.0,3.45,50000.0,70000.0
+bc19a72e2fd9c6ab0ad1385840558ba5,Maharashtra,Palghar,Kalyan APMC,Cow,2026-07-13,4,60000.0,60000.0,0.0,0.0,50000.0,70000.0
+8252593df376bf1c2e9219ecf4713491,Maharashtra,Palghar,Kalyan APMC,Cow,2026-07-20,5,60000.0,60000.0,0.0,0.0,50000.0,70000.0
+7f4a8a5b2a6bc3dd9733847662fba08c,Maharashtra,Palghar,Kalyan APMC,Cow,2026-07-27,5,60000.0,60000.0,0.0,0.0,50000.0,70000.0
+a9843283228f746a101516a391d1bc2f,Maharashtra,Palghar,Kalyan APMC,Cow,2026-08-03,5,60000.0,60000.0,0.0,0.0,50000.0,70000.0
+d45a3e6b29253c98ff9013b5a45ea1cd,Maharashtra,Palghar,Kalyan APMC,Cow,2026-08-10,6,60000.0,60000.0,0.0,0.0,50000.0,70000.0
+dfe867d157f8ac50d86e1bd178562027,Maharashtra,Palghar,Kalyan APMC,Cow,2026-08-17,6,60000.0,60000.0,0.0,0.0,50000.0,70000.0
+de28096dc37b41c7f2b3b791a2ee0a44,Maharashtra,Palghar,Kalyan APMC,Cow,2026-08-24,5,60000.0,60000.0,0.0,0.0,50000.0,70000.0
+c429122ea3d9753c17eff244cea39763,Maharashtra,Palghar,Kalyan APMC,Cow,2026-08-31,2,60000.0,60000.0,0.0,0.0,50000.0,70000.0
+a2f340a26fd19cac2778565025866def,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-03-30,1,5500.0,,,,4500.0,6500.0
+192af771219873a4fafd89f4b5fcac0f,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-04-06,2,5000.0,5500.0,-500.0,-9.09,4500.0,6500.0
+9dc2800acd2d6c558b8542fdf12b5e9d,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-04-13,4,5000.0,5000.0,0.0,0.0,4200.0,5800.0
+1782323c287d54cec10b73ec2133876f,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-04-20,6,5000.0,5000.0,0.0,0.0,4500.0,5500.0
+452a794131c945839d70ad91f4dfe693,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-04-27,2,4500.0,5000.0,-500.0,-10.0,4000.0,5000.0
+321ebf9de06607e88797abaa115bbae9,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-05-04,4,4500.0,4500.0,0.0,0.0,4000.0,5000.0
+857f8e1af430e665e8b30c6e2a01edcd,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-05-11,4,5125.0,4500.0,625.0,13.89,4000.0,6000.0
+622ac937b856cea8291a7bdebc9079f7,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-05-18,5,5000.0,5125.0,-125.0,-2.44,4000.0,6000.0
+5727a0bd06a6e4b05eff811cdadfcf48,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-05-25,3,6500.0,5000.0,1500.0,30.0,4000.0,8000.0
+ca815f20bb3a803dbc56dc62a08d4ab1,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-06-01,2,4750.0,6500.0,-1750.0,-26.92,4000.0,5500.0
+31cdce4484a988eee049043ec7ae7c7d,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-06-08,3,4500.0,4750.0,-250.0,-5.26,4000.0,5000.0
+252ba27e18cbf58cbeb1f88607410e39,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-06-15,3,4500.0,4500.0,0.0,0.0,4000.0,5000.0
+0c2c94126844e8e02a62b165f2b418c5,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-06-22,3,4666.67,4500.0,166.67,3.7,4000.0,6000.0
+d61c467478d4ab004a4b08be604859eb,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-06-29,5,4400.0,4666.67,-266.67,-5.71,4000.0,6000.0
+2916c82bc5a1689fa3604ad587fdcdb5,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-07-06,6,4550.0,4400.0,150.0,3.41,4000.0,6000.0
+fabea80c358a81245f0e3cf7594fd77d,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-07-13,5,4500.0,4550.0,-50.0,-1.1,4000.0,5000.0
+5d9ce47795b1e74128f791ba84508a0e,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-07-20,5,4700.0,4500.0,200.0,4.44,4000.0,6000.0
+3ddf278ec43d98353f5d4027bb600d46,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-07-27,4,4500.0,4700.0,-200.0,-4.26,4000.0,5000.0
+87682cd14b66dff7facd4179c639aa83,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-08-03,5,4500.0,4500.0,0.0,0.0,4000.0,5000.0
+a6b4f7248af12de54840987056edd008,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-08-10,5,4500.0,4500.0,0.0,0.0,4000.0,5000.0
+06d1324c948dd9927325f602a0d52480,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-08-17,4,4800.0,4500.0,300.0,6.67,4000.0,5400.0
+1bc27fef1414dfe4a74699af686e2e72,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-08-24,5,6620.0,4800.0,1820.0,37.92,4800.0,7800.0
+752a22609208444a91116da37439abfb,Maharashtra,Palghar,Kalyan APMC,Green Peas,2026-08-31,2,9400.0,6620.0,2780.0,41.99,6200.0,12400.0
+627bf7b23523866d24545064bff36a75,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-03-30,1,7000.0,,,,6000.0,8000.0
+628176efff6291653ec6c165ebb693b1,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-04-06,3,5833.33,7000.0,-1166.67,-16.67,5000.0,7000.0
+472445bfab560bf87615c0109b04f07c,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-04-13,3,4000.0,5833.33,-1833.33,-31.43,3000.0,5500.0
+a58c32df3c888de670655584ba94321b,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-04-20,4,4000.0,4000.0,0.0,0.0,3000.0,5000.0
+2c9b4bf61fc5f8bb51ddacf0eb45c968,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-04-27,2,3500.0,4000.0,-500.0,-12.5,3000.0,4000.0
+ea3a7ffa6d648f9b735207097be20d4f,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-05-04,4,3062.5,3500.0,-437.5,-12.5,2000.0,4000.0
+c8b18116f0ef886ff83778f45f8a1e41,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-05-11,3,3350.0,3062.5,287.5,9.39,1800.0,4500.0
+73f21c2e3c39be6ea113f471045f4381,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-05-18,5,3330.0,3350.0,-20.0,-0.6,2800.0,4500.0
+bb572cc0e88c4461f38a513f01df6380,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-05-25,3,4250.0,3330.0,920.0,27.63,4000.0,4500.0
+a4ec54fc17a0270f5e2e75851ad6bab9,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-06-01,2,3275.0,4250.0,-975.0,-22.94,2500.0,4000.0
+3271e2b5446024d4371d41d5d99241a9,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-06-08,2,2500.0,3275.0,-775.0,-23.66,2000.0,3000.0
+a58a1e9e2b9d18cacd7e980a70690cbf,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-06-15,1,2500.0,2500.0,0.0,0.0,2000.0,3000.0
+3ada2f6d07c8e3620d9cb02b04ec96d8,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-06-22,3,4200.0,2500.0,1700.0,68.0,3000.0,5000.0
+f19681397882a443eab6dc1cb49edfd7,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-06-29,5,3750.0,4200.0,-450.0,-10.71,2000.0,5000.0
+b5178f8477ec7c9c551c862991711526,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-07-06,5,3600.0,3750.0,-150.0,-4.0,3000.0,4500.0
+26b49b19068639cf67e3cd29147fbd57,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-07-13,3,4500.0,3600.0,900.0,25.0,3000.0,5500.0
+7cdf45580a56902917fdb614bb206ef4,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-07-20,5,4550.0,4500.0,50.0,1.11,3000.0,6000.0
+f9c1fd2b80e90dc05ba12976b4a6015b,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-07-27,5,3880.0,4550.0,-670.0,-14.73,2500.0,6000.0
+0e18ae80ea79cb56fdcd520bd279e727,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-08-03,5,3950.0,3880.0,70.0,1.8,2500.0,5000.0
+126bcdc98f3b431b284bf345cd53c674,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-08-10,6,3208.33,3950.0,-741.67,-18.78,2000.0,5000.0
+3c0ef16f5874c119040d3407c09bc20d,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-08-17,4,3225.0,3208.33,16.67,0.52,1800.0,5000.0
+ee77977516daa858fa23e41bf959db6a,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-08-24,4,3312.5,3225.0,87.5,2.71,1000.0,5000.0
+3328dbe1252e77f009658f1daa029dab,Maharashtra,Palghar,Kalyan APMC,Little gourd(Kundru),2026-08-31,2,3875.0,3312.5,562.5,16.98,3000.0,5000.0
+ba77710cbdab4c10e42b5b2337d7944d,Maharashtra,Palghar,Kalyan APMC,Mousambi(Sweet Lime),2026-04-13,1,6500.0,,,,6000.0,7000.0
+0d095c1a1131b71b6cdae1e5409ce78d,Maharashtra,Palghar,Kalyan APMC,Mousambi(Sweet Lime),2026-04-20,1,6500.0,6500.0,0.0,0.0,6000.0,7000.0
+478ca9b8c2deb410d40b42b5d3928d6e,Maharashtra,Palghar,Kalyan APMC,Mousambi(Sweet Lime),2026-04-27,1,5500.0,6500.0,-1000.0,-15.38,5000.0,6000.0
+35d46dfcc8ececca6de3496962fb706a,Maharashtra,Palghar,Kalyan APMC,Mousambi(Sweet Lime),2026-05-11,2,6500.0,5500.0,1000.0,18.18,5000.0,8000.0
+1293205eaeaa7bccb1c423db426badb5,Maharashtra,Palghar,Kalyan APMC,Mousambi(Sweet Lime),2026-05-18,2,6500.0,6500.0,0.0,0.0,5000.0,8000.0
+ae3758ec5a8832af0b87d5d049998a4a,Maharashtra,Palghar,Kalyan APMC,Mousambi(Sweet Lime),2026-05-25,1,6500.0,6500.0,0.0,0.0,5000.0,8000.0
+9a9ed586af4d62234ded428a11ae8279,Maharashtra,Palghar,Kalyan APMC,Mousambi(Sweet Lime),2026-06-08,1,6250.0,6500.0,-250.0,-3.85,5500.0,7000.0
+d1fd01528defd5a0e9dd979903a20bee,Maharashtra,Palghar,Kalyan APMC,Mousambi(Sweet Lime),2026-06-22,1,6000.0,6250.0,-250.0,-4.0,5000.0,7000.0
+e83d2297f95e308da1155aa95b99d6cd,Maharashtra,Palghar,Kalyan APMC,Mousambi(Sweet Lime),2026-06-29,4,7125.0,6000.0,1125.0,18.75,5000.0,9000.0
+92f739ef48320ffb8901830275bdf0d5,Maharashtra,Palghar,Kalyan APMC,Mousambi(Sweet Lime),2026-07-06,2,7750.0,7125.0,625.0,8.77,7000.0,9000.0
+958f09f6dba056f562c4d242154c347e,Maharashtra,Palghar,Kalyan APMC,Mousambi(Sweet Lime),2026-07-13,2,7000.0,7750.0,-750.0,-9.68,6000.0,8000.0
+bc0eca68b13de0d39a77e2f0f964a1f0,Maharashtra,Palghar,Kalyan APMC,Mousambi(Sweet Lime),2026-07-27,4,5687.5,7000.0,-1312.5,-18.75,4000.0,7000.0
+55782074ba613f1d8e6197b9672ad291,Maharashtra,Palghar,Kalyan APMC,Mousambi(Sweet Lime),2026-08-03,4,5625.0,5687.5,-62.5,-1.1,4000.0,7000.0
+03730984e178c6b5fda7bb714e3c068e,Maharashtra,Palghar,Kalyan APMC,Mousambi(Sweet Lime),2026-08-10,1,5000.0,5625.0,-625.0,-11.11,4000.0,6000.0
+460f88823b3fa2a7e2fac60a5eb0f985,Maharashtra,Palghar,Kalyan APMC,Mousambi(Sweet Lime),2026-08-17,2,4500.0,5000.0,-500.0,-10.0,3500.0,5500.0
+b8b1cc5fcfe4c3f791cfd8459feb9632,Maharashtra,Palghar,Murbad APMC,Beans,2026-03-30,1,3500.0,,,,3000.0,4000.0
+f944da04b4247c4603ece8cbc1edf692,Maharashtra,Palghar,Murbad APMC,Beans,2026-04-06,1,4500.0,3500.0,1000.0,28.57,4000.0,5000.0
+18132d18324d37ef528a6b65adfaeb49,Maharashtra,Palghar,Murbad APMC,Beans,2026-04-20,1,4000.0,4500.0,-500.0,-11.11,3500.0,4500.0
+e98044d013fde24b9eb25dca3f44cdd8,Maharashtra,Palghar,Murbad APMC,Beans,2026-05-04,1,3500.0,4000.0,-500.0,-12.5,3000.0,4000.0
+684a8ae8d45ba7175f02d8774a9ffd2c,Maharashtra,Palghar,Murbad APMC,Beans,2026-05-18,1,3500.0,3500.0,0.0,0.0,3000.0,4000.0
+fef24c9293d97db75f3d5d6a43c6f266,Maharashtra,Palghar,Murbad APMC,Beans,2026-06-29,1,6000.0,3500.0,2500.0,71.43,5500.0,6500.0
+c8d71f93750c88a67560b9c7c5230063,Maharashtra,Palghar,Murbad APMC,Beans,2026-07-06,1,7000.0,6000.0,1000.0,16.67,6500.0,7500.0
+a44e4d8733a64b1cc160e14220c9b70f,Maharashtra,Palghar,Murbad APMC,Beans,2026-08-10,1,4500.0,7000.0,-2500.0,-35.71,4000.0,5000.0
+0f3d12698dfbdbac31bd65e971f4dd86,Maharashtra,Palghar,Kalyan APMC,Bajra(Pearl Millet/Cumbu),2026-03-30,1,2900.0,,,,2800.0,3000.0
+26cd56f3b6902c42099f9a5840555be1,Maharashtra,Palghar,Kalyan APMC,Bajra(Pearl Millet/Cumbu),2026-04-06,3,2900.0,2900.0,0.0,0.0,2800.0,3000.0
+9d37ee588a48e3b7d0353af660cdaff3,Maharashtra,Palghar,Kalyan APMC,Bajra(Pearl Millet/Cumbu),2026-04-13,1,3100.0,2900.0,200.0,6.9,3000.0,3200.0
+390640cd6362fd7aac22b6e530ae952d,Maharashtra,Palghar,Kalyan APMC,Bajra(Pearl Millet/Cumbu),2026-05-11,4,3000.0,3100.0,-100.0,-3.23,2800.0,3200.0
+85f6f9a13cdd0e2f1efed0b3019979cc,Maharashtra,Palghar,Kalyan APMC,Bajra(Pearl Millet/Cumbu),2026-05-18,2,3000.0,3000.0,0.0,0.0,2800.0,3200.0
+78f1d7ad6a0c849969986f9175bfa1b1,Maharashtra,Palghar,Kalyan APMC,Bajra(Pearl Millet/Cumbu),2026-06-01,1,3000.0,3000.0,0.0,0.0,2800.0,3200.0
+e8a1b6fe33078c86000e92bfbdbebb84,Maharashtra,Palghar,Kalyan APMC,Bajra(Pearl Millet/Cumbu),2026-06-08,2,3000.0,3000.0,0.0,0.0,2800.0,3200.0
+d9e6afa4fedb497d7c8a845caecddbe3,Maharashtra,Palghar,Kalyan APMC,Bajra(Pearl Millet/Cumbu),2026-06-29,4,2900.0,3000.0,-100.0,-3.33,2800.0,3000.0
+272c2bf3929beeaa752ea1848df0d55a,Maharashtra,Palghar,Kalyan APMC,Bajra(Pearl Millet/Cumbu),2026-07-06,6,3066.67,2900.0,166.67,5.75,2800.0,4000.0
+9cc94a934c2b90d4c910bc907c857dbd,Maharashtra,Palghar,Kalyan APMC,Bajra(Pearl Millet/Cumbu),2026-07-13,2,3300.0,3066.67,233.33,7.61,3000.0,3600.0
+87a84468f860a0d3e671ea204ab231b0,Maharashtra,Palghar,Kalyan APMC,Bajra(Pearl Millet/Cumbu),2026-07-27,2,3000.0,3300.0,-300.0,-9.09,2800.0,3200.0
+f7165d663b0b0f34faae3fa5fd2a4596,Maharashtra,Palghar,Kalyan APMC,Bajra(Pearl Millet/Cumbu),2026-08-03,5,3000.0,3000.0,0.0,0.0,2800.0,3200.0
+df95bdaced698d6ac7301758f5df8008,Maharashtra,Palghar,Kalyan APMC,Bajra(Pearl Millet/Cumbu),2026-08-10,6,3000.0,3000.0,0.0,0.0,2800.0,3200.0
+008306d58ff0d23b19bc60f510ff6a6f,Maharashtra,Palghar,Kalyan APMC,Bajra(Pearl Millet/Cumbu),2026-08-17,5,3240.0,3000.0,240.0,8.0,2800.0,3400.0
+0a51a12c68f883dafc2575c6715ce6d0,Maharashtra,Palghar,Kalyan APMC,Bajra(Pearl Millet/Cumbu),2026-08-24,5,3250.0,3240.0,10.0,0.31,3100.0,3400.0
+29f8fdc380113254f066fa6d83ca62f4,Maharashtra,Palghar,Kalyan APMC,Bajra(Pearl Millet/Cumbu),2026-08-31,2,3275.0,3250.0,25.0,0.77,3100.0,3400.0
+46c97ab921dcf51f745111a6d5e21bb1,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-03-30,1,5000.0,,,,4000.0,6000.0
+53735bf43f6e58b0902ac79caeb98559,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-04-06,3,4666.67,5000.0,-333.33,-6.67,3000.0,6000.0
+daa99e13c10adabc88e8defd16bc5cc3,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-04-13,3,3666.67,4666.67,-1000.0,-21.43,3000.0,5000.0
+a0e2c594d09197de9faf0257381cab8d,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-04-20,4,4000.0,3666.67,333.33,9.09,3000.0,5000.0
+8d9974500e7cabb8b4fea24faf249d2f,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-04-27,2,4500.0,4000.0,500.0,12.5,4000.0,5000.0
+e565a5cf9fd20c5e5a395192fa436a22,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-05-04,3,4500.0,4500.0,0.0,0.0,3900.0,6000.0
+855d71151e7d502fef04a60273a146e1,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-05-11,3,5116.67,4500.0,616.67,13.7,3000.0,6000.0
+4f962519f01c83fdfef330cba0594286,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-05-18,4,6250.0,5116.67,1133.33,22.15,4000.0,8000.0
+dd58122058b803734cc3df0de508538e,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-05-25,3,4833.33,6250.0,-1416.67,-22.67,4000.0,5500.0
+0cb77addf37891b398df66682467dd69,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-06-01,1,4500.0,4833.33,-333.33,-6.9,4000.0,5000.0
+7d8805067e2d345b5b4a0bba22a9d1a7,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-06-08,2,5000.0,4500.0,500.0,11.11,4500.0,5500.0
+c0891a08ef0001f328d50353d314da45,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-06-15,1,8000.0,5000.0,3000.0,60.0,7000.0,9000.0
+7c95e47f293a3fb012f9614b6e2d1fb6,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-06-22,3,10500.0,8000.0,2500.0,31.25,8000.0,14000.0
+3231f7b5458b5dd66c0e8fb5f95c3f09,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-06-29,3,11333.33,10500.0,833.33,7.94,8000.0,17000.0
+2413696b864313059a4f275c6cc6e980,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-07-06,2,7250.0,11333.33,-4083.33,-36.03,5000.0,10000.0
+aded30c228687fb879047881aad88d01,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-07-13,2,11000.0,7250.0,3750.0,51.72,10000.0,12000.0
+12b90ab891d84899faa5794ef79264e8,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-07-20,5,12700.0,11000.0,1700.0,15.45,11000.0,15000.0
+d8b2e0b32b47391fe2cdd42cb082efca,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-07-27,5,12000.0,12700.0,-700.0,-5.51,9000.0,14000.0
+010223a68254e8f5e2714089b944c3e8,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-08-03,5,11400.0,12000.0,-600.0,-5.0,8000.0,15000.0
+c1d1a12986b5d92b086ade986797d88b,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-08-10,5,10600.0,11400.0,-800.0,-7.02,7000.0,15000.0
+1d047a3c13543308a84feb351a478ee3,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-08-17,4,11125.0,10600.0,525.0,4.95,7000.0,15000.0
+ab85f91a85436145e7d77cca693d91fb,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-08-24,4,5562.5,11125.0,-5562.5,-50.0,4000.0,7000.0
+3d551162c4c1ac16da4d1c9291da2a3d,Maharashtra,Palghar,Kalyan APMC,Ginger(Green),2026-08-31,1,5000.0,5562.5,-562.5,-10.11,4000.0,6000.0
+0026198d7c50d1f7f8f51f139ba7d4c4,Maharashtra,Palghar,Shahapur APMC,Guar,2026-03-30,1,6500.0,,,,6000.0,7000.0
+821b1a45c0739ee0e7d75fb20c4be296,Maharashtra,Palghar,Shahapur APMC,Guar,2026-04-06,5,5200.0,6500.0,-1300.0,-20.0,4000.0,7000.0
+9bad97f700136a9be4a3749c12ab575b,Maharashtra,Palghar,Shahapur APMC,Guar,2026-04-13,3,4166.67,5200.0,-1033.33,-19.87,3000.0,5000.0
+ffc2af870e71e4308398b78233a9ecdc,Maharashtra,Palghar,Shahapur APMC,Guar,2026-05-04,1,3300.0,4166.67,-866.67,-20.8,3000.0,3500.0
+6196ff4aae825cc48c94a21130497d44,Maharashtra,Palghar,Shahapur APMC,Guar,2026-05-11,1,4300.0,3300.0,1000.0,30.3,4000.0,4500.0
+21f79fa77316a7251a60d3d99cdba94d,Maharashtra,Palghar,Shahapur APMC,Guar,2026-05-18,1,4300.0,4300.0,0.0,0.0,4000.0,4500.0
+300f27b4e6539c285d36d04684046dd1,Maharashtra,Palghar,Shahapur APMC,Guar,2026-06-08,1,3800.0,4300.0,-500.0,-11.63,3500.0,4000.0
+dfc7f5881c292eb0de34450eb6e0f4f7,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-03-30,3,3233.33,,,,3000.0,3400.0
+845a03e7bd1a032f72f5eb5dd13aa166,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-04-06,6,3158.33,3233.33,-75.0,-2.32,2800.0,3500.0
+4f757747a52d4a6614a07f2840c1e810,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-04-13,6,3175.0,3158.33,16.67,0.53,2800.0,3500.0
+c587ae5742d88f14919f484b94df6b74,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-04-20,5,3120.0,3175.0,-55.0,-1.73,2800.0,3400.0
+8b6610f6d25a10b754ee26957dd513c0,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-04-27,3,3100.0,3120.0,-20.0,-0.64,2800.0,3400.0
+fa8f92d2a8638c7fd6141a889b38d741,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-05-04,2,3175.0,3100.0,75.0,2.42,3000.0,3500.0
+9a25913cd0998f2f4546efc342ffb950,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-05-11,6,3116.67,3175.0,-58.33,-1.84,3000.0,3400.0
+47f04b4e8ef6ac05889fe8172e5bd111,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-05-18,5,3120.0,3116.67,3.33,0.11,3000.0,3400.0
+efece4335384a59e92636d97423957eb,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-05-25,5,3180.0,3120.0,60.0,1.92,3000.0,3400.0
+2aae3392b88137932e2c1136af5fed54,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-06-01,6,3333.33,3180.0,153.33,4.82,3000.0,3800.0
+7d23f2d3f4783ed700b1501ca4d7b218,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-06-08,5,3420.0,3333.33,86.67,2.6,3200.0,3800.0
+ba4daeb4c5180a70ceb1701b5013d776,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-06-15,3,3266.67,3420.0,-153.33,-4.48,3000.0,3600.0
+99cd15d70a5137e332bdb54efa1ae0f4,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-06-22,1,3400.0,3266.67,133.33,4.08,3200.0,3600.0
+10b45dc37f6c17ebabd92071853d1b38,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-06-29,5,3260.0,3400.0,-140.0,-4.12,3000.0,3600.0
+51ce834fbd1b97834dc407150932357f,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-07-20,3,3516.67,3260.0,256.67,7.87,3000.0,4500.0
+2530c4da7fc0e0f73fdc6fce5fe40c9b,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-07-27,6,3266.67,3516.67,-250.0,-7.11,3000.0,3600.0
+8a31987d6a9cab5595de2da94d97af50,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-08-03,6,3291.67,3266.67,25.0,0.77,3000.0,3600.0
+d0056e63ed1c5fc1dd3bc98704960af2,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-08-10,5,3300.0,3291.67,8.33,0.25,3000.0,3600.0
+96a7cd10034e3c4d1e6c16be50cac65f,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-08-17,6,3433.33,3300.0,133.33,4.04,3200.0,3800.0
+7981878c64b217ec346ee966113aefbe,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-08-24,5,3500.0,3433.33,66.67,1.94,3200.0,3800.0
+18ea20795eb8994a4d9cc8ecbd590beb,Maharashtra,Palghar,Ulhasnagar APMC,Wheat,2026-08-31,3,3400.0,3500.0,-100.0,-2.86,3200.0,3600.0
+d27886aa5389028c291829c0606b12b3,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-03-30,1,3500.0,,,,3000.0,4000.0
+e11ecd177b4d5b8ca215d1f8d5793174,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-04-06,3,4000.0,3500.0,500.0,14.29,3000.0,5000.0
+ae86b6c928b510c3a92a17faa8c645ba,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-04-13,2,3250.0,4000.0,-750.0,-18.75,3000.0,3500.0
+17beb33ea6ea772d6024022dee240ad3,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-04-20,4,4125.0,3250.0,875.0,26.92,3000.0,6000.0
+ff10aa8f5a24d5d650bfaa43234a15a2,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-04-27,2,3500.0,4125.0,-625.0,-15.15,3000.0,4000.0
+fdc120481fccc9fd271ca140f0ea859b,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-05-04,3,3833.33,3500.0,333.33,9.52,3000.0,5000.0
+f9bd0adc120c188a599ee026c071ad21,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-05-11,3,3333.33,3833.33,-500.0,-13.04,3000.0,4000.0
+316683af7483ccb23554094d398fb8ee,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-05-18,4,3500.0,3333.33,166.67,5.0,3000.0,4000.0
+a6485747c5160cb997deedfdb57a2659,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-05-25,3,3250.0,3500.0,-250.0,-7.14,3000.0,3500.0
+4910b4f5342520e7f099d56b9beca1bd,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-06-01,2,2550.0,3250.0,-700.0,-21.54,2200.0,3000.0
+b11f7117cdc777e9f9deb93622d0fc7a,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-06-08,2,3000.0,2550.0,450.0,17.65,2200.0,3800.0
+62ddf18aa848db5e80778c5010af530f,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-06-15,1,3000.0,3000.0,0.0,0.0,2500.0,3500.0
+8dcc3716d3648a35b29dae56440dd5c1,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-06-22,2,4925.0,3000.0,1925.0,64.17,4500.0,5500.0
+058a9bd065db02e7a253da8dceb8470f,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-06-29,5,4300.0,4925.0,-625.0,-12.69,3000.0,5000.0
+598f78b3ae08e50c821b517e07e98160,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-07-06,5,4800.0,4300.0,500.0,11.63,4000.0,6000.0
+dc598ba84b1fa1f29f510e9495bb6fa4,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-07-13,3,5366.67,4800.0,566.67,11.81,2000.0,7000.0
+0988bc2cfe1ed9c4f46678a746bc7efa,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-07-20,5,7200.0,5366.67,1833.33,34.16,6000.0,9000.0
+cb41fc122b1ce61d3295043c4a1ef69c,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-07-27,5,5550.0,7200.0,-1650.0,-22.92,4000.0,8000.0
+1253be4a3a5416460f2dd9765d6c32d2,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-08-03,5,5050.0,5550.0,-500.0,-9.01,4000.0,7000.0
+3fb56d552b8efc3d7ed6737ce5202d42,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-08-10,5,5300.0,5050.0,250.0,4.95,4000.0,7000.0
+351e89b0e201fb777210279dc06b207a,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-08-17,4,5125.0,5300.0,-175.0,-3.3,4000.0,7000.0
+b284823320c4103ed2776a82ef3214cc,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-08-24,4,5000.0,5125.0,-125.0,-2.44,4000.0,6000.0
+1e81fb9079e5f68561ea4c71c51f146c,Maharashtra,Palghar,Kalyan APMC,Drumstick,2026-08-31,1,5000.0,5000.0,0.0,0.0,4000.0,6000.0
+3326897b0a018da9538fdfb4bc42f150,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-03-30,1,15000.0,,,,14000.0,16000.0
+9d96a4063edee86b66092483d82a41c6,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-04-06,3,14666.67,15000.0,-333.33,-2.22,13000.0,16000.0
+6f6a1631881264de31d944e31bc8a83b,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-04-13,4,14375.0,14666.67,-291.67,-1.99,13000.0,16000.0
+7c5eaea3cc202ae9f99b1f4d73512a24,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-04-20,6,14000.0,14375.0,-375.0,-2.61,13000.0,15000.0
+ee6b8e2bbac84da584892a71458146af,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-04-27,2,14500.0,14000.0,500.0,3.57,14000.0,15000.0
+65c9a04445e38f296ce95d6165ca2e19,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-05-04,4,14500.0,14500.0,0.0,0.0,14000.0,15000.0
+646160ca5a6a946edcc7f0bf05cf91c4,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-05-11,4,14500.0,14500.0,0.0,0.0,13000.0,16000.0
+8c3683bbfb1304fa9be9589560bb4bc8,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-05-18,5,14400.0,14500.0,-100.0,-0.69,13000.0,16000.0
+2819cd5eaf57e7f419f375a0db952eb9,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-05-25,3,13333.33,14400.0,-1066.67,-7.41,12000.0,14500.0
+eaad173f93f5be63de56bdd6da464c38,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-06-01,2,14500.0,13333.33,1166.67,8.75,13500.0,16000.0
+538aaa898a23f9e98ca517adc0ddadb9,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-06-08,2,14000.0,14500.0,-500.0,-3.45,13000.0,15000.0
+6cfe65529f6738791f30ead9cc97fa6a,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-06-15,3,13800.0,14000.0,-200.0,-1.43,12800.0,14800.0
+d164116d266a0d28b0d873b2b8698e20,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-06-22,3,13800.0,13800.0,0.0,0.0,12800.0,14800.0
+278cce5bae017f6bfb85527c2a11eeaa,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-06-29,5,13610.0,13800.0,-190.0,-1.38,12800.0,14800.0
+ccffa9fe83866bde989f02d0c04bb749,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-07-06,6,14083.33,13610.0,473.33,3.48,13000.0,16000.0
+4b2cdd131dbff2b61a6ee9a8ae7a6034,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-07-13,5,13800.0,14083.33,-283.33,-2.01,13000.0,15000.0
+1c585066ee88508ea88301c7a4c6f87d,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-07-20,5,14000.0,13800.0,200.0,1.45,13000.0,15000.0
+bcf93369f3278ed7358cb6f6008e190e,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-07-27,5,13200.0,14000.0,-800.0,-5.71,12000.0,14500.0
+b0dfa4628b8525944e97570325643b05,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-08-03,5,13900.0,13200.0,700.0,5.3,12500.0,16000.0
+2344c864693b40c040f78745eaed1699,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-08-10,6,13350.0,13900.0,-550.0,-3.96,12000.0,16000.0
+4ea3cd42db0c2be3588a0d4e83794bec,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-08-17,6,13141.67,13350.0,-208.33,-1.56,11200.0,148000.0
+20e9ea347d2ddba9bb7df52f623c19f6,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-08-24,5,13340.0,13141.67,198.33,1.51,11200.0,14200.0
+95aa3e69b49749c55940ac5aff150a4f,Maharashtra,Palghar,Kalyan APMC,Ground Nut Seed,2026-08-31,2,13850.0,13340.0,510.0,3.82,13200.0,14800.0
+a48e9bbc320964a20518c1841ac4ba10,Maharashtra,Palghar,Kalyan APMC,Guar,2026-03-30,1,4500.0,,,,4000.0,5000.0
+4edfebe7a2366534e91d13ad30caca06,Maharashtra,Palghar,Kalyan APMC,Guar,2026-04-06,3,5166.67,4500.0,666.67,14.81,4000.0,6000.0
+139560cb1bb3cdc84feed038ab80dec3,Maharashtra,Palghar,Kalyan APMC,Guar,2026-04-13,3,3450.0,5166.67,-1716.67,-33.23,3000.0,5000.0
+a3259fc15425178d4abb36a79b97b49f,Maharashtra,Palghar,Kalyan APMC,Guar,2026-04-20,6,3250.0,3450.0,-200.0,-5.8,2000.0,4000.0
+7ea4dff5ac9493cc784dca3682cf2856,Maharashtra,Palghar,Kalyan APMC,Guar,2026-04-27,2,3500.0,3250.0,250.0,7.69,3000.0,4000.0
+ad4051a0fecb438748faf1615a03b2d4,Maharashtra,Palghar,Kalyan APMC,Guar,2026-05-04,4,3200.0,3500.0,-300.0,-8.57,2500.0,4000.0
+ed0023d8844559990cc1308bc4363725,Maharashtra,Palghar,Kalyan APMC,Guar,2026-05-11,1,2850.0,3200.0,-350.0,-10.94,2200.0,3500.0
+4635cc8acb1992900389e1c3450fc947,Maharashtra,Palghar,Kalyan APMC,Guar,2026-05-18,3,3500.0,2850.0,650.0,22.81,1500.0,5000.0
+2ee24f04b37ee3e4003db5f7bf6c5e6d,Maharashtra,Palghar,Kalyan APMC,Guar,2026-05-25,3,5166.67,3500.0,1666.67,47.62,4000.0,6000.0
+6dec4fb116d4498f0db87237fe6bc1b1,Maharashtra,Palghar,Kalyan APMC,Guar,2026-06-01,2,3750.0,5166.67,-1416.67,-27.42,3200.0,4600.0
+b6d3ad899a52b27a6475218b39493a36,Maharashtra,Palghar,Kalyan APMC,Guar,2026-06-08,2,3850.0,3750.0,100.0,2.67,3200.0,4500.0
+390c2a8c8b7e7eb944b43d1d0bbc65fe,Maharashtra,Palghar,Kalyan APMC,Guar,2026-06-15,1,4000.0,3850.0,150.0,3.9,3200.0,4800.0
+672b078be5b19f0b8df4b18ce1ea5d1a,Maharashtra,Palghar,Kalyan APMC,Guar,2026-06-22,3,4466.67,4000.0,466.67,11.67,3800.0,5000.0
+d55b41e210698d696f56e431f21e138f,Maharashtra,Palghar,Kalyan APMC,Guar,2026-06-29,5,3950.0,4466.67,-516.67,-11.57,3000.0,5000.0
+9e96f943234ad8d7dde39bdfbd73d364,Maharashtra,Palghar,Kalyan APMC,Guar,2026-07-06,5,3570.0,3950.0,-380.0,-9.62,3000.0,5000.0
+95b995865faae7766c8600a7dafa960c,Maharashtra,Palghar,Kalyan APMC,Guar,2026-07-13,3,4833.33,3570.0,1263.33,35.39,3000.0,6000.0
+a6413f14f7177d4f74757d69c36fb927,Maharashtra,Palghar,Kalyan APMC,Guar,2026-07-20,5,5150.0,4833.33,316.67,6.55,3500.0,7000.0
+ab1ae77f89202e1f500399ac12eb1246,Maharashtra,Palghar,Kalyan APMC,Guar,2026-07-27,5,7100.0,5150.0,1950.0,37.86,5000.0,8000.0
+f0129d495383f12b70c2bbcc907b695a,Maharashtra,Palghar,Kalyan APMC,Guar,2026-08-03,5,5250.0,7100.0,-1850.0,-26.06,4000.0,7000.0
+9bac1778fa29b82b8d988357902f3e07,Maharashtra,Palghar,Kalyan APMC,Guar,2026-08-10,6,6000.0,5250.0,750.0,14.29,2000.0,8000.0
+2c3ce4844b09dda8b207bc63c2157b26,Maharashtra,Palghar,Kalyan APMC,Guar,2026-08-17,6,5875.0,6000.0,-125.0,-2.08,2000.0,10000.0
+45a935c355151464bd8110d3a85a11dc,Maharashtra,Palghar,Kalyan APMC,Guar,2026-08-24,4,6525.0,5875.0,650.0,11.06,2800.0,10000.0
+e0f4acefd6af3cb006ef79a7f322f5dd,Maharashtra,Palghar,Kalyan APMC,Guar,2026-08-31,2,6125.0,6525.0,-400.0,-6.13,4500.0,8000.0
+554f3c5aad53246737e05f0b38875cbd,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-03-30,1,7000.0,,,,6000.0,8000.0
+57520a924fcee433bbcdf72e87b84e56,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-04-06,3,7000.0,7000.0,0.0,0.0,6000.0,8000.0
+5e1b565e9e0e2937518b58645752cc49,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-04-13,4,8050.0,7000.0,1050.0,15.0,5800.0,10000.0
+1ad681360594f7406ebb559d4db8c75f,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-04-20,6,8633.33,8050.0,583.33,7.25,6500.0,10000.0
+84cc3a30ebe656903545e3f4ba3c3a9a,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-04-27,3,8233.33,8633.33,-400.0,-4.63,6400.0,10000.0
+d02566627738b7bd83af2981b1b3f30f,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-05-04,4,8100.0,8233.33,-133.33,-1.62,6000.0,10000.0
+78d555385aa6d730922fe9d62d346efe,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-05-11,4,7525.0,8100.0,-575.0,-7.1,6000.0,8600.0
+386f4b80b908ed102268068a1ba886d6,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-05-18,5,7630.0,7525.0,105.0,1.4,6000.0,8900.0
+02a52db7b85df22ca622648b0d104c04,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-05-25,3,7200.0,7630.0,-430.0,-5.64,6000.0,10000.0
+eb011981d4f662e228bfd57f87e3ff28,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-06-01,2,8550.0,7200.0,1350.0,18.75,7000.0,10000.0
+259dae72570fed3f499f0776c2107386,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-06-08,3,8166.67,8550.0,-383.33,-4.48,6500.0,10000.0
+88dd24a0c25bc863089ade8b3cf362ce,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-06-15,3,9400.0,8166.67,1233.33,15.1,7800.0,108000.0
+d37046dc25dd037f189185586c14ad87,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-06-22,3,9000.0,9400.0,-400.0,-4.26,7800.0,10800.0
+9f2f706dcd3ed8be8547c5762ef7b058,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-06-29,5,8020.0,9000.0,-980.0,-10.89,6900.0,10800.0
+577fba3e6b792ccfd7e3b5dd183825f6,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-07-06,6,7966.67,8020.0,-53.33,-0.66,6900.0,9000.0
+9ecd53337cfa2e718884f4164b6acdc9,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-07-13,5,8150.0,7966.67,183.33,2.3,6500.0,9000.0
+060480b5979e45d3776577d4876b72e6,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-07-20,5,8360.0,8150.0,210.0,2.58,7800.0,8800.0
+3fd79cb2270a41b3a567a1a91ee53514,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-07-27,5,7910.0,8360.0,-450.0,-5.38,6800.0,8800.0
+48ff0c8d0167d43acb0b5b65d49327cb,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-08-03,5,7800.0,7910.0,-110.0,-1.39,6800.0,8800.0
+87577b82fa1fe1d135a2573f11180ea9,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-08-10,6,7800.0,7800.0,0.0,0.0,6800.0,8800.0
+be19c5d23a5216c6cd86662692d09384,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-08-17,6,8216.67,7800.0,416.67,5.34,6500.0,9600.0
+c0f59d9ebef5d52a709f1f6306b1556d,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-08-24,1,7350.0,8216.67,-866.67,-10.55,6500.0,8200.0
+d4fdf4a5f9072861e17974743fcf0ba3,Maharashtra,Palghar,Kalyan APMC,Mataki,2026-08-31,1,9400.0,7350.0,2050.0,27.89,9200.0,9600.0
+720b9224daebc2126c273fb829ecde99,Maharashtra,Palghar,Kalyan APMC,Seetapal,2026-03-30,1,10000.0,,,,8000.0,12000.0
+e6a90fbf23c627ef4ee09ef64354be2b,Maharashtra,Palghar,Kalyan APMC,Seetapal,2026-04-13,1,4500.0,10000.0,-5500.0,-55.0,3500.0,5500.0
+cb2ce6abb25755f3e018f2bd4e4930e0,Maharashtra,Palghar,Kalyan APMC,Seetapal,2026-04-20,2,6250.0,4500.0,1750.0,38.89,3500.0,10000.0
+5fd5603c7d24a446a64e0aca6078cfd6,Maharashtra,Palghar,Kalyan APMC,Seetapal,2026-06-29,1,5000.0,6250.0,-1250.0,-20.0,4000.0,6000.0
+ee743908a1a62ba88646625ff925ea54,Maharashtra,Palghar,Kalyan APMC,Seetapal,2026-07-27,2,4875.0,5000.0,-125.0,-2.5,2500.0,7000.0
+6234026a6ee9f7d49152d8a5191818a9,Maharashtra,Palghar,Kalyan APMC,Seetapal,2026-08-03,3,6666.67,4875.0,1791.67,36.75,4000.0,9000.0
+9ebb1d8dd48aad97d7947b1e1a6f7582,Maharashtra,Palghar,Kalyan APMC,Seetapal,2026-08-10,1,7500.0,6666.67,833.33,12.5,6000.0,9000.0
+196c14f11c1378a47843deafb135267c,Maharashtra,Palghar,Kalyan APMC,Seetapal,2026-08-17,1,4500.0,7500.0,-3000.0,-40.0,3000.0,6000.0
+34f24e3aee922127f2ae3c63e069558e,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-03-30,3,4833.33,,,,4000.0,6000.0
+24e4642cb21bad129ff578f2e6c62ecb,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-04-06,6,4666.67,4833.33,-166.66,-3.45,4000.0,6000.0
+126d60548e68da8829165f316aab5019,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-04-13,6,4750.0,4666.67,83.33,1.79,3500.0,6500.0
+603c3b2e9fd83f14c1e14e79f26756a8,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-04-20,5,4600.0,4750.0,-150.0,-3.16,3500.0,6000.0
+bea9c2b80b43300f1d3cc6f658ba82ce,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-04-27,3,4333.33,4600.0,-266.67,-5.8,3500.0,5000.0
+64bda0fc67d61216be9259fa585ea7e7,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-05-04,3,4500.0,4333.33,166.67,3.85,3500.0,6000.0
+de79ca28853c1b2e9e04d1a9280dc9d6,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-05-11,6,4666.67,4500.0,166.67,3.7,3500.0,6500.0
+8509313a29b1d7ff3a3d5a556b579b74,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-05-18,5,4500.0,4666.67,-166.67,-3.57,3500.0,5500.0
+0ecdeb4b9aeddadc1d4b53aade615b54,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-05-25,5,4600.0,4500.0,100.0,2.22,4000.0,5500.0
+fa9eb1390aab80a0d3ce2fd3f649cc21,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-06-01,6,4833.33,4600.0,233.33,5.07,4000.0,6500.0
+95f0c8c924fa66875d4eee80cddc1af4,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-06-08,5,5100.0,4833.33,266.67,5.52,4000.0,6000.0
+c0acc6eab5d7d33a601425f845f6fc3b,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-06-15,3,4666.67,5100.0,-433.33,-8.5,4000.0,6000.0
+dc2fdb8a18fc08954db89a4cbd6c65e5,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-06-22,1,5000.0,4666.67,333.33,7.14,4500.0,5500.0
+911a8774910fe7aac0ee6fb85255137a,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-06-29,5,4800.0,5000.0,-200.0,-4.0,4000.0,6000.0
+fdfae04f1b2f826a8a83246afaa069bf,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-07-20,4,4750.0,4800.0,-50.0,-1.04,3500.0,6500.0
+7032f50151909a639a6c5923036b0ded,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-07-27,6,4666.67,4750.0,-83.33,-1.75,4000.0,6000.0
+c2cadb477332646ebb79ae371cb4f815,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-08-03,6,4750.0,4666.67,83.33,1.79,4000.0,6000.0
+23c8f482810e3db4d4dbe5cfe387c697,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-08-10,6,4583.33,4750.0,-166.67,-3.51,4000.0,5500.0
+921ebf0f7c8315c03396d97dce34ecab,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-08-17,6,4916.67,4583.33,333.34,7.27,4000.0,6500.0
+45149da5d7fd77238e3287e6d2445164,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-08-24,5,5200.0,4916.67,283.33,5.76,4000.0,6000.0
+b76bb2000225643ffcf8b16838b89663,Maharashtra,Palghar,Ulhasnagar APMC,Rice,2026-08-31,3,5166.67,5200.0,-33.33,-0.64,4000.0,6500.0

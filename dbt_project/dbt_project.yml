@@ -1,0 +1,17 @@
+﻿name: 'mandi_price_capstone'
+version: '1.0.0'
+config-version: 2
+
+profile: 'mandi_price_capstone'
+
+model-paths: ["models"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  mandi_price_capstone:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

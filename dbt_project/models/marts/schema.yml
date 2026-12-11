@@ -1,0 +1,33 @@
+﻿version: 2
+
+models:
+  - name: stg_mandi_prices
+    description: "Cleaned daily wholesale mandi prices per market, commodity, variety, grade, and arrival date."
+    columns:
+      - name: price_record_id
+        tests:
+          - unique
+          - not_null
+      - name: commodity_name
+        tests:
+          - not_null
+      - name: market_name
+        tests:
+          - not_null
+      - name: arrival_date
+        tests:
+          - not_null
+      - name: modal_price
+        tests:
+          - not_null
+
+  - name: mart_commodity_weekly_prices
+    description: "Weekly average modal prices and week-over-week price jumps per commodity and market."
+    columns:
+      - name: weekly_price_id
+        tests:
+          - unique
+          - not_null
+      - name: avg_weekly_modal_price
+        tests:
+          - not_null

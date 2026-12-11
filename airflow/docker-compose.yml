@@ -1,0 +1,17 @@
+﻿services:
+  airflow-standalone:
+    image: apache/airflow:2.10.4-python3.11
+    container_name: mandi-airflow
+    environment:
+      - AIRFLOW__CORE__EXECUTOR=SequentialExecutor
+      - AIRFLOW__CORE__LOAD_EXAMPLES=False
+      - AIRFLOW__WEBSERVER__SECRET_KEY=mandi-capstone-secret-key
+      - DATA_GOV_API_KEY=${DATA_GOV_API_KEY}
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ..:/opt/airflow/project
+    ports:
+      - "8080:8080"
+    command: >
+      bash -c "pip install --no-cache-dir duckdb dbt-core dbt-duckdb requests &&
+               airflow standalone"

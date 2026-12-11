@@ -1,0 +1,7 @@
+﻿mandi_price_capstone:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: '../data/mandi_warehouse.duckdb'
+      threads: 4
